@@ -1,0 +1,183 @@
+# PG Rules
+
+The rules for building a D365 procedure guide (PG): how a guide is written, how it is checked and reviewed, and how its files are kept. One set for everyone who builds guides, people and Claude alike (D-109).
+
+| Field | Value |
+|---|---|
+| Owner | Daniel Moreira. Rules change only with the owner's approval. |
+| Version | 1.0 (2 December 2026) |
+| Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
+| Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
+
+Where this file and the authoring guide differ, this file governs.
+
+**Contents:** [1 Evidence](#1-evidence) · [2 Scope and structure](#2-scope-and-structure) · [3 Writing the guide](#3-writing-the-guide) · [4 What a guide never says](#4-what-a-guide-never-says) · [5 Files, names and versions](#5-files-names-and-versions) · [6 Notes, items and comments](#6-notes-items-and-comments) · [7 Starting a guide](#7-starting-a-guide) · [8 Questions to the SME](#8-questions-to-the-sme) · [9 Review, sign-off and publication](#9-review-sign-off-and-publication) · [10 Before a guide is committed or sent](#10-before-a-guide-is-committed-or-sent)
+
+---
+
+## 1. Evidence
+
+**1.1 Nothing is invented** (D-001, D-020). The sources are the truth for process content. No D365 step, label, business rule, approval, owner, role or system behavior is added without evidence. A missing fact becomes an item in the guide's validation register. Where a control label or location was not captured, the step names the user action without inventing a label, and carries an item.
+
+**1.2 Weighing sources** (D-035, D-044, D-109).
+
+- A newer source overrides an older one only where it covers the same case.
+- A legacy or published guide closes an item when no newer source covers the same case and nothing contradicts it. The SME's final review of the guide is the check.
+- AI-generated meeting or training notes are a starting point to check against the recording, not confirmation.
+
+**1.3 Screen evidence** (D-109). Screen labels, navigation paths and control names come from the recordings, screenshots and published guides. A **screen check** (someone opens the page in D365, or shares their screen) is asked for only when the evidence cannot be read, for example a low-quality screenshot or an unreadable recording. There is no separate D365 test to pass.
+
+**1.4 Higher-risk topics.** Settlement, write-offs, customer maintenance, exclusions, payment terms and account transfers are not finalized until their open items are resolved.
+
+## 2. Scope and structure
+
+**2.1 One task, one topic, one guide** (D-045). Each D365 task and its controls is one topic, or a subtopic, in a process-level guide. A task lives in one guide only; other guides link to it. The published version of a guide stays live until its next draft is signed off.
+
+**2.2 The master template** (D-013). Every guide is a Save As copy of the [master template](../../templates/), completed according to the authoring guide. The template changes only as a numbered release the owner approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
+
+**2.3 Page breaks** (D-022, D-086, D-087). Part 1, Part 2 and Part 3 each start on a new page, and so does every topic and subtopic in Part 2: Heading 3, Heading 4 and PG Further Subdivision. A heading that directly follows its parent heading stays on that page. Use **Page break before** on the heading's paragraph, set while drafting, never an empty paragraph with a manual break.
+
+**2.4 Part 3 Reports** (D-081, D-109). Part 3 is a quick-access summary that gets the user to each report. How and when the user runs a report is up to them, so the guide does not describe it.
+
+## 3. Writing the guide
+
+**3.1 Procedure steps** (D-011, D-015, D-024, D-026, D-027, D-109).
+
+- Action and Description rows, one action per row: an *italic* verb, **bold** UI labels and business objects.
+- PROCESS START, STEP COMPLETE and PROCESS COMPLETE boundary rows, as the template shows.
+- The standard navigation pattern: *Check* the **Entity**, then *Click* **Modules**. Three exceptions: **Workspaces** replaces **Modules** when the task opens a workspace; a utility task done on many pages opens "the page that holds the data"; switching legal entity skips the pattern, because the switch is the task.
+- No separate *Locate* steps: where to find something goes in the Description of the action step.
+- Where the role already has a working method of its own, the guide says what must happen, not how.
+
+**3.2 Key concepts** (D-059). The template's Key concepts section shows each form a concept can take. For each concept under its Heading 5, use the form that reads best:
+
+- a table with as many columns as the information has, two columns only for pairs such as terms and meanings;
+- a paragraph for an explanation or a reason;
+- a bulleted list for rules or items in no particular order, a numbered list when the order matters;
+- or a mix, for example a lead paragraph, a table and an Important box.
+
+Tables copy the concept table (dark blue header row), paragraphs use **PG Body Text**, and warnings use the **PG Important Box**. Size table columns so that no word breaks across lines.
+
+**3.3 Lists** (D-061, D-109). Every bulleted list uses **Bullet 1.2**, in body text and in tables, navigation paths included. Every numbered list uses **Numbered List 1.1**.
+
+**3.4 Links to topics** (D-061). When a link names a topic, the topic number is part of the link text, written as the heading shows it: **1. Map the CW1 Ledger to TM1**, **4.1 Complete the TB OB Tab**. This applies to the roles matrix, Topic Overview tables, checklists, *Continue to* links and cross-references. The Process table keeps the number in its own **#** column and links the title only.
+
+**3.5 Links to other guides** (D-096). Every reference to another procedure guide is a hyperlink to that guide's published file on the Training Hub, from [`standards/training-hub/`](../training-hub/README.md).
+
+- The link text is the guide's code and title, as in **200 Customer Onboarding and Maintenance**. A topic or section after it stays plain text (", section 3.4"). A guide is never named by its code alone.
+- When a referenced guide is not on the Training Hub, or the guide refers to another document (a spreadsheet, a scheduling file, a recording) whose link is not known, it is an item for the PG owner, with a review comment at the main place.
+- Each guide's Additional Resources keeps the template's links to AVA, the Procedure Guides library and the Training Hub.
+
+**3.6 Screenshots** (D-008, D-012, D-017, D-109). Use screenshots where they add context. Capture them in a screen check or screen share. A screenshot still to be captured is tracked in the screenshot register, not held in the guide. Sensitive data is raised by the SME or BPO while the guide's information is gathered.
+
+## 4. What a guide never says
+
+**4.1 People's names** (D-099). A guide names roles, never people: **Group Billing and Credit Manager**, not the person who holds the role. This covers everything the reader sees. The version history, notes to the author, the register and the board may name people. The roles and the people who hold them are in the [stakeholder register](../stakeholders/README.md). When a source names a person whose role is not known, it is an item for the PG owner.
+
+**4.2 Security roles, access and support** (D-018, D-083, D-109). A guide never names a security role and never asks about one. Where it needs to say how a user gets access, it says that their manager requests their D365 profile, which gives them the access they need. For a missing page, module or control, or any other problem, the user raises it with the **BAU Support team** through the **D365 issue form**. No item, comment or question asks for a security role; any that come in from a source are closed under this rule.
+
+**4.3 Favorites reminders** (D-084). The Getting Started guide teaches Favorites. Other guides give the navigation path only and never add "you can also open … from your Favorites". A guide may still list the pages worth adding to Favorites for its work.
+
+## 5. Files, names and versions
+
+**5.1 Where files live** (D-110). Each guide has its own folder: `streams/<stream>/<code>-<title>/`, or `<title>` until it has a code. The folder holds the Word guide, its Markdown preview and its validation register, with `screenshots/`, `sources/` or `build/` only when needed. Each stream keeps its history in `Decisions.md`. Frozen and withdrawn work is in `archive/`.
+
+**5.2 Codes** (D-070, D-076). Guide codes come from the [numbering register](../numbering/README.md), the single allocation authority; the owner allocates them. A document that is not a procedure guide takes the next number in the Other series, O-0001 onwards.
+
+**5.3 File names** (D-056, D-100).
+
+| File | Name |
+|---|---|
+| Working Word guide | `CLAUDE-<code>-<Title> PG v<x.y>.docx`, for example `CLAUDE-220-Customer Payments PG v3.1.docx` |
+| Review copy sent to the SME with a question round | `REVIEW COPY-<code>-<Title> PG v<x.y>.docx` |
+| Published PDF | `<code>-<Title> PG.pdf`, without a prefix |
+| Markdown preview, validation register | `PG-<code>-<Title>-DRAFT.md`, `<code>-<Title>-Validation.md` |
+
+The `CLAUDE-` prefix marks a working file and comes off at publication. A rebuilt file without it gets it, with every link updated. Previews, registers and project notes keep their names. Source files keep the names they arrived with.
+
+**5.4 Word file only** (D-064). Claude produces the Word guide and its companions. The publisher makes the PDF. A PDF already beside a guide stays until it is replaced; when the Word guide changes, it is out of date.
+
+**5.5 Versions** (D-092, D-095). A draft keeps its version number once it goes out for review. Each round of answers applied to it moves it up one minor version (v3.0 → v3.1), in the same change:
+
+- the Word file is renamed and every link to it updated;
+- the version history gets a row: **Author/s** lists the SME first, then the PG owner (`SME; PG owner`), and **Description of change** is a few words, for example *SME round 1 answers (draft)*;
+- the register's *Versions of the guide* section lists what changed;
+- the board card's version and Word link change.
+
+Changes made before a draft first goes out keep its number.
+
+## 6. Notes, items and comments
+
+**6.1 The validation register** (D-007, D-016, D-038, D-048). Each guide's register holds every open question about it as an item with a stable ID: a guide prefix (`G220-01`) or a scope prefix. IDs never change, also after a merge.
+
+**6.2 Notes to the author** (D-060). Text that speaks to the author or reviewer rather than the reader uses the template's **ACTION: REVIEW REQUIREMENT** style (yellow fill, red text): a paragraph for a standalone note, the linked character style for a phrase inside a sentence, list or table cell. Each note keeps its review comment and register item. Text that stays in the published guide keeps its normal style and carries only the review comment.
+
+**6.3 Review comments** (D-067). One Word review comment per open item that still needs an answer, at the place it matters most; the register lists the other places. Answered items and non-blocking items have no comment. Every ACTION note keeps its comment.
+
+## 7. Starting a guide
+
+**7.1 The ticket comes first** (D-105, D-109). A card can be created before its ADO ticket, but nothing is drafted until the ticket is linked to the card.
+
+**7.2 People** (D-108). When a card is created or a guide update starts, the BPO and approver are filled in from the [stakeholder register](../stakeholders/README.md): the stream's BPO is the default approver and may nominate someone to review for them. Reviewers and SMEs are suggested from the register, and the PG owner confirms them. Keep the roles apart: the source contributor, the person who does the task, the transaction approver, the BPO and the guide's approver are different roles, and approving the guide does not make someone the approver of every transaction in it.
+
+**7.3 Lanes** (D-068). The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) is the single status tracker. A card sits in the lane for whose turn it is: Initial Ticket Created (PG owner), Drafting (Claude), Waiting for SME feedback (SME), Updating draft (Claude), Sent for sign-off (approver and BPO), Ready to publish (publisher), Published; Blocked and Withdrawn open from pills above the board. Only the owner moves a card to Sent for sign-off, Ready to publish or Published.
+
+## 8. Questions to the SME
+
+**8.1 Rounds** (D-069, D-085). Questions go to the SME in rounds, one message per SME, kept on the board and opened from the card's questions link. A round asks only what the guide needs and the sources cannot give: usually fewer than ten questions.
+
+**8.2 Read everything first.** The draft (comments, tables and images, not only the text), the published and legacy guides, the ADO ticket, related guides, recordings and transcripts, and the owner's decisions. Then sort every open item:
+
+| Evidence | What to do |
+|---|---|
+| A current, relevant source answers it | Use it and close the item. Do not ask. |
+| Answered elsewhere, missing from the draft | Write it in or cross-reference it, then close the item. |
+| Screen labels, navigation, control names | Take them from the recordings and screenshots. A screen check only if they cannot be read. |
+| From AI-generated notes | Check it against the recording. Do not ask. |
+| Only an editorial or drafting choice | Resolve it while drafting. |
+| Explicitly out of scope | Record the decision and close it. |
+| Ambiguous, contradictory, or missing and material | Ask. |
+| An interpretation made during conversion that changes the process | Ask to confirm it. |
+
+An item is material when the answer changes what the reader does or understands: scope, responsibility, initiation, a missing system step, values and how to choose them, approval, sequence, completion checks, exceptions in scope, conflicting terms, or the guide's boundary. Do not ask an SME to reconfirm content carried over faithfully from their own or a published source: their final review is the check.
+
+**8.3 Writing a question** (D-085, D-109).
+
+```
+Q01 — Short topic label (Topic 2 > 2.1 > step 11)
+One or two sentences on what the guide says or lacks. Then the specific decision or instruction needed.
+```
+
+- Each question names where to look as a place in the guide, not a page: *Topic 2 > 2.1 > step 11*, or *Part 1 > Key concepts > Settlement*.
+- One coherent point per question. Combine closely connected points, including across topics; keep unrelated decisions apart. Lettered parts only when a question cannot be answered without them.
+- Proportionate: one missing control, ask for that control; a whole missing procedure, ask for a demonstration covering the path, actions, fields and values, approvals and the result.
+- Plain, neutral wording with the exact system labels. Offer alternatives only when the evidence supports them. No vague asks and no editing preferences framed as process questions.
+- No fixed number of questions. If nothing is left to ask, say so and ask for a factual review instead.
+- When the same gap sits in several guides, one question covers all of them, in one ticket, and the other cards point to it.
+
+**8.4 The message.** Address the SME, name the guide and say briefly what the answers are for. Then the questions. Then: reply against each question number, say if any do not apply, and assign the ticket back to the PG owner. Never invent recipients, dates or ticket numbers.
+
+**8.5 The review copy** (D-079, D-100, D-109). The round goes with a review copy of the Word guide, named `REVIEW COPY-…`, with the review comments taken out (the questions replace them). SME round copies keep their notes to the author, which show the SME what a question is about. The review copy is a send file and is not committed.
+
+**8.6 Keeping the record.** The register lists the round's questions and the route of every open item not asked. The review comment of each asked item starts with its question number, for example *[Q04]*. Question numbers are stable once a round is sent: follow-ups refer to the original number, and a closed number is never reused.
+
+**8.7 Answers.** Apply them to the Word guide and the register, close the items they answer, and carry anything still open into the next round. A reply closes an item only if it gives the missing fact; an explicit scope decision, another verified source, or an agreed decision to keep the source wording can also close one. After an answer, check the roles, prerequisites, approvals and reports it affects. Never ask again for what a source already confirms.
+
+## 9. Review, sign-off and publication
+
+**9.1 Clean copies for review and sign-off** (D-109). A guide goes to reviewers and for sign-off complete: no inline annotations, no ACTION placeholders, no review comments.
+
+**9.2 Publication.** Every ACTION note is removed with its item closed, every review comment is gone, the publisher makes the PDF, removes the `CLAUDE-` prefix and publishes to the Training Hub, and the Hub link goes on the card.
+
+## 10. Before a guide is committed or sent
+
+- [ ] `tools/pg_links.py` run on the guide: every reference to another guide is linked or has its item (3.5).
+- [ ] No people's names in reader-facing text (4.1).
+- [ ] No security role named or asked about (4.2).
+- [ ] No Favorites reminders outside the Getting Started guide (4.3).
+- [ ] No Part, topic or subtopic heading follows on from the previous page; Contents page numbers refreshed (2.3).
+- [ ] Bulleted lists in Bullet 1.2, numbered lists in Numbered List 1.1 (3.3).
+- [ ] Every ACTION note has its comment and item; none left in a reviewer, sign-off or published copy (6.2, 9.1).
+- [ ] One review comment per open item (6.3).
+- [ ] File named to 5.3; version moved up if a round of answers was applied (5.5).
+- [ ] The board card updated (7.3).

@@ -18,16 +18,17 @@ Each D365 task and its controls is **one topic** inside a process-level PG (D-04
 | **Bank Reconciliation (R2R)** | [`streams/r2r/`](streams/r2r/) | Source stored. [`410-Bank_Reconciliation_PG_v1.1.docx`](streams/r2r/410-bank-reconciliation/410-Bank_Reconciliation_PG_v1.1.docx) is the v1.1 draft with Ken Lee's review comments (37, with 9 replies from Robie Cochon), stored unchanged on 25 November 2026. Daniel Moreira acts on some comments first and sends his version; Claude then reviews and updates it. |
 | *Further streams* | *A stream folder is created when its first guide arrives (P2P, Procurement, Tax)* | Planned |
 
-## PG template (governs every PG)
+## Rules, template and standards
 
-All PGs are produced in the current master Word template and follow its companion authoring guide. Both are stored unchanged in [`templates/`](templates/):
+**All rules for building a guide are in [`standards/rules/PG-Rules.md`](standards/rules/PG-Rules.md)** (D-109): evidence, structure, writing, file names, versions, questions, review and publication. Everyone who builds guides follows it, and [CLAUDE.md](CLAUDE.md) imports it for Claude. This README does not repeat it.
 
-| File | Role |
+| Standard | Where |
 |---|---|
-| [`PG_Word_Template-MASTER TEMPLATE.docx`](templates/) | Master layout. Never edit it. Use **Save As** to start each PG. |
-| [`PG_Template_Authoring_Guide_v1.docx`](templates/) | Content and formatting rules, and the final checklist. |
-
-Guide codes and file names follow the **PG numbering standards v2.2** in [`standards/numbering/`](standards/numbering/), with [`PG_Numbering_Master_Register.json`](standards/numbering/PG_Numbering_Master_Register.json) as the single allocation register (register owner Daniel Moreira; D-070). Documents that are not procedure guides get an O-number in the Other series, starting at O-0001 (D-071, D-076). Files that Claude creates or rebuilds start with `CLAUDE-` until they are published, when the prefix is removed (D-056; see [CLAUDE.md](CLAUDE.md)).
+| Master template and authoring guide | [`templates/`](templates/). Every guide starts as a Save As copy; the template changes only as a numbered release the owner approves. |
+| Guide codes | [`standards/numbering/`](standards/numbering/README.md): the master register is the single allocation authority (D-070); the Other series O-NNNN for documents that are not procedure guides (D-076). |
+| People | [`standards/stakeholders/`](standards/stakeholders/README.md): BPOs, reviewers and SMEs by stream (D-108). |
+| Decisions | [`standards/decisions/`](standards/decisions/README.md): every decision ID and what became of it (D-109). |
+| Links to other guides | [`standards/training-hub/`](standards/training-hub/README.md) (D-096). |
 
 ## Repository structure
 
@@ -119,58 +120,6 @@ The *CW1 to D365 Migration - Go-Live Manual* (version date October 2026, owner M
 | Code | Guide | Gate | Topics | Files |
 |---|---|---|---|---|
 | O-0001 | CW1 to D365 Migration (Other series, D-071, D-076) | **v0.1 working draft** (D-058): the manual rebuilt in the master template; 32 guide-level items open (24 blocking) and 32 Word review comments, one per open blocking item (D-067); round 1 (ten questions, D-085, D-090) ready on the board; `CM-01` closed by the O-number (D-071, D-076). The manual does not yet cover the OB upload, the subledger uploads, the SPE journal or the D365 steps for the adjustment journals | 1 Map the CW1 Ledger to TM1; 2 Analyze the CW1 Closing Trial Balance; 3 Prepare the Breakdown Files; 4 Prepare the Opening Balance File (4.1 to 4.3); 5 Reverse the Balances in CW1 (5.1 to 5.5); 6 Upload the SPE Balances at Historical Rates (6.1 to 6.3); 7 Book the Post-Upload Adjustment Journals; 8 Check the D365 Trial Balance After Go-Live (8.1 to 8.6); 9 Complete the Pre Go-Live Checklist; Part 3: 3 reports | [Word PG](streams/other/o-0001-cw1-to-d365-migration/CLAUDE-O-0001-CW1%20to%20D365%20Migration%20PG%20v0.1.docx) · [Preview](streams/other/o-0001-cw1-to-d365-migration/PG-CW1-to-D365-Migration-v0.1-DRAFT.md) · [Validation](streams/other/o-0001-cw1-to-d365-migration/CW1-to-D365-Migration-v0.1-Validation.md) · [Decisions](streams/other/Decisions.md) |
-
-## Development gates
-
-Every topic moves through these gates. A guide version is published only when every topic in it has passed them:
-
-`Identified → Source reviewed → Gap validated → Drafted → System tested → SME validated → Process-owner approved → Published`
-
-Higher-risk topics (settlement, write-offs, customer maintenance, exclusions, payment terms, account transfers) are **not finalised** until their listed gaps are validated.
-
-## Working conventions
-
-**Format**
-
-- Every guide is a Save As copy of the master template, completed according to the authoring guide.
-- Each task is one topic. Topic drafts merge into their destination guide, and a task never appears in two guides; other guides link to it (D-045).
-- The Word file is the editable source.
-- Claude delivers the Word file only; the user makes the PDFs (D-064). Claude merges only pull requests that change the author's own guide files; changes to the rules, standards, templates, tools or the board wait for the owner (D-109). See [CLAUDE.md](CLAUDE.md).
-- Key concepts use the form their content needs: a table with any number of columns, paragraphs, or a bulleted or numbered list (D-059; see [CLAUDE.md](CLAUDE.md)).
-- Notes to the author in a draft (gaps, "to be confirmed") use the template's `ACTION: REVIEW REQUIREMENT` style and are removed before publication (D-060; see [CLAUDE.md](CLAUDE.md)).
-- A Markdown preview sits beside it for review on GitHub. Update the preview after the Word file changes.
-
-**Evidence**
-
-- The supplied source documents are the source of truth for process content.
-- No D365 step, label, business rule, approval, owner, role or system behavior is invented.
-- Every unconfirmed item gets a stable ID (`VG-01` …) in its topic draft's validation register, which serves as the question log. IDs stay stable after a merge: the destination guide's log keeps the draft name with each ID (for example *Aged Balances VG-03*). Items that belong to a whole guide get the guide's prefix (`G260-01`, `G221-01`).
-- Each one that affects the text is also a Word review comment on that text.
-
-**Procedure writing (from the template)**
-
-- Action | Description rows, one action per row.
-- *Italic* verb; **bold** UI labels and business objects.
-- Bulleted lists in body text use the **Bullet 1.2** style, and links to a topic include its number in the link text (**1. Title**, **4.1 Title**) (D-061; see [CLAUDE.md](CLAUDE.md)).
-- PROCESS START, STEP COMPLETE and PROCESS COMPLETE boundary rows.
-- The standard navigation pattern (*Check* the **Entity** → *Click* **Modules**).
-
-**Files**
-
-- Guides are named `NNN-Guide Title PG vX.docx` (working Word file) and `NNN-Guide Title PG.pdf` (published), with `NNN` from the [numbering register](standards/numbering/PG_Numbering_Master_Register.json) (D-070). Documents in the Other series use `O-NNNN` in place of `NNN` (D-071, D-076). Topic drafts keep their `TBC-` working names until they merge.
-- Companion Markdown files keep their `PG-<Area>-<Task-Name>` names; a guide's preview is `PG-NNN-<Guide-Title>-DRAFT.md`.
-
-**Screenshots**
-
-- Optional, and used only where they add context.
-- Never left as placeholders in the Word PG.
-- Mapped in the screenshot register, captured in a clean D365 session, with customer data masked.
-
-**Language**
-
-- PG text uses English (United States), as the template requires.
-- UI labels match the D365 screen exactly.
-- Internal working notes may use UK/AU spelling.
 
 ## Source material
 
