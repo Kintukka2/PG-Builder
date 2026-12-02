@@ -29,9 +29,13 @@ Claude produces the Word guide (`.docx`) and its repository companions (Markdown
 - Claude may render a PDF in its own scratchpad to check the layout or refresh the Contents page numbers, but it deletes that file and never commits or sends it.
 - PDFs already in the repository stay as they are. When Claude changes a Word guide that has a PDF beside it, it says that the PDF is now out of date and leaves it for the user to replace.
 
-## Pull requests: Claude merges them (D-065)
+## Pull requests: who merges (D-109)
 
-Until the user says otherwise, Claude merges every pull request it opens, once the pull request is ready: no merge conflict, every check that runs on it passed, and no review comment left open. It opens the pull request, marks it ready for review, merges it with a merge commit, and tells the user. If anything blocks the merge, Claude leaves the pull request open and says what blocks it.
+D-065 is retired. Claude merges a pull request it opens only when the pull request changes nothing but the author's own guide files (the Word guide, its preview and register, and its board card), once it is ready: no merge conflict, every check that runs on it passed, and no review comment left open. A pull request that changes CLAUDE.md, `standards/`, `templates/`, `tools/`, `board/` or a register in `standards/` waits for the owner, Daniel Moreira, to review and merge it. Claude says which applies when it opens the pull request.
+
+## Decisions (D-109)
+
+Every decision ID is in the [decision log](standards/decisions/README.md), with what it is now (rule, record, superseded or retired) and where it went. A new decision takes the next ID there first, then goes into the stream log it concerns, and a new rule goes into this file in the same change. IDs are never reused.
 
 ## Key concepts: use the form the content needs (D-059)
 

@@ -1,0 +1,161 @@
+# Decision log
+
+Every decision ID in the PG Builder, in one place (D-109). The full text of each decision stays in the stream log it was made in, linked in the last column; this log says what each one is now and where it went.
+
+| Field | Value |
+|---|---|
+| IDs | D-001 to D-108; D-057 never used. The next ID is **D-110**. |
+| Owner | Daniel Moreira |
+| Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
+
+## Status
+
+| Status | Meaning | Count |
+|---|---|---|
+| **Rule** | A standing rule. *Goes to* names the rule it belongs to in the consolidated rules. | 45 |
+| **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 45 |
+| **Superseded** | Replaced by a later decision, named in *Goes to*. | 13 |
+| **Retired** | No longer applies. | 4 |
+
+## New decisions
+
+Record every new decision here first, with the next ID, then in the stream log it concerns. A rule goes into the consolidated rules in the same change. Never reuse an ID.
+
+## Ledger
+
+| ID | Date | Decision | Status | Goes to | Note | Full text |
+|---|---|---|---|---|---|---|
+| D-001 | 2026-10-08 | The attached source documents are the source of truth | Rule | Evidence |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-002 | 2026-10-08 | Working title for the first PG: Configure AR Collections Favourites in D365 | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-003 | 2026-10-08 | Folder structure: 01-procedure-guides, 02-screenshot-registers, 03-validation, 04-quality-assurance, 05-project-notes, under a topic folder… | Rule | Folder layout | Folder review to follow (R27) | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-004 | 2026-10-08 | Where readiness or release placement conflicts, the later and stricter assessment governs (sources 1 and 2 over source 0) | Rule | Evidence |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-005 | 2026-10-08 | Source 3.1 governs drafting order | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-006 | 2026-10-08 | PG ID scheme to be decided | Superseded | D-045, D-046 |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-007 | 2026-10-08 | Validation gaps use IDs scoped to each PG (VG-01…) | Rule | Item IDs and the register |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-008 | 2026-10-08 | Figures are numbered per PG and mapped to steps in a separate screenshot register | Rule | Screenshots | Reworded in the review: screen check or screen share; no masking rule | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-009 | 2026-10-08 | Working format is editable Markdown | Superseded | D-013 |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-010 | 2026-10-08 | Legal entity confirmation is a prerequisite, not a procedure step, in non-transactional PGs | Superseded | D-015 |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-011 | 2026-10-08 | Do not create separate "Locate X" steps | Rule | Procedure steps | Review C04: adopted; no separate Locate steps | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-012 | 2026-10-08 | Recording frames confirm locations | Rule | Screenshots | Reworded in the review: screen check or screen share; no masking rule | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-013 | 2026-10-08 | PGs are produced in the PG master template (T1) following the authoring guide (T2) | Rule | Master template and the Word source |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-014 | 2026-10-08 | First PG: process name AR Collections Favorites, giving cover title *D365 F&O: AR Collections Favorites Procedure Guide*. Single standalone topic… | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-015 | 2026-10-08 | Use the template's standard navigation pattern in every procedure: *Check* the Entity, then *Click* Modules | Rule | Navigation pattern and its exceptions |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-016 | 2026-10-08 | The validation register is the guide's question log | Rule | Item IDs and the register |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-017 | 2026-10-08 | No screenshots or placeholders in the Word PG until menu locations are confirmed | Rule | Screenshots | Reworded in the review: screen check or screen share; no masking rule | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-018 | 2026-10-08 | The template has no Troubleshooting section | Rule | Security roles and access | Review C02: one route, the D365 issue form to the BAU Support team | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-019 | 2026-10-14 | Second PG: process name AR Collections Personalized Views | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-020 | 2026-10-14 | Where a control label or location was not captured, the step names the user action without inventing a label | Rule | Evidence |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-021 | 2026-10-14 | Third PG: process name AR Collections Aged Balances | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-022 | 2026-10-14 | Start each new topic and Part on a new page with the heading's *page break before* setting, not a page-break paragraph | Rule | Page breaks | Set while drafting, checked at review; not moved into the template | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-023 | 2026-10-14 | Fourth PG: process name AR Collections Customer Invoices | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-024 | 2026-10-14 | Fifth PG: process name AR Collections Export to Excel | Rule | Navigation pattern and its exceptions |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-025 | 2026-10-14 | Sixth PG: process name AR Collections Notes and Activities | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-026 | 2026-10-14 | First second-batch PG: process name AR Collections Legal Entities | Rule | Navigation pattern and its exceptions |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-027 | 2026-10-14 | Second second-batch PG: process name AR Collections Workspace | Rule | Navigation pattern and its exceptions |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-028 | 2026-10-14 | Third second-batch PG: process name AR Collections Overdue Customers | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-029 | 2026-10-14 | Fourth second-batch PG: process name AR Collections Customer Account | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-030 | 2026-10-14 | Fifth second-batch PG: process name AR Collections Collection Activities | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-031 | 2026-10-14 | Sixth second-batch PG: process name AR Collections Statement Preview | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-032 | 2026-10-14 | Last second-batch PG: process name AR Collections Statement Distribution | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-033 | 2026-10-15 | Validate all 13 guides in one clean-session D365 test, run as a single route that visits each page once (menus once in S2; the Aged balances grid… | Retired | D-109 | Review C03: no clean-session test requirement; a screen check only when evidence is unreadable | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-034 | 2026-10-15 | Collect all non-test answers through one SME question pack: each shared rule is asked once and applied to every guide that uses it | Superseded | D-069, D-085 | Question rounds replaced the question packs | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-035 | 2026-10-23 | Part 2 (source 4) closes the evidence gap for Customer payment journals and customer account transfers: transfer between customers, parent to… | Rule | Evidence |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-036 | 2026-10-23 | Release placement: *Transfer funds between accounts* (rank 27) moves from Release 4 to Release 3, with the new Part 2 items | Retired | — | Proposed, never confirmed; overtaken by the suite plan (D-045) | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-037 | 2026-10-23 | The three Part 2 guides and the reference start as working Markdown drafts | Superseded | D-041 |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-038 | 2026-10-23 | One validation register covers the three Part 2 guides and the reference, because most items are shared | Rule | Item IDs and the register |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-039 | 2026-10-23 | Part 2 roadmap item 17 (partial allocation) is part of the Parent Payment guide | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-040 | 2026-10-23 | New folder 06-reference-guides for reference content (a source 0 content type) | Rule | Folder layout | Folder review to follow (R27) | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-041 | 2026-10-25 | At the user's request, the three Part 2 guides are built in the PG master template as v0.1 SME review drafts before the recording check | Record | — | AR topic drafts, merged and frozen | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-042 | 2026-10-25 | The CPJL controls reference is built from the master template as a Reference Guide (title changed from "Procedure Guide") | Retired | — | Content went into 220 Part 1 | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-043 | 2026-10-25 | Collect the Part 2 and Customer Pools answers through a Part 2 supplement to the SME question pack, with P2- question IDs so it never clashes with… | Superseded | D-069, D-085 | Question rounds replaced the question packs | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-044 | 2026-10-25 | The five legacy O2C procedure guides (sources 5.1 to 5.5) are reference evidence, not a source of truth: they are about a year old and under review | Superseded | D-109 | Review C01: legacy evidence closes an item when nothing newer covers the case and nothing contradicts it | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-045 | 2026-11-01 | One task per topic | Rule | One task, one topic, one guide |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-046 | 2026-11-01 | Guide codes follow the O2C PG Numbering Standard v1.3 (T3) | Superseded | D-070 |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-047 | 2026-11-01 | The PG Command Centre and the PG Delivery Flow are retired | Record | — | Housekeeping | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-048 | 2026-11-01 | 260 O2C Getting Started and 221 Customer Payment Corrections are built now as v0.1 working drafts | Rule | Item IDs and the register |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-049 | 2026-11-01 | 240 Direct Debit is a required guide, to be announced: the code exists in T3 but there is no document yet | Record | — | Guide builds and merges | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-050 | 2026-11-03 | Plan shared with the O2C key stakeholders: | Record | — | People now in the Stakeholder Register (D-108) | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-051 | 2026-11-03 | 230 Collections v2.4 (draft) applies the split now | Record | — | Guide builds and merges | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-052 | 2026-11-03 | 230 Collections v3.0 is built as a working draft | Record | — | Guide builds and merges | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-053 | 2026-11-09 | 240 scope and structure, from the 9 November scoping meeting | Record | — | People now in the Stakeholder Register (D-108) | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-054 | 2026-11-10 | 260 O2C Getting Started v0.2 applies the SME review by Maria Pabalan | Record | — | Guide builds and merges | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-055 | 2026-11-10 | 221 Customer Payment Corrections is withdrawn and merged into 220 Customer Payments v3.0 | Record | — | Guide builds and merges | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-056 | 2026-11-10 | Every file Claude creates or rebuilds for the user starts with CLAUDE- | Rule | File names: CLAUDE- prefix |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-057 | — | Never used (D-072) | Unused | — | Kept unused so IDs are never reused | — |
+| D-058 | 2026-11-13 | The CW1 to D365 Migration - Go-Live Manual is converted to the PG master template as a v0.1 working draft | Record | — | Guide builds and merges | [GL](../../gl-cw1-migration-learning/05-project-notes/Project-Context-and-Decisions.md#3-decisions-log) |
+| D-059 | 2026-11-13 | Key concepts use the form their content needs, not always a two-column table | Rule | Key concepts |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-060 | 2026-11-13 | Internal notes to the author use the template's ACTION: REVIEW REQUIREMENT style | Rule | Notes to the author |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-061 | 2026-11-13 | Bullets use Bullet 1.2, and topic links carry the topic number | Rule | Bullets and topic links | Bullet 1.2 everywhere, including navigation paths; Numbered List 1.1 for numbered lists | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-062 | 2026-11-16 | 220 Customer Payments v3.0 brought in line with D-059 to D-061 | Record | — | Rule roll-outs per guide | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-063 | 2026-11-16 | 230 Collections v3.0 brought in line with D-059 to D-061 | Record | — | Rule roll-outs per guide | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-064 | 2026-11-16 | Claude produces only the Word file of a guide, not the PDF | Rule | Word file only |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-065 | 2026-11-16 | Claude merges every pull request it opens, until the user says otherwise | Retired | D-109 | Retired by the user on 2 December 2026; replaced by the merge rule in D-109 | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-066 | 2026-11-16 | 260 O2C Getting Started v0.2 brought in line with D-059 to D-061 | Record | — | Rule roll-outs per guide | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-067 | 2026-11-17 | Word review comments: one comment per item, and only for open items that still need an answer | Rule | Review comments |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-068 | 2026-11-17 | The PG Builder Board is the single status tracker for every guide in every stream | Rule | The board | D-077 is the board's design record (board README) | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-069 | 2026-11-17 | Questions go to the SME in combined rounds | Rule | Question rounds |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-070 | 2026-11-17 | The PG numbering standards v2.0 come into this repository as the authority for guide codes | Rule | Numbering |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-071 | 2026-11-17 | This conversion is a test of the PG process on another kind of document, so it takes test number T-0001 | Superseded | D-076 |  | [GL](../../gl-cw1-migration-learning/05-project-notes/Project-Context-and-Decisions.md#3-decisions-log) |
+| D-072 | 2026-11-17 | The Vendor Invoices (NZ) showcase is removed | Record | — | Housekeeping | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-073 | 2026-11-17 | 260 O2C Getting Started v0.2: review comments cut under D-067, and the first question round prepared | Record | — | Rule roll-outs per guide | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-074 | 2026-11-17 | 220 Customer Payments v3.0: review comments cut under D-067, and the first question round prepared | Record | — | Rule roll-outs per guide | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-075 | 2026-11-17 | 230 Collections v3.0: review comments cut under D-067, and the first question round drafted | Record | — | Rule roll-outs per guide | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-076 | 2026-11-17 | The test series becomes the Other series, and this guide becomes O-0001 | Rule | Numbering |  | [GL](../../gl-cw1-migration-learning/05-project-notes/Project-Context-and-Decisions.md#3-decisions-log) |
+| D-077 | 2026-11-17 | The board takes the look and card layout of the ChatGPT board, and the questions move onto the cards | Rule | The board | D-077 is the board's design record (board README) | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-078 | 2026-11-18 | Daniel Moreira’s 260 v0.2 of 12 November becomes the master copy | Record | — | Guide builds and merges | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-079 | 2026-11-18 | Questions say where to look, and go out with a clean review copy of the guide | Rule | Question rounds |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-080 | 2026-11-18 | Question references are page numbers | Superseded | Question references | Replaced in the review (C11): questions point to topic, subtopic and step, not pages | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-081 | 2026-11-18 | 220 Part 3 Reports is a quick-access summary | Record | Template: Part 3 | Review C08: quick-access reports summary is the default for every guide | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-082 | 2026-11-18 | Question pages follow Word's layout | Superseded | Question references | Replaced in the review (C11): questions point to topic, subtopic and step, not pages | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-083 | 2026-11-18 | Guides do not name security roles | Rule | Security roles and access |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-084 | 2026-11-18 | No Favorites reminders outside 260 | Rule | Favorites |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-085 | 2026-11-18 | Question rounds ask only what the sources cannot answer | Rule | Question rounds |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-086 | 2026-11-18 | Every topic starts on a new page | Rule | Page breaks | Set while drafting, checked at review; not moved into the template | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-087 | 2026-11-18 | Every subtopic starts on a new page too | Rule | Page breaks | Set while drafting, checked at review; not moved into the template | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-088 | 2026-11-18 | Question pages come from the review copy's layout | Superseded | Question references | Replaced in the review (C11): questions point to topic, subtopic and step, not pages | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-089 | 2026-11-18 | Word's Contents is the authority for question pages | Superseded | Question references | Replaced in the review (C11): questions point to topic, subtopic and step, not pages | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-090 | 2026-11-19 | Round 1 for the SME, under D-085, and comments under D-067 | Record | — | SME answers applied | [GL](../../gl-cw1-migration-learning/05-project-notes/Project-Context-and-Decisions.md#3-decisions-log) |
+| D-091 | 2026-11-22 | 220 round 1 answers applied: Receipting Officers, the direct debit journal in 220, and the write-off rules | Record | — | SME answers applied | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-092 | 2026-11-22 | A new version for each round of answers | Rule | Versions |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-093 | 2026-11-22 | 230 round 1 answers applied; 230 becomes v3.1 | Record | — | SME answers applied | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-094 | 2026-11-22 | 230 2.7 does not name a channel for License Management | Record | Writing rules | Review C05: principle adopted: say what must happen, not how, where the role has its own method | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-095 | 2026-11-22 | Version history rows: SME first, and a few words only | Rule | Versions |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-096 | 2026-11-22 | References to other guides are hyperlinks to the published PG on the Training Hub, and the board tracks them | Rule | Links to other guides |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-097 | 2026-11-23 | 220 and 230 go to the reviewers and the BPO with their open round 2 items marked as placeholders | Record | — | Review C06: not the standard; reviewer and sign-off copies go out clean | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-098 | 2026-11-23 | 260 is released as O2C Getting Started and later becomes the base of a D365 Getting Started guide | Record | — | D365 Getting Started | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-099 | 2026-11-23 | Guides name roles, not people | Rule | Roles, not people | Known roles with names now in the Stakeholder Register (D-108) | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-100 | 2026-11-23 | The review copy is named REVIEW COPY-… | Rule | File names: REVIEW COPY- |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-101 | 2026-11-26 | The discovery becomes two guides | Record | — | D365 Getting Started | [D365](../../d365-getting-started-learning/05-project-notes/Project-Context-and-Decisions.md#2-decisions-log) |
+| D-102 | 2026-11-26 | High-level and general guides take the 100 series | Record | Numbering | Review C09: record the 100-series family in the register as planned | [D365](../../d365-getting-started-learning/05-project-notes/Project-Context-and-Decisions.md#2-decisions-log) |
+| D-103 | 2026-11-26 | 260 O2C Getting Started stays as it is | Record | — | D365 Getting Started | [D365](../../d365-getting-started-learning/05-project-notes/Project-Context-and-Decisions.md#2-decisions-log) |
+| D-104 | 2026-11-26 | Copilot and AI features are out of both guides | Record | — | D365 Getting Started | [D365](../../d365-getting-started-learning/05-project-notes/Project-Context-and-Decisions.md#2-decisions-log) |
+| D-105 | 2026-11-26 | The cards come before the tickets | Record | Intake | Review C07: cards may come first, but nothing is drafted until an ADO ticket is linked | [D365](../../d365-getting-started-learning/05-project-notes/Project-Context-and-Decisions.md#2-decisions-log) |
+| D-106 | 2026-11-26 | Ken Lee is the BPO and PG approver for high-level D365 guides | Record | — | People now in the Stakeholder Register (D-108) | [D365](../../d365-getting-started-learning/05-project-notes/Project-Context-and-Decisions.md#2-decisions-log) |
+| D-107 | 2026-11-27 | 230: a failed statement delivery gets high-level guidance only | Record | Writing rules | Review C05: principle adopted: say what must happen, not how, where the role has its own method | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-108 | 2026-12-02 | The PG Stakeholder Register lists who is involved in each stream's guides | Rule | Stakeholder Register and approvers |  | [AR](../../ar-collections-learning/05-project-notes/Project-Context-and-Decisions.md#8-decisions-log) |
+| D-109 | 2026-12-02 | The rules review: one decision log, consolidated rules, retirements and the owner's calls | Rule | All rules | Applied in batches; see below | This log |
+
+## D-109: the rules review of 2 December 2026
+
+Daniel Moreira reviewed every rule and decision (49 rows) on 2 December 2026. Outcomes, applied in batches:
+
+1. **One decision log** (this file) and a ledger of every ID. *Batch 1.*
+2. **Retirements:** superseded and retired IDs marked above. D-065 (Claude merges its own pull requests) is retired: Claude merges a pull request that changes only the author's own guide files, once its checks pass; a change to CLAUDE.md, `standards/`, `templates/` or a register waits for the owner's approval. *Batch 2.*
+3. **One ruleset:** duplicates merged into CLAUDE.md; the README and the board point to it. *Batch 3.*
+4. **Roles and the Stakeholder Register:** names become roles; cards take the BPO and approver from the register (D-108). *Batch 4.*
+5. **The owner's calls:**
+   - Legacy evidence closes an item when nothing newer covers the same case and nothing contradicts it; the SME's final review is the check (replaces D-044).
+   - One support route: the D365 issue form, which goes to the BAU Support team, for access problems and faults alike.
+   - No clean-session test requirement. A screen check is asked for only when the evidence cannot be read, such as a low-quality screenshot or an unreadable recording. Items routed to the test are closed from the recording or screenshots where they show the answer, otherwise go to the SME's final review, and become a screen check only if neither settles them.
+   - No separate *Locate* steps: where to find something goes in the action step's Description (D-011 adopted).
+   - Where the role already has a working method, the guide says what must happen, not how (D-094, D-107).
+   - Reviewer and sign-off copies go out complete, with no inline annotations or ACTION placeholders; SME question-round copies keep their notes to the author.
+   - A card may be created before its ticket, but nothing is drafted until an ADO ticket is linked.
+   - Part 3 Reports is a quick-access summary in every guide (D-081).
+   - The 100-series family for high-level guides is recorded in the numbering register as planned (D-102).
+   - Questions point to the place, not the page: *Topic 2 > 2.1 > step 11*, or *Part 1 > Key concepts > Settlement* (replaces D-080, D-082, D-088, D-089).
+   - Screenshots: used where they add context, captured in a screen check or screen share, and tracked in the screenshot register until captured. No fixed masking rule: sensitive data is raised by the SME or BPO.
+   - Bulleted lists use **Bullet 1.2** everywhere, navigation paths included; numbered lists use **Numbered List 1.1**.
+   - Page breaks stay as they are: *Page break before* on each heading, set while drafting.
+   *Batch 5, with the template.*
+6. **Folder layout:** reviewed separately after batch 4.
