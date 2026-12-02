@@ -13,7 +13,7 @@ It is private to its owner. Anyone the owner shares it with can view it; only th
 | PG Board | One card per guide, in the lane for whose turn it is. Each card shows its streams, its ticket, shared draft and Training Hub links (a red **Draft?** or **Hub?** means the link is missing), its SME questions, the next action and the repository files. Blocked and Withdrawn guides open from the pills above the board. Any column can be hidden with its eye icon. |
 | PG Weekly Sync | Meeting notes. Claude turns new notes into decisions, actions and proposed card changes. |
 | PG Numbering | A read-only view of the master register in [`standards/numbering/`](../standards/numbering/). |
-| How we work | The process, the lanes, the question and comment rules, roles, and where things live. |
+| How we work | A holding page with the lanes, until it is rebuilt from [`standards/rules/PG-Rules.md`](../standards/rules/PG-Rules.md) (D-109). |
 
 **Questions live on each card** (D-077). The card's questions link (for example *6 open questions*, with *Not sent yet*, *Sent · awaiting SME*, *Answers to apply* or *On hold*) opens a popup for that ticket: copy the questions, edit them, mark them sent, or paste the SME's answers. A card with no questions can have them added the same way.
 
