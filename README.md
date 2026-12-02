@@ -36,6 +36,7 @@ templates/                   PG master template and authoring guide (unchanged)
 board/                       The PG Builder Board page and its data model (D-068)
 standards/numbering/         PG numbering standards and the master register (D-070)
 standards/stakeholders/      PG stakeholder register: BPOs, reviewers and SMEs by stream (D-108)
+standards/decisions/         The decision log: every decision ID, its status and where it went (D-109)
 ```
 
 Each topic has its own folder with the same internal structure:
@@ -127,7 +128,7 @@ Higher-risk topics (settlement, write-offs, customer maintenance, exclusions, pa
 - Every guide is a Save As copy of the master template, completed according to the authoring guide.
 - Each task is one topic. Topic drafts merge into their destination guide, and a task never appears in two guides; other guides link to it (D-045).
 - The Word file is the editable source.
-- Claude delivers the Word file only; the user makes the PDFs (D-064). Claude merges the pull requests it opens until told otherwise (D-065). See [CLAUDE.md](CLAUDE.md).
+- Claude delivers the Word file only; the user makes the PDFs (D-064). Claude merges only pull requests that change the author's own guide files; changes to the rules, standards, templates, tools or the board wait for the owner (D-109). See [CLAUDE.md](CLAUDE.md).
 - Key concepts use the form their content needs: a table with any number of columns, paragraphs, or a bulleted or numbered list (D-059; see [CLAUDE.md](CLAUDE.md)).
 - Notes to the author in a draft (gaps, "to be confirmed") use the template's `ACTION: REVIEW REQUIREMENT` style and are removed before publication (D-060; see [CLAUDE.md](CLAUDE.md)).
 - A Markdown preview sits beside it for review on GitHub. Update the preview after the Word file changes.

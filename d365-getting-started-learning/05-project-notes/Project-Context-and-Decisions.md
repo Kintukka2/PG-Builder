@@ -28,6 +28,8 @@ The topic lists are proposals for drafting; the subtopics are in the discovery m
 
 ## 2. Decisions log
 
+> The status of every decision ID (rule, record, superseded or retired) and where it went is in the [decision log](../../standards/decisions/README.md) (D-109).
+
 | ID | Date | Decision | Rationale | Status |
 |---|---|---|---|---|
 | D-101 | 2026-11-26 | **The discovery becomes two guides.** *D365 F&O Getting Started* teaches the shared system skills (pages, workspaces, filtering, views, records, Excel, reports, attachments, workflow, alerts, help) to **all D365 users**. *D365 Finance Basics* teaches the finance concepts and tasks (dimensions and the account field, journals, vouchers, periods and dates, finding and reversing posted transactions) to **finance users**, with Getting Started as its prerequisite. The split follows section 1. If it does not work, the two can be consolidated later. | User (decisions 3 and 5 on the discovery map: "lets try go for 2"; "the audience will be all D365 users … then we could have a topic thats more finance focused"). Claude recommended placing the finance-focused content in the second guide rather than as a topic inside Getting Started, so the basic guide stays short for every user and the finance guide can go deeper. | Adopted |
