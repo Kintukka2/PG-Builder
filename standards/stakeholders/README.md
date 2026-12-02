@@ -16,6 +16,7 @@ Who is involved in each stream's procedure guides: the business process owners (
 - **On a new card or guide update:** Claude fills in the BPO and approver from this register and suggests reviewers and SMEs from the stream; the PG owner confirms them. Program leadership is never suggested.
 - **Guides name roles, never people** (D-099). This register holds the people; a guide uses their role, for example **Group Billing and Credit Manager**.
 - **Job titles** are as Teams lists them. Titles starting with *Acting* may change.
+- **On the board:** the *PG Stakeholders* tab shows this register read-only, from a copy in the board's `meta/stakeholders`, refreshed whenever the register changes.
 
 ## Default approvers
 

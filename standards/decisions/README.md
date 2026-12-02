@@ -143,7 +143,7 @@ Daniel Moreira reviewed every rule and decision (49 rows) on 2 December 2026. Ou
 1. **One decision log** (this file) and a ledger of every ID. *Batch 1.*
 2. **Retirements:** superseded and retired IDs marked above. D-065 (Claude merges its own pull requests) is retired: Claude merges a pull request that changes only the author's own guide files, once its checks pass; a change to CLAUDE.md, `standards/`, `templates/` or a register waits for the owner's approval. *Batch 2.*
 3. **One ruleset:** every standing rule in [`standards/rules/PG-Rules.md`](../rules/PG-Rules.md), including the owner's calls below; CLAUDE.md imports it and keeps only how Claude works; the README points to it; the board's *How we work* tab is a holding page until it is rebuilt from the ruleset. *Batch 3, done.*
-4. **Roles and the Stakeholder Register:** names become roles; cards take the BPO and approver from the register (D-108). *Batch 4.*
+4. **Roles and the Stakeholder Register:** names become roles; cards take the BPO and approver from the register (D-108). The board has a *PG Stakeholders* tab, fills the BPO and approver on a new card from the register, and shows the approver as the BPO or their nominee; empty BPOs on existing cards are filled in. *Batch 4, done.*
 5. **The owner's calls:**
    - Legacy evidence closes an item when nothing newer covers the same case and nothing contradicts it; the SME's final review is the check (replaces D-044).
    - One support route: the D365 issue form, which goes to the BAU Support team, for access problems and faults alike.
