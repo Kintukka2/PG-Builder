@@ -64,7 +64,7 @@ button.pill{cursor:pointer}
 .stream{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:3px 6px;background:var(--gray-bg);color:var(--gray);border:0}
 .s-o2c{background:var(--green-bg);color:var(--green)}.s-r2r{background:var(--purple-soft);color:#65539d}
 .s-p2p{background:var(--orange-bg);color:var(--orange)}.s-tax{background:var(--red-bg);color:var(--red)}
-.s-rcti{background:var(--blue-bg);color:var(--blue)}.s-procurement{background:var(--teal-bg);color:var(--teal)}
+.s-rcti{background:var(--blue-bg);color:var(--blue)}.s-general{background:var(--purple-soft);color:var(--purple-ink)}.s-procurement{background:var(--teal-bg);color:var(--teal)}
 .s-links{background:var(--purple-soft);color:var(--purple-ink);cursor:pointer}
 .s-links.warn{background:var(--amber-bg);color:var(--amber)}
 
@@ -227,6 +227,7 @@ tr:last-child td{border-bottom:0}
       <a href="#board" data-tab="board">PG Board</a>
       <a href="#weekly-sync" data-tab="weekly-sync">PG Weekly Sync</a>
       <a href="#numbering" data-tab="numbering">PG Numbering</a>
+      <a href="#stakeholders" data-tab="stakeholders">PG Stakeholders</a>
       <a href="#how-we-work" data-tab="how-we-work">How we work</a>
     </nav>
   </div>
@@ -265,6 +266,10 @@ tr:last-child td{border-bottom:0}
     <div id="numbering" class="panel"></div>
   </section>
 
+  <section class="panel" id="panel-stakeholders" hidden>
+    <div id="stakeholders" class="panel"></div>
+  </section>
+
   <section class="panel" id="panel-how-we-work" hidden>
     <div class="prose">
       <p class="eyebrow" style="color:var(--muted)">How we work</p>
@@ -298,9 +303,11 @@ tr:last-child td{border-bottom:0}
       <fieldset><legend>Streams</legend><div class="opts" id="f-streams"></div>
         <div class="addrow"><input id="f-newstream" type="text" placeholder="Add another stream" aria-label="Add another stream"><button class="btn small" type="button" id="f-addstream">Add</button></div>
       </fieldset>
-      <label>Source contributor<input id="f-source" type="text"></label>
-      <label>Approving SME<input id="f-approver" type="text"></label>
-      <label>BPO<input id="f-bpo" type="text"></label>
+      <label>SME / source contributor<input id="f-source" type="text" list="dl-sme"></label>
+      <label>Approver (the BPO or their nominee)<input id="f-approver" type="text" list="dl-appr"></label>
+      <label>BPO<input id="f-bpo" type="text" list="dl-bpo"></label>
+      <div class="full" id="f-peoplehint"><button class="btn small" type="button" id="f-fill">Fill BPO and approver from the stakeholder register</button> <span class="hint" id="f-fillnote"></span>
+        <datalist id="dl-bpo"></datalist><datalist id="dl-appr"></datalist><datalist id="dl-sme"></datalist></div>
       <label>Ticket number<input id="f-ticket" type="text" inputmode="numeric"></label>
       <label>Guide code<input id="f-code" type="text" maxlength="12" placeholder="220, O-0001 or blank"></label>
       <label>Latest version<input id="f-version" type="text"></label>
@@ -440,15 +447,15 @@ const STAGES=[
 const SIDE=[{id:'blocked',name:'Blocked',desc:'Waiting on something outside the PG work.'},{id:'withdrawn',name:'Withdrawn',desc:'Not going ahead as a separate guide.'}];
 const ALL=[...STAGES,...SIDE];
 const STAGE_NAME=Object.fromEntries(ALL.map(s=>[s.id,s.name]));
-const STREAMS=['O2C','P2P','Procurement','RCTI','R2R','Tax','Other'];
+const STREAMS=['O2C','P2P','Procurement','RCTI','R2R','Tax','General','Other'];
 const REPO_LINKS=[['word','Word'],['preview','Preview'],['register','Register'],['decisions','Decisions']];
 const LINK_KEYS=['word','preview','register','decisions','draft','hub'];
 const TEXT_FIELDS=['title','code','source','approver','bpo','ticket','version','assignedTo','next','notes'];
-const LABEL={title:'Guide name',code:'Guide code',stage:'Stage',confirmed:'Stage confirmed',streams:'Streams',source:'Source contributor',approver:'Approving SME',bpo:'BPO',ticket:'Ticket number',version:'Latest version',assignedTo:'Assigned to',next:'Next action',notes:'Notes',links:'Links',references:'Reference links'};
+const LABEL={title:'Guide name',code:'Guide code',stage:'Stage',confirmed:'Stage confirmed',streams:'Streams',source:'SME / source contributor',approver:'Approver',bpo:'BPO',ticket:'Ticket number',version:'Latest version',assignedTo:'Assigned to',next:'Next action',notes:'Notes',links:'Links',references:'Reference links'};
 const HIDE_KEY='pg-board-hidden-lanes';
 
 const S={guides:new Map(),rounds:new Map(),meetings:new Map(),log:[],register:null,sync:null,settings:{},
-  loaded:false,db:null,user:null,me:null,canWrite:true,tab:'board',editing:null,noteFor:null,q:null,
+  stake:null,loaded:false,db:null,user:null,me:null,canWrite:true,tab:'board',editing:null,noteFor:null,q:null,
   filter:{q:'',streams:new Set()},profiles:{},hidden:new Set()};
 const $=id=>document.getElementById(id);
 try{ const h=JSON.parse(localStorage.getItem(HIDE_KEY)||'[]'); if(Array.isArray(h)) h.forEach(x=>S.hidden.add(x)); }catch(_){}
@@ -613,7 +620,7 @@ function card(g){
       refs.length?el('button',{class:'stream s-links'+(warn?' warn':''),type:'button',onclick:()=>openGuide(g.id,'refs'),title:warn?'A linked document needs checking':'Reference links'},warn?'Links !':'Links'):null),
     topLinks(g)));
   c.append(el('button',{class:'title',type:'button',onclick:()=>openGuide(g.id)},g.title||'Untitled guide'));
-  c.append(el('div',{class:'people'},'Approver · '+(g.approver||'not set')));
+  c.append(el('div',{class:'people'},peopleLine(g)));
   const it=g.items;
   const pills=[...questionPills(g),linksPill(g),
     it&&it.open?el('span',{class:'pill',title:'Open items in the validation register'},plural(it.open,'item')+' open'+(it.blocking?' · '+it.blocking+' blocking':'')):null,
@@ -741,12 +748,13 @@ function openGuide(id,focus){
   if(it&&it.open!=null) $('f-items').append(el('p',{class:'hint',style:'font-size:13px'},'Validation register: '+it.open+' guide-level items open'+(it.blocking!=null?' ('+it.blocking+' blocking)':'')+(it.comments!=null?'; '+it.comments+' Word review comments':'')+'. Claude keeps these counts in step with the register.'));
   const qbox=$('f-questions'); qbox.replaceChildren();
   if(id){ const r=activeRound(id); qbox.append(el('div',{class:'pills'},el('span',{class:'hint',style:'font-size:12px;font-weight:600;color:var(--ink);margin-right:4px'},'SME questions'),questionPills(g))); if(r&&r.statusNote) qbox.append(el('p',{class:'hint',style:'margin-top:6px'},r.statusNote)); }
+  peopleLists(); $('f-fillnote').textContent='';
   $('f-refs').replaceChildren(...(g.references||[]).map(refRow));
   if(!(g.references||[]).length) $('f-refs').append(el('p',{class:'hint',id:'refEmpty'},'No reference links recorded yet. This does not mean the guide contains no links.'));
   if(id) renderHistory(g); else $('f-history').replaceChildren(el('li',null,'Updates appear here once the guide is saved.'));
   const ro=!S.canWrite;
   $('guideForm').querySelectorAll('input,select,textarea').forEach(i=>i.disabled=ro);
-  ['guideSave','f-addref','f-addstream'].forEach(b=>$(b).hidden=ro);
+  ['guideSave','f-addref','f-addstream','f-fill'].forEach(b=>$(b).hidden=ro);
   $('guideDlg').showModal();
   if(focus==='refs') setTimeout(()=>$('refSection').scrollIntoView({block:'start'}),60);
 }
@@ -909,6 +917,62 @@ $('meetingForm').addEventListener('submit',e=>{
   $('meetingDlg').close(); enqueue(async()=>{ await S.db.collection('meetings').add(m); toast('Meeting notes saved'); });
 });
 
+/* ---------- stakeholders (D-108) ---------- */
+const REG_STREAM={General:'General',O2C:'O2C',P2P:'P2P',RCTI:'P2P',Procurement:'Procurement',R2R:'R2R',Tax:'Tax'};
+function regPerson(id){ const R=S.stake; return R&&(R.people||[]).find(p=>p.id===id); }
+function regName(id){ const p=regPerson(id); return p?p.name:''; }
+function regFor(streams){
+  const R=S.stake; if(!R) return null;
+  for(const s of streams||[]){
+    const rs=REG_STREAM[s]; if(!rs) continue;
+    const ap=(R.approvers||[]).find(a=>a.stream===rs); if(!ap) continue;
+    const bpos=[].concat(ap.default||[]).map(regName).filter(Boolean);
+    const entries=(R.entries||[]).filter(e=>e.stream===rs&&e.scope!=='Program');
+    const pick=t=>entries.filter(e=>(e.types||[]).includes(t)).map(e=>regName(e.person)).filter(Boolean);
+    return {stream:rs,bpo:bpos.join('; '),approver:ap.nominee?regName(ap.nominee):bpos.join('; '),nominee:!!ap.nominee,smes:pick('SME'),reviewers:pick('Reviewer'),bpos};
+  }
+  return null;
+}
+function peopleLine(g){
+  const a=g.approver, b=g.bpo;
+  if(!a&&!b) return 'Approver · not set';
+  if(!a) return 'BPO · '+b+' · approver not set';
+  if(!b||a===b) return 'Approver · '+a+(b?' (BPO)':'');
+  return 'Approver · '+a+' for BPO '+b;
+}
+function checkedStreams(){ return [...$('f-streams').querySelectorAll('input:checked')].map(i=>i.value); }
+function peopleLists(){
+  const r=regFor(checkedStreams());
+  const opts=(id,names)=>$(id).replaceChildren(...[...new Set(names)].map(n=>el('option',{value:n})));
+  opts('dl-bpo',r?r.bpos:[]); opts('dl-appr',r?[r.approver,...r.bpos,...r.reviewers]:[]); opts('dl-sme',r?r.smes:[]);
+  $('f-fill').disabled=!r;
+  $('f-fill').title=r?'From the '+r.stream+' section of the stakeholder register':(S.stake?'No register entry for the ticked streams':'The stakeholder register is not on the board yet');
+}
+function fillPeople(onlyEmpty){
+  const r=regFor(checkedStreams()); if(!r) return;
+  if(!onlyEmpty||!$('f-bpo').value.trim()) $('f-bpo').value=r.bpo;
+  if(!onlyEmpty||!$('f-approver').value.trim()) $('f-approver').value=r.approver;
+  $('f-fillnote').textContent='Filled from the '+r.stream+' register'+(r.nominee?' (the BPO’s nominee approves)':'')+'. Confirm before saving.';
+}
+$('f-fill').addEventListener('click',()=>fillPeople(false));
+$('f-streams').addEventListener('change',()=>{ peopleLists(); if(!S.editing) fillPeople(true); });
+function renderStakeholders(){
+  const host=$('stakeholders'), R=S.stake; host.replaceChildren();
+  host.append(el('div',null,el('h2',{style:'font-size:22px;color:var(--band)'},'PG Stakeholders'),
+    el('p',{class:'hint',style:'font-size:14px;margin-top:4px;max-width:74ch'},'A read-only view of the stakeholder register'+(R&&R.version?' v'+R.version:'')+': who is involved in each stream’s guides. It is guidance, not a fixed list. The register in the repository (standards/stakeholders) is the authority; ask in chat to change it. Guides themselves name roles, never people.')));
+  if(!R){ host.append(el('div',{class:'notice'},S.loaded?'The register has not been loaded onto the board yet.':'Loading the register…')); return; }
+  const nm=id=>regName(id)||id;
+  host.append(el('section',{class:'series'},el('h3',null,'Default approvers'),el('p',{class:'hint',style:'font-size:13.5px;max-width:74ch'},'The stream’s BPO approves a guide by default and may nominate someone to review it for them.'),
+    el('div',{class:'table-wrap'},el('table',null,el('thead',null,el('tr',null,el('th',null,'Stream'),el('th',null,'BPO (default approver)'),el('th',null,'Nominated reviewer'))),
+      el('tbody',null,(R.approvers||[]).map(a=>el('tr',null,el('td',null,a.stream),el('td',null,[].concat(a.default||[]).map(nm).join(' or ')),el('td',null,a.nominee?nm(a.nominee):'—'))))))));
+  for(const st of R.streams||[]){
+    const es=(R.entries||[]).filter(e=>e.stream===st.stream); if(!es.length) continue;
+    host.append(el('section',{class:'series'},el('h3',null,st.stream+' · '+st.name+(st.series?' ('+st.series+')':'')),st.note?el('p',{class:'hint',style:'font-size:13.5px'},st.note):null,
+      el('div',{class:'table-wrap'},el('table',null,el('thead',null,el('tr',null,el('th',null,'Name'),el('th',null,'Job title'),el('th',null,'Stakeholder type'))),
+        el('tbody',null,es.map(e=>{const p=regPerson(e.person)||{}; return el('tr',null,el('td',null,p.name||e.person),el('td',null,p.title||''),el('td',null,(e.types||[]).join('; ')));}))))));
+  }
+}
+
 /* ---------- numbering ---------- */
 function renderNumbering(){
   const host=$('numbering'), R=S.register; host.replaceChildren();
@@ -935,7 +999,7 @@ function renderNumbering(){
 }
 
 /* ---------- routing ---------- */
-const TABS=['board','weekly-sync','numbering','how-we-work'];
+const TABS=['board','weekly-sync','numbering','stakeholders','how-we-work'];
 function route(){
   const t=(location.hash||'').replace('#',''); S.tab=TABS.includes(t)?t:'board';
   TABS.forEach(x=>$('panel-'+x).hidden=x!==S.tab);
@@ -944,7 +1008,7 @@ function route(){
 }
 function render(){
   renderSync();
-  if(S.tab==='board') renderBoard(); else if(S.tab==='weekly-sync') renderMeetings(); else if(S.tab==='numbering') renderNumbering();
+  if(S.tab==='board') renderBoard(); else if(S.tab==='weekly-sync') renderMeetings(); else if(S.tab==='numbering') renderNumbering(); else if(S.tab==='stakeholders') renderStakeholders();
   if($('qDlg').open&&S.q&&!S.q.form&&$('qText').readOnly){ if(S.q.round&&S.rounds.has(S.q.round.id)) S.q.round=S.rounds.get(S.q.round.id); renderQ(); }
   if($('linkDlg').open&&S.lnk) renderLinks();
 }
@@ -974,7 +1038,7 @@ async function boot(){
   db.collection('guides').onSnapshot(s=>{ S.guides=new Map(s.docs.map(d=>[d.id,{id:d.id,...d.data()}])); mark('guides',s); },fail);
   db.collection('rounds').onSnapshot(s=>{ S.rounds=new Map(s.docs.map(d=>[d.id,{id:d.id,...d.data()}])); mark('rounds',s); },fail);
   db.collection('meetings').onSnapshot(s=>{ S.meetings=new Map(s.docs.map(d=>[d.id,{id:d.id,...d.data()}])); mark('meetings',s); },fail);
-  db.collection('meta').onSnapshot(s=>{ S.register=null; S.sync=null; S.settings={}; s.docs.forEach(d=>{ if(d.id==='register') S.register=d.data(); if(d.id==='sync') S.sync=d.data(); if(d.id==='settings') S.settings=d.data()||{}; }); mark('meta',s); },fail);
+  db.collection('meta').onSnapshot(s=>{ S.register=null; S.stake=null; S.sync=null; S.settings={}; s.docs.forEach(d=>{ if(d.id==='register') S.register=d.data(); if(d.id==='stakeholders') S.stake=d.data(); if(d.id==='sync') S.sync=d.data(); if(d.id==='settings') S.settings=d.data()||{}; }); mark('meta',s); },fail);
   db.collection('log').orderBy('at','desc').limit(500).onSnapshot(s=>{ S.log=s.docs.map(d=>({id:d.id,...d.data()})); render(); },fail);
 }
 boot();

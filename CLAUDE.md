@@ -21,7 +21,7 @@ The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) page c
 - **Start of a session that touches guides:** read what changed since `meta/sync.lastSyncAt`: `log` entries not written by `claude`, rounds with status `answered`, and meetings with `processed: false`. Carry them into the repository, then set `meta/sync.lastSyncAt`.
 - **Every change Claude commits to a guide updates its card in the same turn:** lane, version, next action, item counts and links, plus a `log` entry with `by: "claude"`.
 - **Lanes:** Claude never moves a card to Sent for sign-off, Ready to publish or Published, and never marks a round sent, unless the owner says it happened. A lane Claude infers gets `confirmed: false`.
-- **Numbering** is read-only on the board. When the register in `standards/numbering/` changes, refresh `meta/register` in the same turn.
+- **Numbering and stakeholders** are read-only on the board. When the register in `standards/numbering/` or `standards/stakeholders/` changes, refresh `meta/register` or `meta/stakeholders` in the same turn.
 - **Page code:** before republishing the board, read the live version and work from it.
 
 ## Tools

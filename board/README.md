@@ -13,6 +13,7 @@ It is private to its owner. Anyone the owner shares it with can view it; only th
 | PG Board | One card per guide, in the lane for whose turn it is. Each card shows its streams, its ticket, shared draft and Training Hub links (a red **Draft?** or **Hub?** means the link is missing), its SME questions, the next action and the repository files. Blocked and Withdrawn guides open from the pills above the board. Any column can be hidden with its eye icon. |
 | PG Weekly Sync | Meeting notes. Claude turns new notes into decisions, actions and proposed card changes. |
 | PG Numbering | A read-only view of the master register in [`standards/numbering/`](../standards/numbering/). |
+| PG Stakeholders | A read-only view of the [stakeholder register](../standards/stakeholders/README.md): the default approver of each stream and who is involved in each stream's guides (D-108). |
 | How we work | A holding page with the lanes, until it is rebuilt from [`standards/rules/PG-Rules.md`](../standards/rules/PG-Rules.md) (D-109). |
 
 **Questions live on each card** (D-077). The card's questions link (for example *6 open questions*, with *Not sent yet*, *Sent · awaiting SME*, *Answers to apply* or *On hold*) opens a popup for that ticket: copy the questions, edit them, mark them sent, or paste the SME's answers. A card with no questions can have them added the same way.
@@ -30,6 +31,7 @@ It is private to its owner. Anyone the owner shares it with can view it; only th
 | `meetings` | any id | `date`, `title`, `notes`, `decisions`, `actions`, `guideIds[]`, `processed` |
 | `log` | any id | `at`, `by` (a viewer id, `claude` or `chatgpt`), `guideId`, `kind` (`edit`, `note`, `round`, `create`), `text` |
 | `meta` | `register` | A copy of `PG_Numbering_Master_Register.json` |
+| `meta` | `stakeholders` | A copy of `PG_Stakeholder_Register.json` (D-108) |
 | `meta` | `sync` | `lastSyncAt`, `by`, `note` |
 | `meta` | `settings` | `adoPattern` (the ADO work item link, with `{id}` for the ticket number) |
 
@@ -39,10 +41,14 @@ It is private to its owner. Anyone the owner shares it with can view it; only th
 
 1. **Start of session:** read `meta/sync`, then the `log` entries newer than `lastSyncAt` that are not by `claude`, the rounds with status `answered` and the meetings with `processed: false`. Carry them into the repository, then update `meta/sync`.
 2. **After any change to a guide:** update its card (lane, version, next action, item counts, links) and add a `log` entry with `by: "claude"`, in the same turn as the commit.
-3. **When the numbering register changes:** refresh `meta/register`.
+3. **When the numbering register changes:** refresh `meta/register`. **When the stakeholder register changes:** refresh `meta/stakeholders`.
 
 Claude never moves a card to Sign-off, Ready to publish or Published, and never marks a round sent, unless the user says it happened.
 
 ## Origin
 
 Seeded on 2026-11-17 from the board kept in ChatGPT (23 cards, one meeting, the 240 questions), brought in line with this repository, plus the CW1 manual (now O-0001). The ChatGPT board is no longer updated. Each imported card keeps its ChatGPT history.
+
+## People on a card (D-108)
+
+`bpo` is the stream's BPO and `approver` the person who approves the guide: the BPO by default, or the person they nominate. `source` is the SME or source contributor. On a new card, ticking a stream fills the BPO and approver from the stakeholder register, and the edit form offers the register's names for each field; the PG owner confirms them before saving. The card shows *Approver · Maria Pabalan for BPO Christopher Clarke* when a nominee approves.
