@@ -36,4 +36,4 @@ Documents that are not procedure guides, such as go-live manuals and cutover run
 
 | O-number | Document | Allocated | Status |
 |---|---|---|---|
-| O-0001 | CW1 to D365 Migration (allocated as T-0001, renumbered by D-076) | 2026-11-17 | v0.1 working draft ([folder](../../gl-cw1-migration-learning/)) |
+| O-0001 | CW1 to D365 Migration (allocated as T-0001, renumbered by D-076) | 2026-11-17 | v0.1 working draft ([folder](../../streams/other/o-0001-cw1-to-d365-migration/)) |
