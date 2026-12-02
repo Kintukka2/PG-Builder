@@ -64,7 +64,7 @@ button.pill{cursor:pointer}
 .stream{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:3px 6px;background:var(--gray-bg);color:var(--gray);border:0}
 .s-o2c{background:var(--green-bg);color:var(--green)}.s-r2r{background:var(--purple-soft);color:#65539d}
 .s-p2p{background:var(--orange-bg);color:var(--orange)}.s-tax{background:var(--red-bg);color:var(--red)}
-.s-rcti{background:var(--blue-bg);color:var(--blue)}.s-procurement{background:var(--teal-bg);color:var(--teal)}
+.s-rcti{background:var(--blue-bg);color:var(--blue)}.s-general{background:var(--purple-soft);color:var(--purple-ink)}.s-procurement{background:var(--teal-bg);color:var(--teal)}
 .s-links{background:var(--purple-soft);color:var(--purple-ink);cursor:pointer}
 .s-links.warn{background:var(--amber-bg);color:var(--amber)}
 
@@ -447,7 +447,7 @@ const STAGES=[
 const SIDE=[{id:'blocked',name:'Blocked',desc:'Waiting on something outside the PG work.'},{id:'withdrawn',name:'Withdrawn',desc:'Not going ahead as a separate guide.'}];
 const ALL=[...STAGES,...SIDE];
 const STAGE_NAME=Object.fromEntries(ALL.map(s=>[s.id,s.name]));
-const STREAMS=['O2C','P2P','Procurement','RCTI','R2R','Tax','Other'];
+const STREAMS=['O2C','P2P','Procurement','RCTI','R2R','Tax','General','Other'];
 const REPO_LINKS=[['word','Word'],['preview','Preview'],['register','Register'],['decisions','Decisions']];
 const LINK_KEYS=['word','preview','register','decisions','draft','hub'];
 const TEXT_FIELDS=['title','code','source','approver','bpo','ticket','version','assignedTo','next','notes'];
@@ -918,7 +918,7 @@ $('meetingForm').addEventListener('submit',e=>{
 });
 
 /* ---------- stakeholders (D-108) ---------- */
-const REG_STREAM={O2C:'O2C',P2P:'P2P',RCTI:'P2P',Procurement:'Procurement',R2R:'R2R',Tax:'Tax'};
+const REG_STREAM={General:'General',O2C:'O2C',P2P:'P2P',RCTI:'P2P',Procurement:'Procurement',R2R:'R2R',Tax:'Tax'};
 function regPerson(id){ const R=S.stake; return R&&(R.people||[]).find(p=>p.id===id); }
 function regName(id){ const p=regPerson(id); return p?p.name:''; }
 function regFor(streams){

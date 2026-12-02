@@ -5,7 +5,7 @@ Who is involved in each stream's procedure guides: the business process owners (
 | Field | Value |
 |---|---|
 | Authority | [`PG_Stakeholder_Register.json`](PG_Stakeholder_Register.json). This page is its readable view; they change together. |
-| Version | 0.1 (2026-12-02) |
+| Version | 0.2 (2026-12-02): General stream added (D-106) |
 | Owner | Daniel Moreira, as for the [numbering register](../numbering/README.md) |
 | Source | Copilot directory lookups (job titles as listed in Teams) and its stakeholder table of 2 December 2026, reviewed and curated by the register owner |
 
@@ -27,6 +27,7 @@ Who is involved in each stream's procedure guides: the business process owners (
 | Procurement | Wayne Louys | — |
 | R2R | Sarah Ge or Joe Turner | Ken Lee |
 | Tax | Gareth Kirkby or Eric Yuen | — |
+| General | Ken Lee | — |
 
 ## Stakeholders by stream
 
@@ -92,6 +93,14 @@ Who is involved in each stream's procedure guides: the business process owners (
 | Ciara Brady | Tax Manager - Indirect Tax | SME |
 | Maria Pabalan | Senior Collections Specialist | SME |
 | Ryan Zhang | Tax Manager | SME |
+
+### General: High-level D365 guides (100, planned)
+
+Guides for every D365 user, such as D365 F&O Getting Started and D365 Finance Basics (D-101, D-106).
+
+| Name | Teams job title | Stakeholder type |
+|---|---|---|
+| Ken Lee | Finance Transformation Leader | BPO |
 
 ### P2A: Plan to Analyze
 

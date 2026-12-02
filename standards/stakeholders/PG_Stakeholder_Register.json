@@ -1,6 +1,6 @@
 {
  "register": "PG stakeholder register",
- "version": "0.1",
+ "version": "0.2",
  "date": "2026-12-02",
  "owner": "Daniel Moreira",
  "decision": "D-108",
@@ -37,6 +37,12 @@
    "stream": "Tax",
    "name": "Direct and Indirect Tax",
    "series": "500-549"
+  },
+  {
+   "stream": "General",
+   "name": "High-level D365 guides",
+   "series": "100 (planned, D-102)",
+   "note": "Guides for every D365 user, such as D365 F&O Getting Started and D365 Finance Basics (D-101, D-106)."
   },
   {
    "stream": "P2A",
@@ -87,6 +93,11 @@
     "gareth-kirkby",
     "eric-yuen"
    ]
+  },
+  {
+   "stream": "General",
+   "default": "ken-lee",
+   "note": "BPO and approver for high-level D365 guides (D-106)."
   }
  ],
  "entries": [
@@ -444,6 +455,15 @@
    "scope": "PG"
   },
   {
+   "stream": "General",
+   "series": "100 (planned)",
+   "person": "ken-lee",
+   "types": [
+    "BPO"
+   ],
+   "scope": "PG"
+  },
+  {
    "stream": "P2A",
    "series": "No series",
    "person": "tiffany-han",
@@ -763,5 +783,17 @@
  ],
  "sources": [
   "Copilot directory lookups and table, 2 December 2026, curated by the register owner"
+ ],
+ "editions": [
+  {
+   "version": "0.1",
+   "date": "2026-12-02",
+   "change": "First version from the Copilot directory lookups, curated by the owner (D-108)."
+  },
+  {
+   "version": "0.2",
+   "date": "2026-12-02",
+   "change": "General stream added for high-level D365 guides, with Ken Lee as BPO and approver (D-106)."
+  }
  ]
 }
