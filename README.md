@@ -35,6 +35,7 @@ Guide codes and file names follow the **PG numbering standards v2.2** in [`stand
 templates/                   PG master template and authoring guide (unchanged)
 board/                       The PG Builder Board page and its data model (D-068)
 standards/numbering/         PG numbering standards and the master register (D-070)
+standards/stakeholders/      PG stakeholder register: BPOs, reviewers and SMEs by stream (D-108)
 ```
 
 Each topic has its own folder with the same internal structure:

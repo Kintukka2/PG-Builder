@@ -1,0 +1,767 @@
+{
+ "register": "PG stakeholder register",
+ "version": "0.1",
+ "date": "2026-12-02",
+ "owner": "Daniel Moreira",
+ "decision": "D-108",
+ "status": "Current baseline. Held in the PG-Builder repository; the register owner maintains it.",
+ "note": "Guidance, not a fixed list. Stakeholder types: BPO, Reviewer, SME (source contributors count as SMEs); Program leadership is for reference only and never fills a card field. The BPO is the default approver and may nominate someone to review for them. Guides name roles, never people (D-099).",
+ "types": [
+  "BPO",
+  "Reviewer",
+  "SME",
+  "Program leadership"
+ ],
+ "streams": [
+  {
+   "stream": "O2C",
+   "name": "Order to Cash",
+   "series": "200-269"
+  },
+  {
+   "stream": "P2P",
+   "name": "Procure to Pay",
+   "series": "300-339, 398-399"
+  },
+  {
+   "stream": "Procurement",
+   "name": "Procurement",
+   "series": "340-389"
+  },
+  {
+   "stream": "R2R",
+   "name": "Record to Report",
+   "series": "400-469"
+  },
+  {
+   "stream": "Tax",
+   "name": "Direct and Indirect Tax",
+   "series": "500-549"
+  },
+  {
+   "stream": "P2A",
+   "name": "Plan to Analyze",
+   "series": null,
+   "note": "No guides planned; listed for the full picture."
+  },
+  {
+   "stream": "Treasury",
+   "name": "Treasury",
+   "series": null,
+   "note": "No guides planned; listed for the full picture."
+  },
+  {
+   "stream": "Program",
+   "name": "Atlas program leadership",
+   "series": null,
+   "note": "Reference only; never suggested on a card."
+  }
+ ],
+ "approvers": [
+  {
+   "stream": "O2C",
+   "default": "christopher-clarke",
+   "nominee": "maria-pabalan",
+   "note": "BPO; Maria Pabalan approves as his nominee, as practised."
+  },
+  {
+   "stream": "P2P",
+   "default": "ghada-boulos"
+  },
+  {
+   "stream": "Procurement",
+   "default": "wayne-louys"
+  },
+  {
+   "stream": "R2R",
+   "default": [
+    "sarah-ge",
+    "joe-turner"
+   ],
+   "nominee": "ken-lee",
+   "note": "BPOs; Ken Lee reviews and approves as their nominee."
+  },
+  {
+   "stream": "Tax",
+   "default": [
+    "gareth-kirkby",
+    "eric-yuen"
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "christopher-clarke",
+   "types": [
+    "BPO"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "arash-najafi",
+   "types": [
+    "Reviewer",
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "donnie-ranti",
+   "types": [
+    "Reviewer",
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "ken-lee",
+   "types": [
+    "Reviewer"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "april-pei",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "maria-pabalan",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "robie-cochon",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "jo-shua-ooi",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "laura-nguyen",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "cynthia-kazan",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "O2C",
+   "series": "200-269",
+   "person": "zi-chen",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "P2P",
+   "series": "300-339, 398-399",
+   "person": "ghada-boulos",
+   "types": [
+    "BPO",
+    "Reviewer",
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "P2P",
+   "series": "300-339, 398-399",
+   "person": "carmel-rizzo",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "P2P",
+   "series": "300-339, 398-399",
+   "person": "ken-lee",
+   "types": [
+    "Reviewer"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "P2P",
+   "series": "300-339, 398-399",
+   "person": "lena-rulli",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "P2P",
+   "series": "300-339, 398-399",
+   "person": "robie-cochon",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Procurement",
+   "series": "340-389",
+   "person": "wayne-louys",
+   "types": [
+    "BPO",
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Procurement",
+   "series": "340-389",
+   "person": "ken-lee",
+   "types": [
+    "Reviewer"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Procurement",
+   "series": "340-389",
+   "person": "alizar-johnston",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Procurement",
+   "series": "340-389",
+   "person": "nicholas-barnes",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "joe-turner",
+   "types": [
+    "BPO"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "sarah-ge",
+   "types": [
+    "BPO"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "brandon-nash",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "ken-lee",
+   "types": [
+    "Reviewer",
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "maria-florencia-ruiz",
+   "types": [
+    "Reviewer",
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "robie-cochon",
+   "types": [
+    "Reviewer",
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "norah-qi",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "taran-crowley-sweet",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "wilson-yan",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "R2R",
+   "series": "400-469",
+   "person": "zac-douglas",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Tax",
+   "series": "500-549",
+   "person": "eric-yuen",
+   "types": [
+    "BPO",
+    "Reviewer",
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Tax",
+   "series": "500-549",
+   "person": "gareth-kirkby",
+   "types": [
+    "BPO",
+    "Reviewer"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Tax",
+   "series": "500-549",
+   "person": "ken-lee",
+   "types": [
+    "Reviewer"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Tax",
+   "series": "500-549",
+   "person": "anna-shurapey",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Tax",
+   "series": "500-549",
+   "person": "arash-najafi",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Tax",
+   "series": "500-549",
+   "person": "ciara-brady",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Tax",
+   "series": "500-549",
+   "person": "maria-pabalan",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Tax",
+   "series": "500-549",
+   "person": "ryan-zhang",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "P2A",
+   "series": "No series",
+   "person": "tiffany-han",
+   "types": [
+    "BPO"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Treasury",
+   "series": "No series",
+   "person": "jason-canning",
+   "types": [
+    "BPO"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "mark-dunham",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "sally-vukoja",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "nikhil-sehgal",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "chris-spiropoulos",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "ken-lee",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "jun-hung-lee",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "adam-buckle",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "neil-werry",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "trent-walsh",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  },
+  {
+   "stream": "Program",
+   "series": "—",
+   "person": "jerry-lui",
+   "types": [
+    "Program leadership"
+   ],
+   "scope": "Program"
+  }
+ ],
+ "people": [
+  {
+   "id": "adam-buckle",
+   "name": "Adam Buckle",
+   "title": "Senior Finance Reporting System Manager"
+  },
+  {
+   "id": "alizar-johnston",
+   "name": "Alizar Johnston",
+   "title": "Procurement Operations Specialist"
+  },
+  {
+   "id": "anna-shurapey",
+   "name": "Anna Shurapey",
+   "title": "Tax Manager - Indirect Tax"
+  },
+  {
+   "id": "april-pei",
+   "name": "April Pei",
+   "title": "ERP implementation finance leader"
+  },
+  {
+   "id": "arash-najafi",
+   "name": "Arash Najafi",
+   "title": "Collections Manager"
+  },
+  {
+   "id": "brandon-nash",
+   "name": "Brandon Nash",
+   "title": "External Professional"
+  },
+  {
+   "id": "carmel-rizzo",
+   "name": "Carmel Rizzo",
+   "title": "Accounts Payable Specialist"
+  },
+  {
+   "id": "chris-spiropoulos",
+   "name": "Chris Spiropoulos",
+   "title": "Functional Consultant Lead"
+  },
+  {
+   "id": "christopher-clarke",
+   "name": "Christopher Clarke",
+   "title": "Group Billing and Credit Manager"
+  },
+  {
+   "id": "ciara-brady",
+   "name": "Ciara Brady",
+   "title": "Tax Manager - Indirect Tax"
+  },
+  {
+   "id": "cynthia-kazan",
+   "name": "Cynthia Kazan",
+   "title": "Accounts Receivable Specialist"
+  },
+  {
+   "id": "donnie-ranti",
+   "name": "Donnie Ranti",
+   "title": "Billing Manager"
+  },
+  {
+   "id": "eric-yuen",
+   "name": "Eric Yuen",
+   "title": "Tax Manager"
+  },
+  {
+   "id": "gareth-kirkby",
+   "name": "Gareth Kirkby",
+   "title": "Global Head of Tax"
+  },
+  {
+   "id": "ghada-boulos",
+   "name": "Ghada Boulos",
+   "title": "Accounts Payable Manager"
+  },
+  {
+   "id": "jason-canning",
+   "name": "Jason Canning",
+   "title": "Treasury Manager & Transformation Lead"
+  },
+  {
+   "id": "jerry-lui",
+   "name": "Jerry Lui",
+   "title": "Microsoft D365 F&O Team Lead"
+  },
+  {
+   "id": "jo-shua-ooi",
+   "name": "Jo Shua Ooi",
+   "title": "Senior Transformation Analyst - O2C"
+  },
+  {
+   "id": "joe-turner",
+   "name": "Joe Turner",
+   "title": "Acting Corporate Accounting Manager",
+   "acting": true
+  },
+  {
+   "id": "jun-hung-lee",
+   "name": "Jun Hung Lee",
+   "title": "Group Finance Systems Lead"
+  },
+  {
+   "id": "ken-lee",
+   "name": "Ken Lee",
+   "title": "Finance Transformation Leader"
+  },
+  {
+   "id": "laura-nguyen",
+   "name": "Laura Nguyen",
+   "title": "Senior Collections Specialist"
+  },
+  {
+   "id": "lena-rulli",
+   "name": "Lena Rulli",
+   "title": "Accounts Payable Specialist"
+  },
+  {
+   "id": "maria-florencia-ruiz",
+   "name": "Maria Florencia Ruiz",
+   "title": "Group Accounting Transformation Lead"
+  },
+  {
+   "id": "maria-pabalan",
+   "name": "Maria Pabalan",
+   "title": "Senior Collections Specialist"
+  },
+  {
+   "id": "mark-dunham",
+   "name": "Mark Dunham",
+   "title": "Program Manager"
+  },
+  {
+   "id": "neil-werry",
+   "name": "Neil Werry",
+   "title": "Data Lead"
+  },
+  {
+   "id": "nicholas-barnes",
+   "name": "Nicholas Barnes",
+   "title": "Procurement Operations Specialist"
+  },
+  {
+   "id": "nikhil-sehgal",
+   "name": "Nikhil Sehgal",
+   "title": "Release Manager"
+  },
+  {
+   "id": "norah-qi",
+   "name": "Norah Qi",
+   "title": "Senior Financial Accountant"
+  },
+  {
+   "id": "robie-cochon",
+   "name": "Robie Cochon",
+   "title": "Accounting Transformation Manager"
+  },
+  {
+   "id": "ryan-zhang",
+   "name": "Ryan Zhang",
+   "title": "Tax Manager"
+  },
+  {
+   "id": "sally-vukoja",
+   "name": "Sally Vukoja",
+   "title": "Program Coordinator"
+  },
+  {
+   "id": "sarah-ge",
+   "name": "Sarah Ge",
+   "title": "Acting Group Accounting Manager",
+   "acting": true
+  },
+  {
+   "id": "taran-crowley-sweet",
+   "name": "Taran Crowley-Sweet",
+   "title": "Accounting Process & Simplification Leader"
+  },
+  {
+   "id": "tiffany-han",
+   "name": "Tiffany Han",
+   "title": "Head of Financial Planning & Analysis"
+  },
+  {
+   "id": "trent-walsh",
+   "name": "Trent Walsh",
+   "title": "Senior Microsoft Engineer"
+  },
+  {
+   "id": "wayne-louys",
+   "name": "Wayne Louys",
+   "title": "Procurement Operations Lead"
+  },
+  {
+   "id": "wilson-yan",
+   "name": "Wilson Yan",
+   "title": "Functional Consultant"
+  },
+  {
+   "id": "zac-douglas",
+   "name": "Zac Douglas",
+   "title": "Graduate Accountant"
+  },
+  {
+   "id": "zi-chen",
+   "name": "Zi Chen",
+   "title": "Group Financial Controller"
+  }
+ ],
+ "sources": [
+  "Copilot directory lookups and table, 2 December 2026, curated by the register owner"
+ ]
+}
