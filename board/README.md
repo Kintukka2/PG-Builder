@@ -52,3 +52,5 @@ Seeded on 2026-11-17 from the board kept in ChatGPT (23 cards, one meeting, the 
 ## People on a card (D-108)
 
 `bpo` is the stream's BPO and `approver` the person who approves the guide: the BPO by default, or the person they nominate. `source` is the SME or source contributor. On a new card, ticking a stream fills the BPO and approver from the stakeholder register, and the edit form offers the register's names for each field; the PG owner confirms them before saving. The card shows *Approver · Maria Pabalan for BPO Christopher Clarke* when a nominee approves.
+
+**Assigned to and ADO:** setting an ADO ticket to Done reassigns it to the ticket's creator automatically (Daniel Moreira, 7 December 2026). That is not a change of owner: the card's `assignedTo` keeps its own value when the ticket closes.

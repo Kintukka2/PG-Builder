@@ -11,6 +11,8 @@ The published procedure guides on the Atlas Training Hub, with the link to each 
 
 When a guide is published or renamed on the Training Hub, export the library again (or tell Claude the new link) and refresh this file.
 
+Added since the export: **461 Intangible Fixed Assets**, published on 7 December 2026 (link from Daniel Moreira).
+
 | Code | Published title | Business area | BPO | Link |
 |---|---|---|---|---|
 | 100 | Fixed Assets | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [100-Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/100-Fixed%20Assets%20PG.pdf) |
@@ -46,4 +48,5 @@ When a guide is published or renamed on the Training Hub, export the library aga
 | 434 | Reporting Currency Adjustment Journal (RCAJ) | Record to Report (R2R) | Sarah Ge; Joe Turner | [434-Reporting Currency Adjustment Journal (RCAJ) PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/434-Reporting%20Currency%20Adjustment%20Journal%20(RCAJ)%20PG.pdf) |
 | 440 | Payroll Accounting | Record to Report (R2R) | Sarah Ge; Joe Turner | [440-Payroll Accounting PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/440-Payroll%20Accounting%20PG.pdf) |
 | 450 | Financial Reporting | Record to Report (R2R) | Sarah Ge; Joe Turner | [450-Financial Reporting PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/450-Financial%20Reporting%20PG.pdf) |
+| 461 | Intangible Fixed Assets | Record to Report (R2R) | Sarah Ge; Joe Turner | [461-Intangible Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/461-Intangible%20Fixed%20Assets%20PG.pdf) |
 | 500 | Tax | Tax | Gareth Kirkby; Eric Yuen | [500-Tax PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/500-Tax%20PG.pdf) |

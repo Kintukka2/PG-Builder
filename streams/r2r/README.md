@@ -5,3 +5,4 @@ One folder per guide (D-110). Status lives on the [PG Builder Board](https://cla
 | Guide | Folder |
 |---|---|
 | 410 Bank Reconciliation | [`410-bank-reconciliation/`](410-bank-reconciliation/) |
+| 461 Intangible Fixed Assets | Not built in this repository. Published on the Training Hub on 7 December 2026: [461-Intangible Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/461-Intangible%20Fixed%20Assets%20PG.pdf) |
