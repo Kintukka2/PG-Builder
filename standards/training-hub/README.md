@@ -11,11 +11,10 @@ The published procedure guides on the Atlas Training Hub, with the link to each 
 
 When a guide is published or renamed on the Training Hub, export the library again (or tell Claude the new link) and refresh this file.
 
-Added since the export: **460 Tangible Fixed Assets** and **461 Intangible Fixed Assets**, both published on 7 December 2026 (links from Daniel Moreira). They replace **100 Fixed Assets**, which stays in this list until it is retired from the Training Hub.
+Added since the export: **460 Tangible Fixed Assets** and **461 Intangible Fixed Assets**, both published on 7 December 2026 (links from Daniel Moreira). They replace **100 Fixed Assets**, which Daniel Moreira deleted from the Training Hub on 7 December 2026 and is no longer listed. A reference to 100 in a guide now links to 460 or 461, whichever the topic covers.
 
 | Code | Published title | Business area | BPO | Link |
 |---|---|---|---|---|
-| 100 | Fixed Assets | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [100-Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/100-Fixed%20Assets%20PG.pdf) |
 | 101 | Capital Development | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [101-Capital Development PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/101-Capital%20Development%20PG.pdf) |
 | 102 | Asset Leasing | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [102-Asset Leasing PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/102-Asset%20Leasing%20PG.pdf) |
 | 200 | Customer Onboarding and Maintenance | Order to Cash (O2C) | Christopher Clarke | [200-Customer Onboarding and Maintenance PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/200-Customer%20Onboarding%20and%20Maintenance%20PG.pdf) |
