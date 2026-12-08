@@ -29,14 +29,14 @@ Each D365 task and its controls is **one topic** inside a process-level PG (D-04
 | People | [`standards/stakeholders/`](standards/stakeholders/README.md): BPOs, reviewers and SMEs by stream (D-108). |
 | Decisions | [`standards/decisions/`](standards/decisions/README.md): every decision ID and what became of it (D-109). |
 | Links to other guides | [`standards/training-hub/`](standards/training-hub/README.md) (D-096). |
-| Support documents | [`support/`](support/README.md): the [commands cheat sheet](support/PG%20Builder%20Commands%20-%20Cheat%20Sheet.pdf) for PG owners (D-118). |
+| Support documents | [`support/`](support/README.md): the [commands cheat sheet](support/PG%20Builder%20Commands%20-%20Cheat%20Sheet.docx) for PG owners. |
 
 ## Repository structure
 
 ```
 templates/                   PG master template and authoring guide (unchanged)
 board/                       The PG Builder Board page and its data model (D-068)
-support/                     Support documents for PG owners, such as the commands cheat sheet (D-118)
+support/                     Support documents for PG owners, such as the commands cheat sheet
 standards/numbering/         PG numbering standards and the master register (D-070)
 standards/stakeholders/      PG stakeholder register: BPOs, reviewers and SMEs by stream (D-108)
 standards/decisions/         The decision log: every decision ID, its status and where it went (D-109)
