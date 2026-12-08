@@ -4,8 +4,8 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 
 | Field | Value |
 |---|---|
-| Owner | Daniel Moreira. Rules change only with the owner's approval. |
-| Version | 1.3 (8 December 2026): ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
+| PG Admin | Daniel Moreira. Rules change only with the PG Admin's approval. |
+| Version | 1.4 (8 December 2026): the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -33,7 +33,7 @@ Where this file and the authoring guide differ, this file governs.
 
 **2.1 One task, one topic, one guide** (D-045). Each D365 task and its controls is one topic, or a subtopic, in a process-level guide. A task lives in one guide only; other guides link to it. The published version of a guide stays live until its next draft is signed off.
 
-**2.2 The master template** (D-013). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.0), completed according to the authoring guide. The template changes only as a numbered release the owner approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
+**2.2 The master template** (D-013). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.0), completed according to the authoring guide. The template changes only as a numbered release the PG Admin approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
 
 **2.3 Page breaks** (D-022, D-086, D-087, D-115). Part 1, Part 2 and Part 3 each start on a new page, and so does every topic and subtopic in Part 2: Heading 3, Heading 4 and PG Further Subdivision. A heading that directly follows its parent heading stays on that page. Set it while drafting, with **Page break before** on the heading's paragraph or a manual page break just before the heading. Either is fine: use a manual break where Page break before causes layout problems.
 
@@ -94,7 +94,7 @@ Tables copy the concept table (dark blue header row), paragraphs use **PG Body T
 
 **5.1 Where files live** (D-110). Each guide has its own folder: `streams/<stream>/<code>-<title>/`, or `<title>` until it has a code. The folder holds the Word guide, its Markdown preview and its validation register, with `screenshots/`, `sources/` or `build/` only when needed. Each stream keeps its history in `Decisions.md`. Frozen and withdrawn work is in `archive/`.
 
-**5.2 Codes** (D-070, D-076, D-112). Guide codes come from the [numbering register](../numbering/README.md), the single allocation authority. Claude picks the family from the guide's main business outcome; `tools/pg_number.py` proposes the next free code and records it as *Provisional*; the register owner confirms it. A document that is not a procedure guide takes the next number in the Other series, O-0001 onwards. The 100 series is planned for high-level D365 guides and is not allocated from yet (D-102).
+**5.2 Codes** (D-070, D-076, D-112). Guide codes come from the [numbering register](../numbering/README.md), the single allocation authority. Claude picks the family from the guide's main business outcome; `tools/pg_number.py` proposes the next free code and records it as *Provisional*; the PG Admin confirms it. A document that is not a procedure guide takes the next number in the Other series, O-0001 onwards. The 100 series is planned for high-level D365 guides and is not allocated from yet (D-102).
 
 **5.3 File names** (D-056, D-100).
 
@@ -132,15 +132,15 @@ Changes made before a draft first goes out keep its number.
 
 **7.2 People** (D-108). When a card is created or a guide update starts, the BPO and approver are filled in from the [stakeholder register](../stakeholders/README.md): the stream's BPO is the default approver and may nominate someone to review for them. Reviewers and SMEs are suggested from the register, and the PG owner confirms them. Keep the roles apart: the source contributor, the person who does the task, the transaction approver, the BPO and the guide's approver are different roles, and approving the guide does not make someone the approver of every transaction in it.
 
-**7.3 Lanes** (D-068). The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) is the single status tracker. A card sits in the lane for whose turn it is: Initial Ticket Created (PG owner), Drafting (Claude), Waiting for SME feedback (SME), Updating draft (Claude), Sent for sign-off (approver and BPO), Ready to publish (publisher), Published; Blocked and Withdrawn open from pills above the board. Only the owner moves a card to Sent for sign-off, Ready to publish or Published.
+**7.3 Lanes** (D-068). The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) is the single status tracker. A card sits in the lane for whose turn it is: Initial Ticket Created (PG owner), Drafting (Claude), Waiting for SME feedback (SME), Updating draft (Claude), Sent for sign-off (approver and BPO), Ready to publish (publisher), Published; Blocked and Withdrawn open from pills above the board. Only the PG Admin moves a card to Sent for sign-off, Ready to publish or Published.
 
-**7.4 PG owners and taking over** (D-114). The PG owners, the people who build guides, are listed in the stakeholder register. Each guide has one PG owner, the card's assignee, and only they change it. A PG owner may take over any guide, assigned or not; the card's history records who took it from whom, and when.
+**7.4 PG Admin, PG owners and taking over** (D-114, D-117). The **PG Admin**, Daniel Moreira, owns these rules, the template, the registers and the board: they confirm codes, approve rule and template changes, and move guides into sign-off and publication. The PG owners, the people who build guides, are listed in the stakeholder register. Each guide has one PG owner, the card's assignee, and only they change it. A PG owner may take over any guide, assigned or not; the card's history records who took it from whom, and when.
 
 ## 8. Questions to the SME
 
 **8.1 Rounds** (D-069, D-085). Questions go to the SME in rounds, one message per SME, kept on the board and opened from the card's questions link. A round asks only what the guide needs and the sources cannot give: usually fewer than ten questions.
 
-**8.2 Read everything first.** The draft (comments, tables and images, not only the text), the published and legacy guides, the ADO ticket, related guides, recordings and transcripts, and the owner's decisions. Then sort every open item:
+**8.2 Read everything first.** The draft (comments, tables and images, not only the text), the published and legacy guides, the ADO ticket, related guides, recordings and transcripts, and the PG Admin's decisions. Then sort every open item:
 
 | Evidence | What to do |
 |---|---|

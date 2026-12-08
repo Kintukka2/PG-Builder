@@ -12,7 +12,7 @@ Every decision ID is in the [decision log](standards/decisions/README.md). A new
 
 ## Pull requests: who merges (D-109)
 
-Claude merges a pull request it opens only when it changes nothing but the author's own guide files (the guide's folder under `streams/` and its board card), once it is ready: no merge conflict, every check that runs on it passed, and no review comment left open. A pull request that changes CLAUDE.md, `standards/`, `templates/`, `tools/`, `board/` or the repository layout waits for the owner to review and merge. Claude says which applies when it opens the pull request. [`.github/CODEOWNERS`](.github/CODEOWNERS) names the owner as reviewer for everything except a guide's own folder (D-112).
+Claude merges a pull request it opens only when it changes nothing but the author's own guide files (the guide's folder under `streams/` and its board card), once it is ready: no merge conflict, every check that runs on it passed, and no review comment left open. A pull request that changes CLAUDE.md, `standards/`, `templates/`, `tools/`, `board/` or the repository layout waits for the PG Admin to review and merge. Claude says which applies when it opens the pull request. [`.github/CODEOWNERS`](.github/CODEOWNERS) names the PG Admin as reviewer for everything except a guide's own folder (D-112).
 
 ## The board (D-068)
 
@@ -20,7 +20,7 @@ The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) page c
 
 - **Start of a session that touches guides:** read what changed since `meta/sync.lastSyncAt`: `log` entries not written by `claude`, rounds with status `answered`, and meetings with `processed: false`. Carry them into the repository, then set `meta/sync.lastSyncAt`.
 - **Every change Claude commits to a guide updates its card in the same turn:** lane, version, next action, item counts and links, plus a `log` entry with `by: "claude"`.
-- **Lanes:** Claude never moves a card to Sent for sign-off, Ready to publish or Published, and never marks a round sent, unless the owner says it happened. A lane Claude infers gets `confirmed: false`.
+- **Lanes:** Claude never moves a card to Sent for sign-off, Ready to publish or Published, and never marks a round sent, unless the PG Admin says it happened. A lane Claude infers gets `confirmed: false`.
 - **Numbering and stakeholders** are read-only on the board. When the register in `standards/numbering/` or `standards/stakeholders/` changes, refresh `meta/register` or `meta/stakeholders` in the same turn.
 - **Page code:** before republishing the board, read the live version and work from it.
 

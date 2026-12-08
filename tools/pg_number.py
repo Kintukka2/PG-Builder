@@ -12,7 +12,7 @@ Claude picks the family (rule "Classify by process outcome"); this script picks 
 A code is never proposed when it is assigned or provisional in the register, withdrawn, on hold,
 a former code that has not been released, on the Training Hub, or used by a guide folder in streams/.
 Planned families (for example the 100 series, D-102) are listed but never allocated from.
-The register owner confirms a Provisional code, which then becomes Assigned.
+The PG Admin confirms a Provisional code, which then becomes Assigned.
 """
 import argparse, datetime, json, os, re, sys
 
@@ -77,12 +77,12 @@ def label(f):
 
 def next_code(reg, fam):
     if fam.get('status', '').lower().startswith('planned') or 'unallocated' in fam['family'].lower():
-        sys.exit('No code is allocated from %s. %s Ask the register owner.' % (label(fam), fam.get('status') or 'The family is unallocated.'))
+        sys.exit('No code is allocated from %s. %s Ask the PG Admin.' % (label(fam), fam.get('status') or 'The family is unallocated.'))
     used = used_codes(reg)
     for n in range(fam['start'], fam['end'] + 1):
         if str(n) not in used:
             return str(n), used
-    sys.exit('%s is full. Ask the register owner to open or extend a family.' % label(fam))
+    sys.exit('%s is full. Ask the PG Admin to open or extend a family.' % label(fam))
 
 
 def next_other(reg):
@@ -127,7 +127,7 @@ def main():
         if not a.area:
             sys.exit('--record needs --area')
         reg['guides'].append({'code': code, 'title': a.record, 'area': a.area, 'numbering_status': 'Provisional',
-                              'note': 'Proposed by tools/pg_number.py on %s; the register owner confirms it (D-112).' % datetime.date.today().isoformat()})
+                              'note': 'Proposed by tools/pg_number.py on %s; the PG Admin confirms it (D-112).' % datetime.date.today().isoformat()})
         reg['guides'].sort(key=lambda g: int(g['code']) if str(g['code']).isdigit() else 9999)
         with open(REG, 'w', encoding='utf-8', newline='\r\n') as f:  # the register uses CRLF
             json.dump(reg, f, indent=2, ensure_ascii=False)

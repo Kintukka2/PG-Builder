@@ -287,7 +287,7 @@ tr:last-child td{border-bottom:0}
       <li style="--lane-color:#3d9a8b"><h3>6 · Ready to publish</h3><p><b>The publisher's turn.</b> Make the PDF, remove the <span class="mono">CLAUDE-</span> prefix and publish to the Training Hub.</p><p class="exit"><b>Moves on when</b> the Hub link is on the card and the ticket is closed.</p></li>
       <li style="--lane-color:#58a984"><h3>7 · Published</h3><p>On the Training Hub. A later change starts a new cycle, and the published version stays live until the new one is signed off.</p></li>
     </ol>
-    <p class="hint" style="font-size:13px">Only the owner moves a card into Sent for sign-off, Ready to publish or Published.</p>
+    <p class="hint" style="font-size:13px">Only the PG Admin moves a card into Sent for sign-off, Ready to publish or Published.</p>
   </section>
 </main>
 
@@ -312,7 +312,7 @@ tr:last-child td{border-bottom:0}
       <label>Guide code<input id="f-code" type="text" maxlength="12" placeholder="220, O-0001 or blank"></label>
       <label>Latest version<input id="f-version" type="text"></label>
       <label class="check full"><input id="f-confirmed" type="checkbox"> Current stage confirmed</label>
-      <label class="full">Assigned to<input id="f-assignedTo" type="text" placeholder="Name of the current owner"></label>
+      <label class="full">Assigned to<input id="f-assignedTo" type="text" placeholder="The PG owner working on this guide"></label>
       <label class="full">Next action<input id="f-next" type="text" maxlength="400"></label>
       <label class="full">Notes<textarea id="f-notes"></textarea></label>
       <div class="full" id="f-questions"></div>

@@ -7,7 +7,7 @@ description: Take a procedure guide from "I need a guide" to a first draft and i
 
 One guided run from intake to a first draft with its round 1 questions, following `standards/rules/PG-Rules.md`. It stops once, at the ADO ticket, and picks up again when the PG owner pastes the ticket link (rule 7.1).
 
-The person running it is the PG owner: one of the PG owners in `standards/stakeholders/PG_Stakeholder_Register.json`. If they are not listed, say so and stop: the owner adds PG owners.
+The person running it is the PG owner: one of the PG owners in `standards/stakeholders/PG_Stakeholder_Register.json`. If they are not listed, say so and stop: the PG Admin adds PG owners.
 
 ## Picking up again
 
@@ -46,7 +46,7 @@ End with: *When it's created, paste the ticket link here. It contains the ticket
 
 ## 4. The card, then wait
 
-- New guide with a code: `python3 tools/pg_number.py --family <family> --record "<Title>" --area <stream>` records it as *Provisional*. The register owner confirms it (rule 5.2). Refresh the board's `meta/register` in the same turn.
+- New guide with a code: `python3 tools/pg_number.py --family <family> --record "<Title>" --area <stream>` records it as *Provisional*. The PG Admin confirms it (rule 5.2). Refresh the board's `meta/register` in the same turn.
 - Create the board card (`guides`, id `g-<code>`, or `g-<slug>` while `TBC`; see `board/README.md`): `title`, `code`, `streams`, `stage: "intake"`, `confirmed: true`, `assignedTo` (the PG owner), `bpo`, `approver`, `source` (the SME), `version`, `next` (*Create the ADO ticket and paste its link*), and a `log` entry with `by: "claude"`, `kind: "create"`. An update moves the existing card to `intake` instead.
 - **Stop here.** Nothing is drafted until the ticket is linked (rule 7.1).
 
@@ -59,7 +59,7 @@ Take the number after `_workitems/edit/` in the link. Put it on the card (`ticke
 1. **Branch.** Work on the session's development branch.
 2. **Folder.** New guide: `python3 tools/pg_new.py --stream <stream> --code <code> --title "<Title>" --ticket <n> --owner "<PG owner>" --bpo "<BPO>" --approver "<approver>" --sme "<SME>"`. It copies the master template, names the files to rule 5.3 and creates the register and preview. Add the guide to the stream's README. An update keeps its folder and its version until the draft goes out (rule 5.5).
 3. **Card.** Move it to `drafting`, with the Word, preview and register links.
-4. **Read everything first** (rule 8.2): every source in full, the published and legacy guides, related guides, recordings and transcripts, and the owner's decisions in the stream's `Decisions.md`.
+4. **Read everything first** (rule 8.2): every source in full, the published and legacy guides, related guides, recordings and transcripts, and the PG Admin's decisions in the stream's `Decisions.md`.
 5. **Write the guide** in the Word file, to the PG Rules and the authoring guide (`templates/`): Part 1 key concepts in the form each needs (3.2), Part 2 topics with Action and Description rows and the navigation pattern (3.1), nested tables only of the two kinds (3.6), Part 3 as a quick-access summary (2.4), links to other guides (3.5, `python3 tools/pg_links.py "<guide>.docx" --fix`), roles and never people's names (4.1), no security roles (4.2). Every Part, topic and subtopic starts on a new page (2.3). Fill the version history row (5.5) and the cover. **Nothing invented** (1.1): where a fact is missing, the step names the action without inventing a label, and the gap becomes an item.
 6. **Items.** Each gap goes in the register with a stable ID (`G<code>-01`), its place, priority and route (6.1). An open item that needs an answer gets one review comment at the place it matters most, starting with its ID (6.3). Text that speaks to the author uses the ACTION: REVIEW REQUIREMENT style and keeps its comment and item (6.2). Record drafting choices in the register's *Drafting decisions*, not as items.
 7. **Preview.** Update the Markdown preview from the Word file.
@@ -77,7 +77,7 @@ Take the number after `_workitems/edit/` in the link. Put it on the card (`ticke
 
 1. Run **/final-check** at draft level and fix what it finds.
 2. Update the card: `stage: "updating"` (the PG owner reviews the draft and round), `confirmed: false`, version, item counts, `next` (*Review the draft and round 1, then mark the round Ready*), links, and a `log` entry.
-3. Commit and push, and open a draft pull request. A change to the guide's folder and its card only is merged by Claude once ready (D-109); a Provisional code in the numbering register, or a new stream folder, waits for the owner. Say which applies.
+3. Commit and push, and open a draft pull request. A change to the guide's folder and its card only is merged by Claude once ready (D-109); a Provisional code in the numbering register, or a new stream folder, waits for the PG Admin. Say which applies.
 4. Tell the PG owner, briefly: the draft, how many items, the round's questions, the review copy, and what they do next.
 
 ## Never

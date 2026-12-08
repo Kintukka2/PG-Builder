@@ -4,7 +4,7 @@
 
 The board is the single status tracker for every procedure guide in every stream (D-068). It is a claude.ai page with its own database. [`PG-Board.html`](PG-Board.html) is its page code; the records live in the database, not in this repository. The user and Claude both edit the board, and every edit is logged.
 
-It is private to its owner. Anyone the owner shares it with can view it; only the owner and people given Editor access can change it.
+It is private to its owner. Anyone the PG Admin shares it with can view it; only the PG Admin and people given Editor access can change it.
 
 ## Tabs
 

@@ -4,15 +4,15 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-116; D-057 never used. The next ID is **D-117**. |
-| Owner | Daniel Moreira |
+| IDs | D-001 to D-117; D-057 never used. The next ID is **D-118**. |
+| PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
 ## Status
 
 | Status | Meaning | Count |
 |---|---|---|
-| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 49 |
+| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 50 |
 | **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 46 |
 | **Superseded** | Replaced by a later decision, named in *Goes to*. | 15 |
 | **Retired** | No longer applies. | 4 |
@@ -141,6 +141,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-114 | 2026-12-08 | Guided commands; ADO ticket fields; PG owners and taking over; /final-check at draft and final level | Rule | Starting a guide; Before a guide is sent | PG-Rules v1.3; stakeholder register v0.3 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-115 | 2026-12-08 | A topic may start on a new page through a manual page break as well as Page break before | Rule | Page breaks | PG-Rules 2.3 and rule 10; pg_check passes a manual break | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-116 | 2026-12-08 | 101 Capital Development and 102 Asset Leasing moved to 901 and 902 on the Training Hub | Record | — | Numbering register v2.4; Training Hub list | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-117 | 2026-12-08 | The owner of the rules, template, registers and board is called the PG Admin (Daniel Moreira), to tell the role apart from a guide's PG owner | Rule | PG Admin, PG owners and taking over | PG-Rules v1.4 (7.4); CLAUDE.md, the commands, READMEs, tools and the board | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 

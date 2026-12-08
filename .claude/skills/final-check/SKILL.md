@@ -47,4 +47,4 @@ One table, every line PASS, WARN or FAIL, with where and the fix:
 
 Then a one-line verdict: **Ready**, **Ready after the warnings are looked at**, or **Not ready: N to fix**.
 
-Offer to fix the safe ones (list styles, page breaks, links with `tools/pg_links.py --fix`, the file name). Fix them only when the person agrees, and only when they own the guide (the card's assignee). Never send, publish or move a card into sign-off: those belong to the owner (7.3).
+Offer to fix the safe ones (list styles, page breaks, links with `tools/pg_links.py --fix`, the file name). Fix them only when the person agrees, and only when they own the guide (the card's assignee). Never send, publish or move a card into sign-off: those belong to the PG Admin (7.3).
