@@ -15,7 +15,7 @@ Guide codes and file names for every Procedure Guide (PG) follow these standards
 | [`Tax_PG_Numbering_Standard_v2.0.docx`](Tax_PG_Numbering_Standard_v2.0.docx) | Tax (500-series) |
 | [`Audit_and_Read_Me.txt`](Audit_and_Read_Me.txt) | The audit note that came with the v2.0 pack, unchanged |
 
-The register owner is Daniel Moreira. The Word standards are views of the register: when the register changes, the affected Word standard changes in the same pull request.
+The PG Admin is Daniel Moreira. The Word standards are views of the register: when the register changes, the affected Word standard changes in the same pull request.
 
 ## Editions
 
@@ -24,7 +24,7 @@ The register owner is Daniel Moreira. The Word standards are views of the regist
 | 2.0 | 2026-11-17 | Supplied by the user. Aligns all six standards, records completed numbering, adds the 260–269 O2C Getting Started family, records 460 to 462, and replaces permanent code protection with controlled reuse. |
 | 2.1 | 2026-11-17 | **221 Customer Payment Corrections is withdrawn**, with 220 Customer Payments as its successor, instead of on a consolidation hold (D-070). It is not released for reuse until 220 v3.0 is published and no maintained document refers to 221 as a current guide. **Test series added** (D-071). Only the O2C standard changes; the other five stay at v2.0. |
 | 2.2 | 2026-11-17 | **The test series becomes the Other series** (O-NNNN) for documents that are not procedure guides; T-0001 becomes O-0001 (D-076). No Word standard changes. |
-| 2.3 | 2026-12-08 | **The General family 100-109 is recorded as planned** for high-level D365 guides (D-102). No code is allocated from it until the legacy fixed assets guides at 100 to 102 are retired and released. **Codes are proposed by [`tools/pg_number.py`](../../tools/pg_number.py)** and recorded as *Provisional* until the register owner confirms them (D-112). No Word standard changes. |
+| 2.3 | 2026-12-08 | **The General family 100-109 is recorded as planned** for high-level D365 guides (D-102). No code is allocated from it until the legacy fixed assets guides at 100 to 102 are retired and released. **Codes are proposed by [`tools/pg_number.py`](../../tools/pg_number.py)** and recorded as *Provisional* until the PG Admin confirms them (D-112). No Word standard changes. |
 | 2.4 | 2026-12-08 | **101 Capital Development and 102 Asset Leasing moved to 901 and 902** on the Training Hub ahead of archiving, and are recorded as historical mappings, so the General family 100-109 has no clash on the Hub (D-116). No Word standard changes. |
 
 ## Other series: O-NNNN
@@ -45,4 +45,4 @@ Documents that are not procedure guides, such as go-live manuals and cutover run
 1. Claude picks the family from the guide's main business outcome (rule *Classify by process outcome*).
 2. `python3 tools/pg_number.py --family <code or family name>` proposes the next free code. It skips codes that are assigned, provisional, withdrawn, on hold, former codes not yet released, on the Training Hub, or used by a guide folder; it never allocates from an unallocated or planned family. `--other` gives the next O-number; `--families` lists every family and what is used.
 3. `--record "<Title>" --area <stream>` writes the code to the register as **Provisional**.
-4. The register owner confirms it in the pull request, and it becomes **Assigned**.
+4. The PG Admin confirms it in the pull request, and it becomes **Assigned**.

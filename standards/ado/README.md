@@ -1,6 +1,6 @@
 # ADO tickets for guides
 
-Every guide is built or updated against an ADO work item (PG-Rules 7.1, D-114). `/build-pg` gives the PG owner this checklist, filled in, and waits for the ticket link before drafting. The owner keeps these values current: when a new wave starts, change the iteration here and nothing else.
+Every guide is built or updated against an ADO work item (PG-Rules 7.1, D-114). `/build-pg` gives the PG owner this checklist, filled in, and waits for the ticket link before drafting. The PG Admin keeps these values current: when a new wave starts, change the iteration here and nothing else.
 
 | Field | Value |
 |---|---|

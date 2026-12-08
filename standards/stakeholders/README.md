@@ -6,8 +6,8 @@ Who is involved in each stream's procedure guides: the business process owners (
 |---|---|
 | Authority | [`PG_Stakeholder_Register.json`](PG_Stakeholder_Register.json). This page is its readable view; they change together. |
 | Version | 0.3 (2026-12-08): PG owners added (D-114) |
-| Owner | Daniel Moreira, as for the [numbering register](../numbering/README.md) |
-| Source | Copilot directory lookups (job titles as listed in Teams) and its stakeholder table of 2 December 2026, reviewed and curated by the register owner |
+| PG Admin | Daniel Moreira, as for the [numbering register](../numbering/README.md) |
+| Source | Copilot directory lookups (job titles as listed in Teams) and its stakeholder table of 2 December 2026, reviewed and curated by the PG Admin |
 
 ## How it is used
 
@@ -37,7 +37,7 @@ The people who build guides: the assignee on a card and on its ADO ticket, and t
 
 | Name | Teams job title | Stakeholder type |
 |---|---|---|
-| Daniel Moreira | PG owner and register owner | PG owner |
+| Daniel Moreira | PG owner and PG Admin | PG owner |
 | Ken Lee | Finance Transformation Leader | PG owner |
 | Robie Cochon | Accounting Transformation Manager | PG owner |
 

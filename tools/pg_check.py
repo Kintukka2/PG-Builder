@@ -69,7 +69,7 @@ def checks(g, level):
     if not m: add('FAIL', 'File name (5.3)', g.name, 'Rename to CLAUDE-<code>-<Title> PG v<x.y>.docx')
     else:
         code, ver = m.group(1), m.group(3)
-        if code == 'TBC': add('FAIL' if final else 'WARN', 'Code (5.2)', 'The guide has no confirmed code (TBC).', 'Get a code with tools/pg_number.py; the register owner confirms it.')
+        if code == 'TBC': add('FAIL' if final else 'WARN', 'Code (5.2)', 'The guide has no confirmed code (TBC).', 'Get a code with tools/pg_number.py; the PG Admin confirms it.')
         else: add('PASS', 'File name (5.3)', g.name)
         hist = g.history_table()
         if hist is None: add('FAIL', 'Version history (5.5)', 'No version history table found.', 'Keep the template\'s version history table.')

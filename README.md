@@ -24,7 +24,7 @@ Each D365 task and its controls is **one topic** inside a process-level PG (D-04
 
 | Standard | Where |
 |---|---|
-| Master template and authoring guide | [`templates/`](templates/). Every guide starts as a Save As copy; the template changes only as a numbered release the owner approves. |
+| Master template and authoring guide | [`templates/`](templates/). Every guide starts as a Save As copy; the template changes only as a numbered release the PG Admin approves. |
 | Guide codes | [`standards/numbering/`](standards/numbering/README.md): the master register is the single allocation authority (D-070); the Other series O-NNNN for documents that are not procedure guides (D-076). |
 | People | [`standards/stakeholders/`](standards/stakeholders/README.md): BPOs, reviewers and SMEs by stream (D-108). |
 | Decisions | [`standards/decisions/`](standards/decisions/README.md): every decision ID and what became of it (D-109). |
