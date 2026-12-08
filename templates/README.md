@@ -6,6 +6,8 @@ Every guide starts as a Save As copy of the master template and is completed acc
 |---|---|
 | [`PG_Word_Template-MASTER TEMPLATE.docx`](PG_Word_Template-MASTER%20TEMPLATE.docx) | The master template. Current release: **v2.0**. |
 | [`PG_Template_Authoring_Guide_v2.docx`](PG_Template_Authoring_Guide_v2.docx) | The authoring guide. Current version: **2.0**, matching template release 2.0 and PG Rules v1.1. |
+| [`Validation-Register-TEMPLATE.md`](Validation-Register-TEMPLATE.md) | The validation register a new guide starts with (PG-Rules 6.1). Filled in by [`tools/pg_new.py`](../tools/pg_new.py). |
+| [`Preview-TEMPLATE.md`](Preview-TEMPLATE.md) | The Markdown preview a new guide starts with. Filled in by `tools/pg_new.py`. |
 
 ## Styles the rules name
 
