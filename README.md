@@ -37,6 +37,7 @@ Each D365 task and its controls is **one topic** inside a process-level PG (D-04
 templates/                   PG master template and authoring guide (unchanged)
 board/                       The PG Builder Board page and its data model (D-068)
 support/                     Support documents for PG owners, such as the commands cheat sheet
+generator/                   Sources of the PG Generator plugin: /pg-draft, /pg-check, /pg-promote (D-118)
 standards/numbering/         PG numbering standards and the master register (D-070)
 standards/stakeholders/      PG stakeholder register: BPOs, reviewers and SMEs by stream (D-108)
 standards/decisions/         The decision log: every decision ID, its status and where it went (D-109)
