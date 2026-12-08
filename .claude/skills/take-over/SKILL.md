@@ -5,7 +5,7 @@ description: Assign a guide's board card to a PG owner, assigned or not, record 
 
 # /take-over
 
-Assign a guide to a PG owner and brief them (PG-Rules 7.4, D-113).
+Assign a guide to a PG owner and brief them (PG-Rules 7.4, D-114).
 
 1. **Who and which guide.** The person must be one of the PG owners in `standards/stakeholders/PG_Stakeholder_Register.json` (stream `PG owners`). If they are not, stop and say the owner adds them to the register first. Find the card on the [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) by code or title.
 2. **Assign it.** Unassigned or assigned to someone else, no confirmation is needed. With ArtifactData, update the card's `assignedTo` (pin the write to the version you read) and add a `log` entry with `by: "claude"`, the current time in `at`, and who took it from whom, for example *Taken over by Ken Lee from Daniel Moreira*. The entry shows in the card's Recent updates. If the card had another assignee, say so in the briefing, so the person knows whose work they are picking up.

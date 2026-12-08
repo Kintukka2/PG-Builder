@@ -1,4 +1,4 @@
-"""The mechanical checks behind /final-check (PG-Rules rule 10, D-113).
+"""The mechanical checks behind /final-check (PG-Rules rule 10, D-114).
 
   python3 tools/pg_check.py "<guide>.docx"                 draft level: notes to the author and comments allowed
   python3 tools/pg_check.py "<guide>.docx" --level final   before sign-off or publication: none allowed

@@ -5,7 +5,7 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | Owner | Daniel Moreira. Rules change only with the owner's approval. |
-| Version | 1.3 (8 December 2026): ADO ticket fields, PG owners and taking over, /final-check levels (D-113) |
+| Version | 1.3 (8 December 2026): ADO ticket fields, PG owners and taking over, /final-check levels (D-114) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -128,13 +128,13 @@ Changes made before a draft first goes out keep its number.
 
 ## 7. Starting a guide
 
-**7.1 The ticket comes first** (D-105, D-109, D-113). A card can be created before its ADO ticket, but nothing is drafted until the ticket is linked to the card. The ticket's title, description, activity, assignee and iteration follow [`standards/ado/`](../ado/README.md); the PG owner pastes the ticket link back and the ticket number goes on the card.
+**7.1 The ticket comes first** (D-105, D-109, D-114). A card can be created before its ADO ticket, but nothing is drafted until the ticket is linked to the card. The ticket's title, description, activity, assignee and iteration follow [`standards/ado/`](../ado/README.md); the PG owner pastes the ticket link back and the ticket number goes on the card.
 
 **7.2 People** (D-108). When a card is created or a guide update starts, the BPO and approver are filled in from the [stakeholder register](../stakeholders/README.md): the stream's BPO is the default approver and may nominate someone to review for them. Reviewers and SMEs are suggested from the register, and the PG owner confirms them. Keep the roles apart: the source contributor, the person who does the task, the transaction approver, the BPO and the guide's approver are different roles, and approving the guide does not make someone the approver of every transaction in it.
 
 **7.3 Lanes** (D-068). The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) is the single status tracker. A card sits in the lane for whose turn it is: Initial Ticket Created (PG owner), Drafting (Claude), Waiting for SME feedback (SME), Updating draft (Claude), Sent for sign-off (approver and BPO), Ready to publish (publisher), Published; Blocked and Withdrawn open from pills above the board. Only the owner moves a card to Sent for sign-off, Ready to publish or Published.
 
-**7.4 PG owners and taking over** (D-113). The PG owners, the people who build guides, are listed in the stakeholder register. Each guide has one PG owner, the card's assignee, and only they change it. A PG owner may take over any guide, assigned or not; the card's history records who took it from whom, and when.
+**7.4 PG owners and taking over** (D-114). The PG owners, the people who build guides, are listed in the stakeholder register. Each guide has one PG owner, the card's assignee, and only they change it. A PG owner may take over any guide, assigned or not; the card's history records who took it from whom, and when.
 
 ## 8. Questions to the SME
 
@@ -185,7 +185,7 @@ One or two sentences on what the guide says or lacks. Then the specific decision
 
 ## 10. Before a guide is committed or sent
 
-`/final-check` runs these checks: `tools/pg_check.py` checks the mechanical ones, and Claude reads the guide for the judgement ones (D-113). There are two levels.
+`/final-check` runs these checks: `tools/pg_check.py` checks the mechanical ones, and Claude reads the guide for the judgement ones (D-114). There are two levels.
 
 - **Draft**, run automatically after a guide is built or a round of answers is applied: notes to the author and review comments are allowed.
 - **Final**, run by the PG owner before reviewers, sign-off or publication: no notes to the author, no review comments, no template prompts, no `TBC`, and the code confirmed (9.1).
