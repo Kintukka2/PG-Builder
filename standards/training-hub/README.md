@@ -11,11 +11,10 @@ The published procedure guides on the Atlas Training Hub, with the link to each 
 
 When a guide is published or renamed on the Training Hub, export the library again (or tell Claude the new link) and refresh this file.
 
-Added since the export: **461 Intangible Fixed Assets**, published on 7 December 2026 (link from Daniel Moreira).
+Added since the export: **460 Tangible Fixed Assets** and **461 Intangible Fixed Assets**, both published on 7 December 2026 (links from Daniel Moreira). They replace **100 Fixed Assets**, which Daniel Moreira deleted from the Training Hub on 7 December 2026 and is no longer listed. A reference to 100 in a guide now links to 460 or 461, whichever the topic covers.
 
 | Code | Published title | Business area | BPO | Link |
 |---|---|---|---|---|
-| 100 | Fixed Assets | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [100-Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/100-Fixed%20Assets%20PG.pdf) |
 | 101 | Capital Development | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [101-Capital Development PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/101-Capital%20Development%20PG.pdf) |
 | 102 | Asset Leasing | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [102-Asset Leasing PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/102-Asset%20Leasing%20PG.pdf) |
 | 200 | Customer Onboarding and Maintenance | Order to Cash (O2C) | Christopher Clarke | [200-Customer Onboarding and Maintenance PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/200-Customer%20Onboarding%20and%20Maintenance%20PG.pdf) |
@@ -48,5 +47,6 @@ Added since the export: **461 Intangible Fixed Assets**, published on 7 December
 | 434 | Reporting Currency Adjustment Journal (RCAJ) | Record to Report (R2R) | Sarah Ge; Joe Turner | [434-Reporting Currency Adjustment Journal (RCAJ) PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/434-Reporting%20Currency%20Adjustment%20Journal%20(RCAJ)%20PG.pdf) |
 | 440 | Payroll Accounting | Record to Report (R2R) | Sarah Ge; Joe Turner | [440-Payroll Accounting PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/440-Payroll%20Accounting%20PG.pdf) |
 | 450 | Financial Reporting | Record to Report (R2R) | Sarah Ge; Joe Turner | [450-Financial Reporting PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/450-Financial%20Reporting%20PG.pdf) |
+| 460 | Tangible Fixed Assets | Record to Report (R2R) | Sarah Ge; Joe Turner | [460-Tangible Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/460-Tangible%20Fixed%20Assets%20PG.pdf) |
 | 461 | Intangible Fixed Assets | Record to Report (R2R) | Sarah Ge; Joe Turner | [461-Intangible Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/461-Intangible%20Fixed%20Assets%20PG.pdf) |
 | 500 | Tax | Tax | Gareth Kirkby; Eric Yuen | [500-Tax PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/500-Tax%20PG.pdf) |

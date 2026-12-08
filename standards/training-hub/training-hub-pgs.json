@@ -10,14 +10,6 @@
  },
  "guides": [
   {
-   "code": "100",
-   "title": "Fixed Assets",
-   "file": "100-Fixed Assets PG.pdf",
-   "area": "Acquire to Retire (A2R)",
-   "bpo": "Sarah Ge; Joe Turner",
-   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/100-Fixed%20Assets%20PG.pdf"
-  },
-  {
    "code": "101",
    "title": "Capital Development",
    "file": "101-Capital Development PG.pdf",
@@ -274,6 +266,15 @@
    "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/450-Financial%20Reporting%20PG.pdf"
   },
   {
+   "code": "460",
+   "title": "Tangible Fixed Assets",
+   "file": "460-Tangible Fixed Assets PG.pdf",
+   "area": "Record to Report (R2R)",
+   "bpo": "Sarah Ge; Joe Turner",
+   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/460-Tangible%20Fixed%20Assets%20PG.pdf",
+   "added": "2026-12-07: published link from Daniel Moreira (not in the 22 November export)"
+  },
+  {
    "code": "461",
    "title": "Intangible Fixed Assets",
    "file": "461-Intangible Fixed Assets PG.pdf",
@@ -289,6 +290,15 @@
    "area": "Tax",
    "bpo": "Gareth Kirkby; Eric Yuen",
    "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/500-Tax%20PG.pdf"
+  }
+ ],
+ "removed": [
+  {
+   "code": "100",
+   "title": "Fixed Assets",
+   "file": "100-Fixed Assets PG.pdf",
+   "removed": "2026-12-07",
+   "note": "Deleted from the Training Hub by Daniel Moreira; superseded by 460 Tangible Fixed Assets and 461 Intangible Fixed Assets."
   }
  ]
 }
