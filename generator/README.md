@@ -15,9 +15,14 @@ Only what the plugin adds: the three commands in [`skills/`](skills/) and the pl
 ## Build and publish
 
 ```
-python3 tools/build_generator.py --out <scratch folder> --version <x.y.z>
+python3 tools/build_generator.py --out <scratch folder> --version <x.y.z> --zip
 ```
 
-Then publish `<scratch folder>/pg-generator` to the organization with Claude's PublishPlugin tool; the PG Admin approves each publish. The build is never committed.
+This builds `<scratch folder>/pg-generator` and, with `--zip`, `<scratch folder>/pg-generator-<x.y.z>.zip`. Share it one of two ways:
+
+- **Zip (pilot):** each person uploads the zip in Claude: Settings, Plugins, Upload a plugin. Use the zip the script writes: Windows PowerShell 5.1's `Compress-Archive` stores paths with backslashes, which the uploader rejects as *invalid characters*.
+- **Organization:** publish the `pg-generator` folder with Claude's PublishPlugin tool, from the Claude app or a terminal on your own computer (not from a cloud session). An administrator approves it, or it is published at once where the organization skips review.
+
+The build is never committed.
 
 Rebuild and republish when the PG Rules, the master template, the authoring guide or the Training Hub link list change, or when a command here changes. Raise the minor version for content changes and the patch version for fixes. `BUILD.json` in the plugin records the commit, the PG Rules version and the template release it was built from.
