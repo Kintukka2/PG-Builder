@@ -5,7 +5,7 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | Owner | Daniel Moreira. Rules change only with the owner's approval. |
-| Version | 1.2 (8 December 2026): codes proposed by tool, CODEOWNERS (D-112) |
+| Version | 1.3 (8 December 2026): ADO ticket fields, PG owners and taking over, /final-check levels (D-113) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -128,11 +128,13 @@ Changes made before a draft first goes out keep its number.
 
 ## 7. Starting a guide
 
-**7.1 The ticket comes first** (D-105, D-109). A card can be created before its ADO ticket, but nothing is drafted until the ticket is linked to the card.
+**7.1 The ticket comes first** (D-105, D-109, D-113). A card can be created before its ADO ticket, but nothing is drafted until the ticket is linked to the card. The ticket's title, description, activity, assignee and iteration follow [`standards/ado/`](../ado/README.md); the PG owner pastes the ticket link back and the ticket number goes on the card.
 
 **7.2 People** (D-108). When a card is created or a guide update starts, the BPO and approver are filled in from the [stakeholder register](../stakeholders/README.md): the stream's BPO is the default approver and may nominate someone to review for them. Reviewers and SMEs are suggested from the register, and the PG owner confirms them. Keep the roles apart: the source contributor, the person who does the task, the transaction approver, the BPO and the guide's approver are different roles, and approving the guide does not make someone the approver of every transaction in it.
 
 **7.3 Lanes** (D-068). The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) is the single status tracker. A card sits in the lane for whose turn it is: Initial Ticket Created (PG owner), Drafting (Claude), Waiting for SME feedback (SME), Updating draft (Claude), Sent for sign-off (approver and BPO), Ready to publish (publisher), Published; Blocked and Withdrawn open from pills above the board. Only the owner moves a card to Sent for sign-off, Ready to publish or Published.
+
+**7.4 PG owners and taking over** (D-113). The PG owners, the people who build guides, are listed in the stakeholder register. Each guide has one PG owner, the card's assignee, and only they change it. A PG owner may take over an unassigned guide, or an assigned one when the handover was agreed beforehand with its assignee or the owner; the board log records it.
 
 ## 8. Questions to the SME
 
@@ -183,14 +185,28 @@ One or two sentences on what the guide says or lacks. Then the specific decision
 
 ## 10. Before a guide is committed or sent
 
-- [ ] `tools/pg_links.py` run on the guide: every reference to another guide is linked or has its item (3.5).
-- [ ] No people's names in reader-facing text (4.1).
-- [ ] No security role named or asked about (4.2).
+`/final-check` runs these checks: `tools/pg_check.py` checks the mechanical ones, and Claude reads the guide for the judgement ones (D-113). There are two levels.
+
+- **Draft**, run automatically after a guide is built or a round of answers is applied: notes to the author and review comments are allowed.
+- **Final**, run by the PG owner before reviewers, sign-off or publication: no notes to the author, no review comments, no template prompts, no `TBC`, and the code confirmed (9.1).
+
+**Mechanical (`tools/pg_check.py`):**
+
+- [ ] File named to 5.3; the last version history row matches the file's version and its description is a few words (5.5).
+- [ ] Bulleted lists in Bullet 1.2, navigation paths in Bullet-nav, numbered lists in Numbered list 1.1; no CW_Bullet 1 (3.3).
+- [ ] Nested tables in PG Nested Table, of the two kinds only, with no steps inside and no vague values (3.6).
+- [ ] Every Part, and every topic and subtopic in Part 2, starts on a new page with Page break before; Contents page numbers refreshed (2.3).
+- [ ] No registered person's name in reader-facing text (4.1).
+- [ ] No security role or user group named; the support route goes through the D365 issue form (4.2).
 - [ ] No Favorites reminders outside the Getting Started guide (4.3).
-- [ ] No Part, topic or subtopic heading follows on from the previous page; Contents page numbers refreshed (2.3).
-- [ ] Bulleted lists in Bullet 1.2, navigation paths in Bullet-nav, numbered lists in Numbered list 1.1 (3.3).
-- [ ] Nested tables in PG Nested Table, of the two kinds only, with no steps or callouts inside (3.6).
-- [ ] Every ACTION note has its comment and item; none left in a reviewer, sign-off or published copy (6.2, 9.1).
-- [ ] One review comment per open item (6.3).
-- [ ] File named to 5.3; version moved up if a round of answers was applied (5.5).
-- [ ] The board card updated (7.3).
+- [ ] Notes to the author and review comments: at draft level each note has its comment and item; at final level none are left (6.2, 6.3, 9.1).
+- [ ] No template prompts left at final level (9.1).
+- [ ] `tools/pg_links.py`: every reference to another guide is linked or has its item; the Additional Resources links are intact (3.5).
+
+**Judgement (Claude reads the guide):**
+
+- [ ] Nothing invented: every step, label, value, role and approval has a source or an item (1.1).
+- [ ] One action per row; the navigation pattern; no separate Locate steps; what, not how, where the role has its own method (3.1).
+- [ ] Key concepts in the form the content needs (3.2); Part 3 a quick-access summary (2.4); Responsibility names a role (4.2).
+- [ ] At draft level, one review comment per open item in the register (6.3).
+- [ ] The board card: ticket linked (7.1), BPO and approver filled in (7.2), version and Word link match the file (5.5); open rounds use place references (8.3).

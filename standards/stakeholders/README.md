@@ -5,13 +5,13 @@ Who is involved in each stream's procedure guides: the business process owners (
 | Field | Value |
 |---|---|
 | Authority | [`PG_Stakeholder_Register.json`](PG_Stakeholder_Register.json). This page is its readable view; they change together. |
-| Version | 0.2 (2026-12-02): General stream added (D-106) |
+| Version | 0.3 (2026-12-08): PG owners added (D-113) |
 | Owner | Daniel Moreira, as for the [numbering register](../numbering/README.md) |
 | Source | Copilot directory lookups (job titles as listed in Teams) and its stakeholder table of 2 December 2026, reviewed and curated by the register owner |
 
 ## How it is used
 
-- **Stakeholder types:** **BPO**, **Reviewer** and **SME**. Source contributors count as SMEs. **Program leadership** is for reference only.
+- **Stakeholder types:** **BPO**, **Reviewer**, **SME** and **PG owner**. Source contributors count as SMEs. **Program leadership** is for reference only.
 - **Approver:** the stream's BPO is the default approver of a guide and may nominate someone to review it for them.
 - **On a new card or guide update:** Claude fills in the BPO and approver from this register and suggests reviewers and SMEs from the stream; the PG owner confirms them. Program leadership is never suggested.
 - **Guides name roles, never people** (D-099). This register holds the people; a guide uses their role, for example **Group Billing and Credit Manager**.
@@ -30,6 +30,16 @@ Who is involved in each stream's procedure guides: the business process owners (
 | General | Ken Lee | — |
 
 ## Stakeholders by stream
+
+### PG owners
+
+The people who build guides: the assignee on a card and on its ADO ticket, and the people who run the guided commands (PG-Rules 7.4). Not suggested as reviewers or SMEs by this entry.
+
+| Name | Teams job title | Stakeholder type |
+|---|---|---|
+| Daniel Moreira | PG owner and register owner | PG owner |
+| Ken Lee | Finance Transformation Leader | PG owner |
+| Robie Cochon | Accounting Transformation Manager | PG owner |
 
 ### O2C: Order to Cash (200-269)
 
