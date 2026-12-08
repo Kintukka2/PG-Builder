@@ -159,5 +159,5 @@ Daniel Moreira reviewed every rule and decision (49 rows) on 2 December 2026. Ou
    - Screenshots: used where they add context, captured in a screen check or screen share, and tracked in the screenshot register until captured. No fixed masking rule: sensitive data is raised by the SME or BPO.
    - Bulleted lists use **Bullet 1.2** everywhere, navigation paths included; numbered lists use **Numbered List 1.1**.
    - Page breaks stay as they are: *Page break before* on each heading, set while drafting.
-   *Batch 5, with the template.*
+   *Batch 5, done (8 December 2026): the rules are in PG-Rules; the template followed as release 2.0 (D-111); the board's questions use place references, and the five open rounds were converted; `question_locations.py` gives place references and `question_pages.py` now only refreshes the Contents; each in-progress guide moves to the new template and rules at its next version, noted on its card.*
 6. **Folder layout:** one folder per guide, by stream, with an archive (D-110). Done before batch 3, so the ruleset is written against the final paths.
