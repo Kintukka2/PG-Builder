@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-113; D-057 never used. The next ID is **D-114**. |
+| IDs | D-001 to D-116; D-057 never used. The next ID is **D-117**. |
 | Owner | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -12,8 +12,8 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Status | Meaning | Count |
 |---|---|---|
-| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 47 |
-| **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 45 |
+| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 49 |
+| **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 46 |
 | **Superseded** | Replaced by a later decision, named in *Goes to*. | 15 |
 | **Retired** | No longer applies. | 4 |
 
@@ -138,6 +138,9 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-111 | 2026-12-08 | Nested tables (Field \| What to do, Option \| Meaning) in the PG Nested Table style; master template v2.0 | Rule | Nested tables; Lists | Template v2.0 style names: Bullet-nav, Numbered list 1.1 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-112 | 2026-12-08 | Codes proposed by tools/pg_number.py and confirmed by the register owner; the 100 family recorded as planned; CODEOWNERS | Rule | Numbering; Pull requests | Register v2.3; PG-Rules v1.2 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-113 | 2026-12-07 | 7 December weekly sync: 240 waits for testing; capacity moves to PTRS and 410 Bank Reconciliation | Record | — | No change to 240's priority or deadline | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-114 | 2026-12-08 | Guided commands; ADO ticket fields; PG owners and taking over; /final-check at draft and final level | Rule | Starting a guide; Before a guide is sent | PG-Rules v1.3; stakeholder register v0.3 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-115 | 2026-12-08 | A topic may start on a new page through a manual page break as well as Page break before | Rule | Page breaks | PG-Rules 2.3 and rule 10; pg_check passes a manual break | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-116 | 2026-12-08 | 101 Capital Development and 102 Asset Leasing moved to 901 and 902 on the Training Hub | Record | — | Numbering register v2.4; Training Hub list | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 
@@ -160,6 +163,6 @@ Daniel Moreira reviewed every rule and decision (49 rows) on 2 December 2026. Ou
    - Questions point to the place, not the page: *Topic 2 > 2.1 > step 11*, or *Part 1 > Key concepts > Settlement* (replaces D-080, D-082, D-088, D-089).
    - Screenshots: used where they add context, captured in a screen check or screen share, and tracked in the screenshot register until captured. No fixed masking rule: sensitive data is raised by the SME or BPO.
    - Bulleted lists use **Bullet 1.2** everywhere, navigation paths included; numbered lists use **Numbered List 1.1**.
-   - Page breaks stay as they are: *Page break before* on each heading, set while drafting.
+   - Page breaks stay as they are: *Page break before* on each heading, set while drafting. (A manual break is also allowed since D-115.)
    *Batch 5, done (8 December 2026): the rules are in PG-Rules; the template followed as release 2.0 (D-111); the board's questions use place references, and the five open rounds were converted; `question_locations.py` gives place references and `question_pages.py` now only refreshes the Contents; each in-progress guide moves to the new template and rules at its next version, noted on its card.*
 6. **Folder layout:** one folder per guide, by stream, with an archive (D-110). Done before batch 3, so the ruleset is written against the final paths.

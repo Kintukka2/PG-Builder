@@ -24,6 +24,10 @@ The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) page c
 - **Numbering and stakeholders** are read-only on the board. When the register in `standards/numbering/` or `standards/stakeholders/` changes, refresh `meta/register` or `meta/stakeholders` in the same turn.
 - **Page code:** before republishing the board, read the live version and work from it.
 
+## Guided commands (D-114)
+
+The skills in [`.claude/skills/`](.claude/skills/) are the PG owners' commands: `/my-guides` (what is assigned to me), `/take-over` (assign a guide and brief me) and `/final-check` (rule 10, at draft or final level). `/build-pg` and `/apply-answers` follow. Each command follows these rules and the PG Rules; none moves a card into sign-off, changes the rules, standards or templates, or confirms a code.
+
 ## Tools
 
-The scripts in [`tools/`](tools/README.md): `pg_number.py` (proposes the next free code, D-112), `pg_links.py` (links to other guides), `review_copy.py` (the `REVIEW COPY-` file), `question_locations.py` (where each review comment sits, for question references), and `docx_edit.py`. Render a PDF only in the scratchpad, to check layout or refresh the Contents page numbers, then delete it: never commit or send one (D-064).
+The scripts in [`tools/`](tools/README.md): `pg_number.py` (proposes the next free code, D-112), `pg_check.py` (the mechanical checks behind /final-check, D-114), `pg_links.py` (links to other guides), `review_copy.py` (the `REVIEW COPY-` file), `question_locations.py` (where each review comment sits, for question references), and `docx_edit.py`. Render a PDF only in the scratchpad, to check layout or refresh the Contents page numbers, then delete it: never commit or send one (D-064).

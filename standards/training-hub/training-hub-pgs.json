@@ -10,22 +10,6 @@
  },
  "guides": [
   {
-   "code": "101",
-   "title": "Capital Development",
-   "file": "101-Capital Development PG.pdf",
-   "area": "Acquire to Retire (A2R)",
-   "bpo": "Sarah Ge; Joe Turner",
-   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/101-Capital%20Development%20PG.pdf"
-  },
-  {
-   "code": "102",
-   "title": "Asset Leasing",
-   "file": "102-Asset Leasing PG.pdf",
-   "area": "Acquire to Retire (A2R)",
-   "bpo": "Sarah Ge; Joe Turner",
-   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/102-Asset%20Leasing%20PG.pdf"
-  },
-  {
    "code": "200",
    "title": "Customer Onboarding and Maintenance",
    "file": "200-Customer Onboarding and Maintenance PG.pdf",
@@ -290,6 +274,22 @@
    "area": "Tax",
    "bpo": "Gareth Kirkby; Eric Yuen",
    "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/500-Tax%20PG.pdf"
+  },
+  {
+   "code": "901",
+   "title": "Capital Development",
+   "file": "901-Capital Development PG.pdf",
+   "area": "Acquire to Retire (A2R)",
+   "bpo": "Sarah Ge; Joe Turner",
+   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/901-Capital%20Development%20PG.pdf"
+  },
+  {
+   "code": "902",
+   "title": "Asset Leasing",
+   "file": "902-Asset Leasing PG.pdf",
+   "area": "Acquire to Retire (A2R)",
+   "bpo": "Sarah Ge; Joe Turner",
+   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/902-Asset%20Leasing%20PG.pdf"
   }
  ],
  "removed": [
@@ -299,6 +299,18 @@
    "file": "100-Fixed Assets PG.pdf",
    "removed": "2026-12-07",
    "note": "Deleted from the Training Hub by Daniel Moreira; superseded by 460 Tangible Fixed Assets and 461 Intangible Fixed Assets."
+  }
+ ],
+ "renamed": [
+  {
+   "from": "101",
+   "to": "901",
+   "date": "2026-12-08"
+  },
+  {
+   "from": "102",
+   "to": "902",
+   "date": "2026-12-08"
   }
  ]
 }

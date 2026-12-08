@@ -1,6 +1,6 @@
 {
  "register": "PG stakeholder register",
- "version": "0.2",
+ "version": "0.3",
  "date": "2026-12-02",
  "owner": "Daniel Moreira",
  "decision": "D-108",
@@ -10,9 +10,16 @@
   "BPO",
   "Reviewer",
   "SME",
-  "Program leadership"
+  "Program leadership",
+  "PG owner"
  ],
  "streams": [
+  {
+   "stream": "PG owners",
+   "name": "People who build guides",
+   "series": null,
+   "note": "They own guides, are the assignee on cards and tickets, and run the guided commands. Not suggested as reviewers or SMEs by this entry."
+  },
   {
    "stream": "O2C",
    "name": "Order to Cash",
@@ -101,6 +108,33 @@
   }
  ],
  "entries": [
+  {
+   "stream": "PG owners",
+   "series": null,
+   "person": "daniel-moreira",
+   "types": [
+    "PG owner"
+   ],
+   "scope": "Owners"
+  },
+  {
+   "stream": "PG owners",
+   "series": null,
+   "person": "robie-cochon",
+   "types": [
+    "PG owner"
+   ],
+   "scope": "Owners"
+  },
+  {
+   "stream": "PG owners",
+   "series": null,
+   "person": "ken-lee",
+   "types": [
+    "PG owner"
+   ],
+   "scope": "Owners"
+  },
   {
    "stream": "O2C",
    "series": "200-269",
@@ -629,6 +663,11 @@
    "title": "Accounts Receivable Specialist"
   },
   {
+   "id": "daniel-moreira",
+   "name": "Daniel Moreira",
+   "title": "PG owner and register owner"
+  },
+  {
    "id": "donnie-ranti",
    "name": "Donnie Ranti",
    "title": "Billing Manager"
@@ -794,6 +833,11 @@
    "version": "0.2",
    "date": "2026-12-02",
    "change": "General stream added for high-level D365 guides, with Ken Lee as BPO and approver (D-106)."
+  },
+  {
+   "version": "0.3",
+   "date": "2026-12-08",
+   "change": "PG owners added: Daniel Moreira, Ken Lee, Robie Cochon (D-114)."
   }
  ]
 }
