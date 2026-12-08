@@ -5,7 +5,7 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | Owner | Daniel Moreira. Rules change only with the owner's approval. |
-| Version | 1.0 (2 December 2026) |
+| Version | 1.1 (8 December 2026): nested tables, template v2.0 style names (D-111) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -33,7 +33,7 @@ Where this file and the authoring guide differ, this file governs.
 
 **2.1 One task, one topic, one guide** (D-045). Each D365 task and its controls is one topic, or a subtopic, in a process-level guide. A task lives in one guide only; other guides link to it. The published version of a guide stays live until its next draft is signed off.
 
-**2.2 The master template** (D-013). Every guide is a Save As copy of the [master template](../../templates/), completed according to the authoring guide. The template changes only as a numbered release the owner approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
+**2.2 The master template** (D-013). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.0), completed according to the authoring guide. The template changes only as a numbered release the owner approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
 
 **2.3 Page breaks** (D-022, D-086, D-087). Part 1, Part 2 and Part 3 each start on a new page, and so does every topic and subtopic in Part 2: Heading 3, Heading 4 and PG Further Subdivision. A heading that directly follows its parent heading stays on that page. Use **Page break before** on the heading's paragraph, set while drafting, never an empty paragraph with a manual break.
 
@@ -58,7 +58,7 @@ Where this file and the authoring guide differ, this file governs.
 
 Tables copy the concept table (dark blue header row), paragraphs use **PG Body Text**, and warnings use the **PG Important Box**. Size table columns so that no word breaks across lines.
 
-**3.3 Lists** (D-061, D-109). Every bulleted list uses **Bullet 1.2**, in body text and in tables, navigation paths included. Every numbered list uses **Numbered List 1.1**.
+**3.3 Lists** (D-061, D-109, D-111). Bulleted lists use **Bullet 1.2**, in body text and in tables. Navigation paths use **Bullet-nav**. Numbered lists use **Numbered list 1.1**. CW_Bullet 1 is not used.
 
 **3.4 Links to topics** (D-061). When a link names a topic, the topic number is part of the link text, written as the heading shows it: **1. Map the CW1 Ledger to TM1**, **4.1 Complete the TB OB Tab**. This applies to the roles matrix, Topic Overview tables, checklists, *Continue to* links and cross-references. The Process table keeps the number in its own **#** column and links the title only.
 
@@ -68,7 +68,19 @@ Tables copy the concept table (dark blue header row), paragraphs use **PG Body T
 - When a referenced guide is not on the Training Hub, or the guide refers to another document (a spreadsheet, a scheduling file, a recording) whose link is not known, it is an item for the PG owner, with a review comment at the main place.
 - Each guide's Additional Resources keeps the template's links to AVA, the Procedure Guides library and the Training Hub.
 
-**3.6 Screenshots** (D-008, D-012, D-017, D-109). Use screenshots where they add context. Capture them in a screen check or screen share. A screenshot still to be captured is tracked in the screenshot register, not held in the guide. Sensitive data is raised by the SME or BPO while the guide's information is gathered.
+**3.6 Nested tables** (D-111). A step may hold one nested table, in the **PG Nested Table** table style, of one of two kinds:
+
+| Kind | Columns | Use when |
+|---|---|---|
+| Fields | **Field** \| **What to do** | One step sets three or more fields: a filter pane, a form, a parameters dialog. The step names the action once, for example *Enter* the relevant **Filters**. One or two fields get their own steps. |
+| Options | **Option** \| **Meaning** (or **Code** \| **Meaning**) | The user chooses from listed values or codes. |
+
+- Text uses the template's nested-table styles, as the template shows them: nested-table-heading for the header row, nested-table-line for the first column, nested-table-bullet for each point in the second column.
+- Each cell gives the value or the rule for choosing it, never a vague "select the appropriate value" (1.1). A field that defaults reads *Leave the default.*
+- A warning goes in a **PG Important Box** after the nested table, not inside a cell; a cross-reference is a normal topic link (3.4).
+- A nested table never holds steps: actions in sequence are numbered steps. One level of nesting only.
+
+**3.7 Screenshots** (D-008, D-012, D-017, D-109). Use screenshots where they add context. Capture them in a screen check or screen share. A screenshot still to be captured is tracked in the screenshot register, not held in the guide. Sensitive data is raised by the SME or BPO while the guide's information is gathered.
 
 ## 4. What a guide never says
 
@@ -176,7 +188,8 @@ One or two sentences on what the guide says or lacks. Then the specific decision
 - [ ] No security role named or asked about (4.2).
 - [ ] No Favorites reminders outside the Getting Started guide (4.3).
 - [ ] No Part, topic or subtopic heading follows on from the previous page; Contents page numbers refreshed (2.3).
-- [ ] Bulleted lists in Bullet 1.2, numbered lists in Numbered List 1.1 (3.3).
+- [ ] Bulleted lists in Bullet 1.2, navigation paths in Bullet-nav, numbered lists in Numbered list 1.1 (3.3).
+- [ ] Nested tables in PG Nested Table, of the two kinds only, with no steps or callouts inside (3.6).
 - [ ] Every ACTION note has its comment and item; none left in a reviewer, sign-off or published copy (6.2, 9.1).
 - [ ] One review comment per open item (6.3).
 - [ ] File named to 5.3; version moved up if a round of answers was applied (5.5).
