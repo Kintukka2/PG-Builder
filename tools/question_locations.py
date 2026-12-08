@@ -14,11 +14,14 @@ def locate(docx):
     st={'part':0,'t':0,'s':0,'k':0,'sec':'Cover and version history','h5':'','label':''}
     out={}
     def lab():
-        if st['part']==1: return 'Part 1, '+st['sec']+(' ('+st['h5']+')' if st['h5'] and st['sec']=='Key concepts' else '')
-        if st['part']==3: return 'Part 3'+(' ('+st['h5']+')' if st['h5'] else '')
+        # Place references (D-109): Topic 2 > 2.1 > 2.1.3, Part 1 > Key concepts > Settlement, Part 3 > Report
+        if st['part']==1: return ' > '.join(['Part 1',st['sec']]+([st['h5']] if st['h5'] and st['sec']=='Key concepts' else []))
+        if st['part']==3: return ' > '.join(['Part 3']+([st['h5']] if st['h5'] else []))
         if st['part']==2:
-            n=str(st['t'])+('.'+str(st['s']) if st['s'] else '')+('.'+str(st['k']) if st['k'] else '')
-            return n
+            segs=['Topic '+str(st['t'])]
+            if st['s']: segs.append('%d.%d'%(st['t'],st['s']))
+            if st['k']: segs.append('%d.%d.%d'%(st['t'],st['s'],st['k']))
+            return ' > '.join(segs)
         return st['sec']
     def record(p,where):
         for e in p.iter(q('commentRangeStart')):
@@ -73,7 +76,7 @@ def fmt(locs):
             bits.append(('step ' if len(nums)==1 else 'steps ')+', '.join(map(str,nums)))
         bits+= [o if o!='pre-requisites' else 'pre-requisites' for o in other]
         bits=[b.lower() if b in ('Description','Responsibility','Initiation','Topic Overview') else b for b in bits]
-        parts.append(s+(' '+', '.join(bits) if bits else ''))
+        parts.append(s+(' > '+', '.join(bits) if bits else ''))
     return '; '.join(parts)
 if __name__=='__main__':
     loc=locate(sys.argv[1])
