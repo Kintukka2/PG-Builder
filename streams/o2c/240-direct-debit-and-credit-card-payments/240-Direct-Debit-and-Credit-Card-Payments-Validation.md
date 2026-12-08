@@ -5,8 +5,8 @@
 | Guide (editable source) | [`240-Direct Debit and Credit Card Payments PG v0.1.docx`](240-Direct%20Debit%20and%20Credit%20Card%20Payments%20PG%20v0.1.docx) · [PDF](240-Direct%20Debit%20and%20Credit%20Card%20Payments%20PG%20v0.1.pdf) |
 | Markdown preview | [`PG-240-Direct-Debit-and-Credit-Card-Payments-DRAFT.md`](PG-240-Direct-Debit-and-Credit-Card-Payments-DRAFT.md) |
 | ADO | Task 16894 PG Creation - Direct Debit |
-| Status | Working draft skeleton v0.1 (D-053). Draft ready for review from 16 November 2026, after Maria Pabalan's training recording of 11 November. |
-| Last updated | 2026-11-23 |
+| Status | Working draft skeleton v0.1 (D-053). Draft ready for review from 16 November 2026, after Maria Pabalan's training recording of 11 November. **7 December 2026 (D-112):** direct debit is still in testing with unresolved issues, so 240 is not pushed to completion; Daniel Moreira keeps preparing the draft for Maria Pabalan, confirms the testing status with April, and reassesses once it is clear. Capacity moves to PTRS and 410 for now. |
+| Last updated | 2026-12-08 |
 | Items | 12 guide-level items (`G240`), all open: 11 blocking, 1 non-blocking |
 
 This file is the guide's **question log** (D-016). Each item is a Word review comment by "Validation register" (VR). The open scoping questions and the answers from the 9 November meeting are in the doc *240 Direct Debit Scoping Questions* (https://claude.ai/artifact/SegmHCWvsPWuHYeJiLEQdo).
@@ -71,3 +71,4 @@ Context first (Part 1), then short how-to topics, then exceptions; credit cards 
 | 2026-11-22 | `G240-11` added: 10 references to 220 and 230 to link to the Training Hub when the guide is next rebuilt (D-096). |
 | 2026-11-23 | `G240-12` added: names to replace with roles at the next rebuild (D-099). |
 | 2026-11-23 | `G240-12`: Maria Pabalan's role is known, Senior Collections Specialist (D-099). The item stays open until the rebuild. |
+| 2026-12-08 | 7 December weekly sync recorded (D-112): testing ongoing with unresolved issues and earlier ADO inconsistencies; no push for completion; the draft continues for Maria Pabalan; Daniel Moreira to confirm the testing status with April; reassess once it is clear. No change to the guide or its items. |
