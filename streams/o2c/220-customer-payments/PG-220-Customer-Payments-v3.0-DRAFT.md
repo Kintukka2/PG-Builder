@@ -636,7 +636,34 @@ Use this procedure to record many customer payments at once, by pasting the paym
 
 ##### Procedure
 
-> **ACTION: REVIEW REQUIREMENT.** Being worked on. The steps will be added from Maria Pabalan's recording. `[G220-14]`
+Complete these steps to paste payment lines into a customer payment journal:
+
+| **Action** | **Description** |
+|---|---|
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The payments are in the receipting spreadsheet, with their date, customer code, method of payment and amount.<br>• You know the bank account the payments were received into.<br>Responsibility:<br>• Receipting Officer |
+| 1. *Check* the **Entity**. | Confirm you are in the correct legal entity. |
+| 2. *Click* **Modules**. | In the left Navigation Pane, click **Modules**. |
+| 3. *Navigate* to the **Customer payment journal**. | Go to:<br>• **Accounts receivable** ><br>• **Payments** ><br>• **Customer payment journal**. |
+| 4. *Click* **+New**. | Create a new journal batch. |
+| 5. *Select* the **Name** and enter a **Description**. | Select **CPJL** as the name and enter a clear description. |
+| 6. *Open* the **Setup** tab. | On the journal header, open the **Setup** tab. |
+| 7. *Set* the **Offset account type**. | Set the **Offset account type** to **Bank**. |
+| 8. *Select* the **Offset account**. | Select the bank account the payments were received into. Every pasted line then picks up this bank. |
+| 9. *Click* the **Journal batch number**. | Click the journal batch number to open the lines. |
+| *STEP COMPLETE* (light blue) | The journal is set up with the bank as its offset account, and its lines are open. |
+| 10. *Move* the **Account** column. | Steps 10 to 13 are needed the first time only: D365 keeps your column layout after that.<br>Hover over the **Account** column header and drag it left so it sits straight after **Date**. |
+| 11. *Move* the **Method of payment** column. | Scroll right to **Method of payment** and drag it so it sits after **Account**. |
+| 12. *Move* the **Credit** column. | Drag **Credit** so it sits after **Method of payment**. |
+| 13. *Check* the **column order**. | Check that the first four columns now read **Date**, **Account**, **Method of payment** and **Credit**. |
+| *STEP COMPLETE* (light blue) | The first four columns of the journal lines are Date, Account, Method of payment and Credit. |
+| 14. *Prepare* the **receipting spreadsheet**. | In the receipting spreadsheet, set the first four columns to Date, Customer code, Method of payment and Amount. |
+| 15. *Copy* the **payment rows**. | Select those four columns for the payment rows only, without the header row, and copy them (Ctrl+C). |
+| 16. *Click* **+New**. | In the journal, click **+New** to add an empty line, then click its **Date** cell. |
+| 17. *Paste* the **payment lines**. | Press Ctrl+V. D365 creates one journal line for each row. |
+| 18. *Check* the **lines**. | Check that:<br>• the number of lines matches the spreadsheet;<br>• the customer names have filled in;<br>• the total **Credit** matches the spreadsheet total;<br>• every line shows the bank **Offset account**. |
+| 19. *Click* **Validate** > **Simulate posting**. | Fix any errors it reports. |
+| 20. *Click* **Post**. `[G220-22]` | Post the journal. |
+| *PROCESS COMPLETE* (light green) | Outcomes:<br>• One journal line is created for each payment row in the spreadsheet, with the bank as its offset account.<br>• The journal is posted. |
 
 ### 3. Correct Customer Payments
 
