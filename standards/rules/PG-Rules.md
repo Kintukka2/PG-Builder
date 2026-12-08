@@ -134,7 +134,7 @@ Changes made before a draft first goes out keep its number.
 
 **7.3 Lanes** (D-068). The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) is the single status tracker. A card sits in the lane for whose turn it is: Initial Ticket Created (PG owner), Drafting (Claude), Waiting for SME feedback (SME), Updating draft (Claude), Sent for sign-off (approver and BPO), Ready to publish (publisher), Published; Blocked and Withdrawn open from pills above the board. Only the owner moves a card to Sent for sign-off, Ready to publish or Published.
 
-**7.4 PG owners and taking over** (D-113). The PG owners, the people who build guides, are listed in the stakeholder register. Each guide has one PG owner, the card's assignee, and only they change it. A PG owner may take over an unassigned guide, or an assigned one when the handover was agreed beforehand with its assignee or the owner; the board log records it.
+**7.4 PG owners and taking over** (D-113). The PG owners, the people who build guides, are listed in the stakeholder register. Each guide has one PG owner, the card's assignee, and only they change it. A PG owner may take over any guide, assigned or not; the card's history records who took it from whom, and when.
 
 ## 8. Questions to the SME
 
