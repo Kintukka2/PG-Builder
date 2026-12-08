@@ -38,10 +38,14 @@ h1,h2,h3{margin:0;line-height:1.25;text-wrap:balance}
 .sync b{color:var(--band-ink);font-weight:600}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--band-muted);flex:none}
 .dot.live{background:#58c08a}.dot.waiting{background:#f0b429}
-.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
-.tabs a{background:var(--tab);color:var(--tab-ink);text-decoration:none;padding:12px 20px;border-radius:9px 9px 0 0;font-weight:600;white-space:nowrap}
+.band-inner{padding-bottom:18px}
+.tabs{position:relative;display:flex;gap:2px;width:fit-content;max-width:100%;overflow-x:auto;scrollbar-width:none;padding:4px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{position:relative;z-index:1;color:var(--tab-ink);text-decoration:none;padding:9px 16px;border-radius:9px;font-weight:600;font-size:14px;white-space:nowrap;transition:color .2s}
 .tabs a:hover{color:#fff}
-.tabs a[aria-current="page"]{background:var(--bg);color:var(--band)}
+.tabs a[aria-current="page"]{color:var(--band)}
+.tab-ind{position:absolute;z-index:0;top:4px;bottom:4px;left:0;width:0;border-radius:9px;background:#fff;box-shadow:0 2px 10px rgba(10,6,40,.35);transition:transform .5s cubic-bezier(.34,1.56,.64,1),width .5s cubic-bezier(.34,1.56,.64,1);pointer-events:none}
+@media (prefers-reduced-motion:reduce){.tab-ind{transition:none}}
 
 /* Buttons and chips */
 .btn{border:1px solid var(--line);background:var(--surface);color:var(--band);border-radius:8px;padding:8px 13px;font-size:13px;font-weight:600;line-height:1.3}
@@ -198,13 +202,95 @@ tr:last-child td{border-bottom:0}
 .prose ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:5px}
 .milestones{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:600;color:var(--band)}
 .milestones .sep{color:var(--faint);font-weight:400}
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px}
 .flow li{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--lane-color,#9299b9);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
 .flow h3{font-size:15px;color:var(--band)}
 .flow p{margin:0;font-size:13px;color:var(--muted)}
 .flow .exit{color:var(--ink)}
 .flag-sample{background:#fff2a8;color:#b3261e;padding:0 4px;border-radius:3px;font-weight:600}
 .mono{font-family:var(--mono);font-size:.9em}
+/* How we work: getting started, lanes, and the PG Rules (from meta/rules) */
+.hww{display:flex;flex-direction:column;gap:30px}
+/* Sized to content: short-text groups stop at 1180px, the two document cards at 900px; the lanes keep the full width */
+.roles,.gs-steps,.cmd-grid{max-width:1180px}
+.doc-grid{max-width:900px}
+#panel-pg-rules .hww{max-width:1180px}
+/* Index of rule chapters: background-shine buttons */
+.rules-index{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.rules-index a{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 14px 8px 8px;border-radius:10px;border:2px solid #c9c0ff;color:#fff;font-size:13.5px;font-weight:600;line-height:1.25;text-decoration:none;
+  background:linear-gradient(110deg,#4b3cad 45%,#6a59cf 55%,#4b3cad) 0 0/200% 100%;animation:shine 3.2s linear infinite;transition:border-color .2s,transform .15s,box-shadow .2s}
+.rules-index a:nth-child(2n){animation-delay:-.6s}.rules-index a:nth-child(3n){animation-delay:-1.3s}.rules-index a:nth-child(5n){animation-delay:-2.1s}
+.rules-index a:hover{border-color:#fff;transform:translateY(-1px);box-shadow:0 6px 16px rgba(75,60,173,.3)}
+.rules-index a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.rules-index .ri-n{flex:none;width:28px;height:28px;border-radius:8px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);display:inline-flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700}
+@keyframes shine{from{background-position:0 0}to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.rules-index a{animation:none}}
+.tab-title{font-size:26px;color:var(--band)}
+.tab-lead{margin:6px 0 0;max-width:76ch;color:var(--muted);font-size:14.5px}
+.sub-h{margin:6px 0 0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.role{border-radius:12px;padding:14px 16px;border-top:4px solid}
+.role b{display:block;font-size:15px;margin-bottom:4px}
+.role p{margin:0;font-size:13.5px;color:var(--ink)}
+.role.claude{background:var(--purple-soft);border-color:var(--purple)}.role.claude b{color:var(--purple-ink)}
+.role.you{background:var(--green-bg);border-color:var(--green)}.role.you b{color:var(--green)}
+.role.admin{background:var(--amber-bg);border-color:var(--amber)}.role.admin b{color:var(--amber)}
+.doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.doc-card{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.doc-card:hover{border-color:var(--purple)}
+.doc-card b{color:var(--purple-ink);font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.doc-card span{font-size:13px;color:var(--muted)}
+.doc-card .doc-type{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.hww-sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:16px}
+.hww-sec>h3{font-size:20px;color:var(--band)}
+.hww-sec>.lead{margin:0;max-width:76ch;color:var(--muted)}
+.gs-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.gs-steps li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;gap:12px;align-items:flex-start}
+.gs-n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--band);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.gs-steps b{display:block;color:var(--band);margin-bottom:2px}
+.gs-steps p{margin:0;font-size:13.5px;color:var(--muted)}
+.cmd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.cmd-card{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--purple);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.cmd-card p{margin:0;font-size:13px;color:var(--muted)}
+.cmd{font-family:var(--mono);font-weight:700;font-size:13px;color:var(--purple-ink);background:var(--purple-soft);border-radius:5px;padding:2px 7px;align-self:flex-start;white-space:nowrap}
+.docs{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13.5px;align-items:center}
+.rules-bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:space-between}
+.rules-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--muted);margin-top:10px}
+.rules-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.rules-intro{margin:0;max-width:80ch;font-size:14px}
+.rsecs{display:flex;flex-direction:column;gap:10px}
+.rsec{background:var(--surface);border:1px solid var(--line);border-radius:12px;scroll-margin-top:16px;transition:border-color .2s,box-shadow .2s}
+.rsec:hover{border-color:var(--line-strong)}
+.rsec[open]{border-color:#cfc8f3;box-shadow:0 6px 18px rgba(36,36,66,.06)}
+.rsec>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:15px 18px;font-size:15.5px;font-weight:650;color:#4a4f66;cursor:pointer;transition:color .2s}
+.rsec>summary:hover,.rsec[open]>summary{color:var(--band)}
+.rsec>summary::-webkit-details-marker{display:none}
+.rsec>summary::after{content:"";margin-left:auto;flex:none;width:28px;height:28px;border-radius:50%;color:var(--faint);background:
+  linear-gradient(currentColor,currentColor) center/12px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 12px no-repeat,var(--gray-bg);transition:transform .25s ease,color .2s,background-color .2s}
+.rsec>summary:hover::after{color:var(--purple-ink)}
+.rsec[open]>summary::after{transform:rotate(45deg);color:var(--purple-ink);background-color:var(--purple-soft)}
+.rsec[open]>summary{border-bottom:1px solid var(--line)}
+.rsec[open]>.rbody{animation:panelIn .28s ease}
+@keyframes panelIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rsec[open]>.rbody{animation:none}.rsec>summary::after{transition:none}}
+.rsec>summary .pill{font-weight:500}
+.rnum{flex:none;width:30px;height:30px;border-radius:8px;background:#eeecf8;color:var(--purple-ink);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.rbody{padding:4px 22px 20px;display:flex;flex-direction:column;gap:10px;max-width:90ch}
+.rbody p{margin:0}
+.rbody ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:4px}
+.rbody ul.checks{list-style:none;padding-left:0}
+.rbody ul.checks li{display:flex;gap:8px}
+.rbody ul.checks li::before{content:"";flex:none;width:13px;height:13px;margin-top:4px;border:1.5px solid var(--line-strong);border-radius:3px}
+.rbody code{font-family:var(--mono);font-size:.88em;background:var(--gray-bg);border-radius:4px;padding:1px 5px}
+.rbody pre{margin:0;background:var(--gray-bg);border-radius:8px;padding:10px 14px;white-space:pre-wrap;font-family:var(--mono);font-size:12.5px}
+.rbody .table-wrap{margin:2px 0}
+.rule{padding-top:14px;margin-top:4px;border-top:1px dashed var(--line);display:flex;flex-direction:column;gap:6px;scroll-margin-top:16px}
+.rbody>.rule:first-child{border-top:0;margin-top:0}
+.rule h4{margin:0;font-size:15px;color:var(--ink);display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.rn{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--purple-ink);background:var(--purple-soft);border-radius:4px;padding:1px 6px}
+.drefs{display:inline-flex;flex-wrap:wrap;gap:4px;margin-left:2px}
+.dref{font-family:var(--mono);font-size:10.5px;font-weight:500;color:var(--faint);border:1px solid var(--line);border-radius:4px;padding:0 4px}
+.rsec.hit-target{box-shadow:0 0 0 3px var(--purple-soft)}
 #toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--band);color:#fff;padding:10px 16px;border-radius:8px;font-size:13px;font-weight:600;max-width:calc(100vw - 32px);z-index:5}
 @media (prefers-reduced-motion:no-preference){.card,.btn{transition:border-color .15s,box-shadow .15s}}
 </style>
@@ -223,11 +309,12 @@ tr:last-child td{border-bottom:0}
         <button class="btn primary" id="addGuide" type="button">+ Add guide</button>
       </div>
     </div>
-    <nav class="tabs" aria-label="Board views">
+    <nav class="tabs" aria-label="Board views"><span class="tab-ind" id="tabInd" aria-hidden="true"></span>
       <a href="#board" data-tab="board">PG Board</a>
       <a href="#weekly-sync" data-tab="weekly-sync">PG Weekly Sync</a>
       <a href="#numbering" data-tab="numbering">PG Numbering</a>
       <a href="#stakeholders" data-tab="stakeholders">PG Stakeholders</a>
+      <a href="#pg-rules" data-tab="pg-rules">PG Rules</a>
       <a href="#how-we-work" data-tab="how-we-work">How we work</a>
     </nav>
   </div>
@@ -270,24 +357,77 @@ tr:last-child td{border-bottom:0}
     <div id="stakeholders" class="panel"></div>
   </section>
 
-  <section class="panel" id="panel-how-we-work" hidden>
-    <div class="prose">
-      <p class="eyebrow" style="color:var(--muted)">How we work</p>
-      <h2 style="margin-top:0;font-size:28px">Being rewritten</h2>
-      <p>This page is being rebuilt from the single set of PG rules, so that it always matches them. Until then, the lanes below explain the board, and the rules themselves are in <span class="mono">standards/rules/PG-Rules.md</span> in the repository; ask Claude in chat for any rule.</p>
-      <h2>The lanes</h2>
-      <p>A card sits in one lane at a time, and the lane says whose turn it is. A card goes back and forth between <b>Waiting for SME</b> and <b>Updating draft</b> once for each question round. Blocked and Withdrawn guides open from the pills above the board.</p>
+  <section class="panel" id="panel-pg-rules" hidden>
+    <div class="hww">
+      <div class="rules-bar">
+        <div>
+          <h2 class="tab-title">PG Rules</h2>
+          <p class="tab-lead">The rules every guide follows, for people and Claude alike. Generated from <a href="https://github.com/Kintukka2/PG-Builder/blob/main/standards/rules/PG-Rules.md" target="_blank" rel="noopener">standards/rules/PG-Rules.md</a>, so they always match the repository; only the PG Admin changes them.</p>
+          <div class="rules-meta" id="rulesMeta"></div>
+        </div>
+        <div class="rules-tools">
+          <input class="search" id="rulesSearch" type="search" placeholder="Search the rules…" aria-label="Search the PG Rules" style="width:240px">
+          <button class="btn small" type="button" id="rulesClose">Close all</button>
+        </div>
+      </div>
+      <nav class="rules-index" id="rulesIndex" aria-label="Rule chapters"></nav>
+      <div id="rulesHost" class="rsecs"></div>
     </div>
-    <ol class="flow">
-      <li style="--lane-color:#9299b9"><h3>1 · Initial Ticket Created</h3><p><b>The PG owner's turn.</b> The card is created and the source is on its way: an SME draft, a legacy guide, a recording or meeting notes.</p><p class="exit"><b>Moves on when</b> the ADO ticket is linked to the card (nothing is drafted before), the source is in hand, the destination is agreed and the code is checked in the numbering register.</p></li>
-      <li style="--lane-color:#8873d3"><h3>2 · Drafting</h3><p><b>Claude's turn.</b> The guide is built in the master template, and every gap gets an item in the validation register.</p><p class="exit"><b>Moves on when</b> the Word guide, preview and register are committed and the first question round is on the card.</p></li>
+  </section>
+
+  <section class="panel" id="panel-how-we-work" hidden>
+    <div class="hww">
+      <div>
+        <h2 class="tab-title">How we work</h2>
+        <p class="tab-lead">Who does what, how to start, and how a guide moves across the board. The rules themselves are on the <a href="#pg-rules">PG Rules</a> tab.</p>
+      </div>
+
+      <section class="hww-sec">
+        <h3>Who does what</h3>
+        <div class="roles">
+          <div class="role claude"><b>Claude</b><p>Runs the commands: drafts the guide and the SME questions, checks the work and updates the board.</p></div>
+          <div class="role you"><b>You, the PG owner</b><p>Create the ADO ticket, review Claude&#39;s work and send the questions to the SME. One PG owner per guide.</p></div>
+          <div class="role admin"><b>PG Admin</b><p>Daniel Moreira confirms codes, signs off and publishes guides, and owns the rules, template and board.</p></div>
+        </div>
+      </section>
+
+      <section class="hww-sec">
+        <h3>Getting started</h3>
+        <ol class="gs-steps">
+          <li><span class="gs-n">1</span><div><b>Get access</b><p>The PG Admin adds you to the GitHub repository <span class="mono">Kintukka2/PG-Builder</span> and shares this board with you.</p></div></li>
+          <li><span class="gs-n">2</span><div><b>Open a session</b><p>Open Claude Code (claude.ai/code, the desktop app or the terminal) and start a session on the repository.</p></div></li>
+          <li><span class="gs-n">3</span><div><b>See your guides</b><p>Type <span class="cmd">/my-guides</span>, or say what you need in plain words.</p></div></li>
+        </ol>
+        <h4 class="sub-h">The commands</h4>
+        <div class="cmd-grid">
+          <div class="cmd-card"><span class="cmd">/my-guides</span><p>Your guides, most urgent first, and the command to run next.</p></div>
+          <div class="cmd-card"><span class="cmd">/build-pg</span><p>Start or update a guide: code, people, ADO ticket, draft and the first SME questions.</p></div>
+          <div class="cmd-card"><span class="cmd">/apply-answers</span><p>Apply the SME&#39;s answers, raise the version and write the next questions.</p></div>
+          <div class="cmd-card"><span class="cmd">/take-over</span><p>Take over a guide, assigned or not, and get a briefing on where it stands.</p></div>
+          <div class="cmd-card"><span class="cmd">/final-check</span><p>Check a guide against the PG Rules before reviewers or sign-off.</p></div>
+        </div>
+        <h4 class="sub-h">Keep these handy</h4>
+        <div class="doc-grid">
+          <a class="doc-card" href="https://github.com/Kintukka2/PG-Builder/blob/main/support/PG%20Builder%20-%20Getting%20Started.docx" target="_blank" rel="noopener"><span class="doc-type">Word · 2 pages</span><b>Getting started guide</b><span>What to set up, your first session, working with Claude, and where to find things.</span></a>
+          <a class="doc-card" href="https://github.com/Kintukka2/PG-Builder/blob/main/support/PG%20Builder%20Commands%20-%20Cheat%20Sheet.docx" target="_blank" rel="noopener"><span class="doc-type">Word · 1 page</span><b>Commands cheat sheet</b><span>The five commands, how a guide moves, and how to send SME questions from the board.</span></a>
+        </div>
+      </section>
+
+      <section class="hww-sec">
+        <h3>The lanes</h3>
+        <p class="lead">A card sits in one lane at a time, and the lane says whose turn it is. A card goes back and forth between <b>Waiting for SME feedback</b> and <b>Updating draft</b> once for each set of SME questions. Blocked and Withdrawn guides open from the pills above the board.</p>
+        <ol class="flow">
+      <li style="--lane-color:#9299b9"><h3>1 · Initial Ticket Created</h3><p><b>The PG owner's turn.</b> The card is created and the source is on its way: an SME draft, a legacy guide, a recording or meeting notes.</p><p class="exit"><b>Moves on when</b> the ADO ticket is linked to the card (nothing is drafted before), the sources are in hand, it&#39;s agreed which guide the task belongs in, and the code is checked in the numbering register.</p></li>
+      <li style="--lane-color:#8873d3"><h3>2 · Drafting</h3><p><b>Claude's turn.</b> The guide is built in the master template, and every gap gets an item in the validation register.</p><p class="exit"><b>Moves on when</b> the Word guide, preview and register are saved to the repository and the first set of SME questions is on the card.</p></li>
       <li style="--lane-color:#d2a54b"><h3>3 · Waiting for SME feedback</h3><p><b>The SME's turn.</b> The card's questions are in the ADO ticket with a review copy of the guide.</p><p class="exit"><b>Moves on when</b> the answers or the SME's Word comments come back.</p></li>
-      <li style="--lane-color:#6f8fd6"><h3>4 · Updating draft</h3><p><b>Claude's turn.</b> The answers go into the guide and the register, and the guide moves up one minor version. Anything still open goes into the next round.</p><p class="exit"><b>Moves on when</b> no blocking item is open.</p></li>
+      <li style="--lane-color:#6f8fd6"><h3>4 · Updating draft</h3><p><b>Claude's turn.</b> The answers go into the guide and the register, and the guide moves up one minor version. Anything still open goes into the next set of SME questions.</p><p class="exit"><b>Moves on when</b> no open point is left that blocks the guide.</p></li>
       <li style="--lane-color:#5096bf"><h3>5 · Sent for sign-off</h3><p><b>The approver's and BPO's turn.</b> A complete, clean copy: no notes, no comments, no placeholders. The approver is the stream's BPO or the person they nominate.</p><p class="exit"><b>Moves on when</b> the approval is recorded on the card.</p></li>
       <li style="--lane-color:#3d9a8b"><h3>6 · Ready to publish</h3><p><b>The publisher's turn.</b> Make the PDF, remove the <span class="mono">CLAUDE-</span> prefix and publish to the Training Hub.</p><p class="exit"><b>Moves on when</b> the Hub link is on the card and the ticket is closed.</p></li>
       <li style="--lane-color:#58a984"><h3>7 · Published</h3><p>On the Training Hub. A later change starts a new cycle, and the published version stays live until the new one is signed off.</p></li>
     </ol>
-    <p class="hint" style="font-size:13px">Only the PG Admin moves a card into Sent for sign-off, Ready to publish or Published.</p>
+        <p class="hint" style="font-size:13px">Only the PG Admin moves a card into Sent for sign-off, Ready to publish or Published.</p>
+      </section>
+    </div>
   </section>
 </main>
 
@@ -436,12 +576,12 @@ tr:last-child td{border-bottom:0}
 (function(){
 'use strict';
 const STAGES=[
-  {id:'intake',name:'Initial Ticket Created',turn:'You',desc:'Ticket raised; the source or scope is still coming.',color:'#9299b9'},
+  {id:'intake',name:'Initial Ticket Created',turn:'PG owner',desc:'Ticket raised; the source or scope is still coming.',color:'#9299b9'},
   {id:'drafting',name:'Drafting',turn:'Claude',desc:'Being built or converted in the master template.',color:'#8873d3'},
   {id:'sme',name:'Waiting for SME feedback',turn:'SME',desc:'Questions or a review pack are with the SME; answers outstanding.',color:'#d2a54b'},
   {id:'updating',name:'Updating draft',turn:'Claude',desc:'Answers are back and going into the draft.',color:'#6f8fd6'},
   {id:'signoff',name:'Sent for sign-off',turn:'Approver and BPO',desc:'Clean draft sent to the approver and BPO.',color:'#5096bf'},
-  {id:'ready',name:'Ready to publish',turn:'You',desc:'Approved. Make the PDF, remove CLAUDE- and publish.',color:'#3d9a8b'},
+  {id:'ready',name:'Ready to publish',turn:'Publisher',desc:'Approved. Make the PDF, remove CLAUDE- and publish.',color:'#3d9a8b'},
   {id:'published',name:'Published',turn:'',desc:'Approved and published to the Training Hub.',color:'#58a984'}
 ];
 const SIDE=[{id:'blocked',name:'Blocked',desc:'Waiting on something outside the PG work.'},{id:'withdrawn',name:'Withdrawn',desc:'Not going ahead as a separate guide.'}];
@@ -624,7 +764,7 @@ function card(g){
   const it=g.items;
   const pills=[...questionPills(g),linksPill(g),
     it&&it.open?el('span',{class:'pill',title:'Open items in the validation register'},plural(it.open,'item')+' open'+(it.blocking?' · '+it.blocking+' blocking':'')):null,
-    g.confirmed===false?el('span',{class:'pill dashed',title:'Daniel has not confirmed this stage yet'},'Stage to confirm'):null].filter(Boolean);
+    g.confirmed===false?el('span',{class:'pill dashed',title:'The PG Admin has not confirmed this stage yet'},'Stage to confirm'):null].filter(Boolean);
   c.append(el('div',{class:'pills'},pills));
   c.append(el('hr',{class:'divider'}));
   c.append(el('div',{class:'next-label'},'Next action'));
@@ -997,20 +1137,100 @@ function renderNumbering(){
   if(RU.length) host.append(el('section',{class:'series'},el('h3',null,'Rules for every guide'),el('ul',{class:'prose',style:'padding-left:20px;font-size:13.5px'},RU.map(r=>el('li',null,el('b',null,r.title+'. '),r.text)))));
 }
 
+/* ---------- how we work: the PG Rules from meta/rules (written by tools/board_rules.py) ---------- */
+const INL=/(`[^`]+`)|(\*\*(?:[^*]|\*(?!\*))+?\*\*)|(\*[^*\s][^*]*?\*)|(\[[^\]]+\]\([^)\s]+\))/g;
+function inl(text){
+  const out=[]; let last=0; const t=String(text||'');
+  t.replace(INL,(m,code,bold,it,link,idx)=>{
+    if(idx>last) out.push(t.slice(last,idx));
+    if(code) out.push(el('code',null,code.slice(1,-1)));
+    else if(bold) out.push(el('b',null,inl(bold.slice(2,-2))));
+    else if(it) out.push(el('i',null,inl(it.slice(1,-1))));
+    else { const mm=link.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/), href=mm[2];
+      if(/^https:\/\//.test(href)) out.push(el('a',{href,target:'_blank',rel:'noopener'},inl(mm[1])));
+      else if(href.startsWith('#')) out.push(el('a',{href:'#pg-rules',onclick:e=>{e.preventDefault();openRuleSection(href.slice(1));}},inl(mm[1])));
+      else out.push(inl(mm[1])); }
+    last=idx+m.length; return m; });
+  if(last<t.length) out.push(t.slice(last));
+  return out;
+}
+function ruleBlock(b){
+  if(b.type==='rule') return el('div',{class:'rule',id:b.id},
+    el('h4',null,el('span',{class:'rn'},b.n),b.title,(b.decisions||[]).length?el('span',{class:'drefs'},b.decisions.map(d=>el('span',{class:'dref',title:'Decision '+d+' in the decision log'},d))):null),
+    b.text?el('p',null,inl(b.text)):null);
+  if(b.type==='p') return el('p',null,inl(b.text));
+  if(b.type==='list') return el('ul',null,(b.items||[]).map(i=>el('li',null,inl(i))));
+  if(b.type==='checklist') return el('ul',{class:'checks'},(b.items||[]).map(i=>el('li',null,el('span',null,inl(i)))));
+  if(b.type==='code') return el('pre',null,b.text||'');
+  if(b.type==='table') return el('div',{class:'table-wrap'},el('table',null,el('thead',null,el('tr',null,(b.head||[]).map(h=>el('th',null,inl(h))))),el('tbody',null,(b.rows||[]).map(row=>el('tr',null,row.map(c=>el('td',null,inl(c))))))));
+  return null;
+}
+// One chapter open at a time: opening one closes the others (search may still open every match).
+function closeOtherRules(keep){ $('rulesHost').querySelectorAll('details.rsec[open]').forEach(d=>{ if(d!==keep) d.open=false; }); }
+function openRuleSection(id){
+  const target=document.getElementById(id)||document.getElementById('rule-'+String(id).replace(/\./g,'-'));
+  if(!target) return;
+  const sec=target.closest('details.rsec')||target; if(sec.tagName==='DETAILS'){ closeOtherRules(sec); sec.open=true; }
+  target.scrollIntoView({behavior:'smooth',block:'start'});
+  sec.classList.add('hit-target'); setTimeout(()=>sec.classList.remove('hit-target'),1600);
+}
+function filterRules(){
+  const q=($('rulesSearch').value||'').trim().toLowerCase(), host=$('rulesHost'); let n=0;
+  host.querySelectorAll('details.rsec').forEach(d=>{
+    const hit=!q||d.dataset.text.includes(q);
+    d.hidden=!hit; if(hit) n++;
+    if(q) d.open=hit; else if(d.dataset.q) d.open=false;
+    d.dataset.q=q?'1':'';
+  });
+  let none=host.querySelector('.rules-none');
+  if(q&&!n){ if(!none) host.append(el('div',{class:'notice rules-none'},'No rule mentions “'+$('rulesSearch').value.trim()+'”. Try another word, or ask Claude in a session.')); else none.firstChild.textContent='No rule mentions “'+$('rulesSearch').value.trim()+'”. Try another word, or ask Claude in a session.'; }
+  else if(none) none.remove();
+}
+function renderRules(){
+  const R=S.rules, host=$('rulesHost'), meta=$('rulesMeta');
+  const key=R?(R.version+'|'+R.generatedAt):(S.loaded?'none':'loading');
+  if(S.rulesKey===key) return; S.rulesKey=key;
+  host.replaceChildren(); meta.replaceChildren(); $('rulesIndex').replaceChildren();
+  if(!R){ host.append(el('div',{class:'notice'},S.loaded?'The PG Rules have not been loaded onto the board yet. They are in standards/rules/PG-Rules.md in the repository.':'Loading the PG Rules…')); return; }
+  meta.append(el('span',{class:'pill purple'},'Version '+R.version),
+    el('span',null,R.generatedAt?'Updated on the board '+fmtDate(R.generatedAt):''),
+    el('span',null,plural((R.sections||[]).reduce((a,s)=>a+(s.rules||0),0),'rule')+' in '+plural((R.sections||[]).length,'section')));
+  (R.intro||[]).forEach(t=>host.append(el('p',{class:'rules-intro'},inl(t))));
+  for(const sec of R.sections||[]){
+    const d=el('details',{class:'rsec',id:sec.id},
+      el('summary',{onclick:e=>{ const d=e.currentTarget.parentElement; if(!d.open) closeOtherRules(d); }},el('span',{class:'rnum'},sec.n||'·'),el('span',null,sec.title),sec.rules?el('span',{class:'pill'},plural(sec.rules,'rule')):null),
+      el('div',{class:'rbody'},(sec.blocks||[]).map(ruleBlock)));
+    d.dataset.text=(sec.title+' '+JSON.stringify(sec.blocks||[])).toLowerCase();
+    host.append(d);
+    $('rulesIndex').append(el('a',{href:'#pg-rules',onclick:e=>{e.preventDefault();openRuleSection(sec.id);}},el('span',{class:'ri-n'},sec.n||'·'),sec.title));
+  }
+  filterRules();
+}
+$('rulesSearch').addEventListener('input',filterRules);
+$('rulesClose').addEventListener('click',()=>$('rulesHost').querySelectorAll('details.rsec').forEach(d=>d.open=false));
+
 /* ---------- routing ---------- */
-const TABS=['board','weekly-sync','numbering','stakeholders','how-we-work'];
+const TABS=['board','weekly-sync','numbering','stakeholders','pg-rules','how-we-work'];
 function route(){
   const t=(location.hash||'').replace('#',''); S.tab=TABS.includes(t)?t:'board';
   TABS.forEach(x=>$('panel-'+x).hidden=x!==S.tab);
   document.querySelectorAll('.tabs a').forEach(a=>{ if(a.dataset.tab===S.tab) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+  moveTabInd();
   render();
 }
 function render(){
   renderSync();
-  if(S.tab==='board') renderBoard(); else if(S.tab==='weekly-sync') renderMeetings(); else if(S.tab==='numbering') renderNumbering(); else if(S.tab==='stakeholders') renderStakeholders();
+  if(S.tab==='board') renderBoard(); else if(S.tab==='weekly-sync') renderMeetings(); else if(S.tab==='numbering') renderNumbering(); else if(S.tab==='stakeholders') renderStakeholders(); else if(S.tab==='pg-rules') renderRules();
   if($('qDlg').open&&S.q&&!S.q.form&&$('qText').readOnly){ if(S.q.round&&S.rounds.has(S.q.round.id)) S.q.round=S.rounds.get(S.q.round.id); renderQ(); }
   if($('linkDlg').open&&S.lnk) renderLinks();
 }
+function moveTabInd(){
+  const a=document.querySelector('.tabs a[aria-current="page"]'), ind=$('tabInd'); if(!a||!ind) return;
+  ind.style.width=a.offsetWidth+'px'; ind.style.transform='translateX('+a.offsetLeft+'px)';
+  if(a.scrollIntoView){ const nav=a.parentElement; if(a.offsetLeft<nav.scrollLeft||a.offsetLeft+a.offsetWidth>nav.scrollLeft+nav.clientWidth) nav.scrollTo({left:a.offsetLeft-12,behavior:'smooth'}); }
+}
+window.addEventListener('resize',moveTabInd);
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(moveTabInd);
 window.addEventListener('hashchange',route);
 $('search').addEventListener('input',e=>{ S.filter.q=e.target.value; renderBoard(); });
 $('addGuide').addEventListener('click',()=>openGuide(null));
@@ -1037,7 +1257,7 @@ async function boot(){
   db.collection('guides').onSnapshot(s=>{ S.guides=new Map(s.docs.map(d=>[d.id,{id:d.id,...d.data()}])); mark('guides',s); },fail);
   db.collection('rounds').onSnapshot(s=>{ S.rounds=new Map(s.docs.map(d=>[d.id,{id:d.id,...d.data()}])); mark('rounds',s); },fail);
   db.collection('meetings').onSnapshot(s=>{ S.meetings=new Map(s.docs.map(d=>[d.id,{id:d.id,...d.data()}])); mark('meetings',s); },fail);
-  db.collection('meta').onSnapshot(s=>{ S.register=null; S.stake=null; S.sync=null; S.settings={}; s.docs.forEach(d=>{ if(d.id==='register') S.register=d.data(); if(d.id==='stakeholders') S.stake=d.data(); if(d.id==='sync') S.sync=d.data(); if(d.id==='settings') S.settings=d.data()||{}; }); mark('meta',s); },fail);
+  db.collection('meta').onSnapshot(s=>{ S.register=null; S.stake=null; S.sync=null; S.settings={}; s.docs.forEach(d=>{ if(d.id==='register') S.register=d.data(); if(d.id==='stakeholders') S.stake=d.data(); if(d.id==='sync') S.sync=d.data(); if(d.id==='settings') S.settings=d.data()||{}; if(d.id==='rules') S.rules=d.data(); }); mark('meta',s); },fail);
   db.collection('log').orderBy('at','desc').limit(500).onSnapshot(s=>{ S.log=s.docs.map(d=>({id:d.id,...d.data()})); render(); },fail);
 }
 boot();
