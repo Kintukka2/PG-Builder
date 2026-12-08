@@ -367,7 +367,6 @@ tr:last-child td{border-bottom:0}
         </div>
         <div class="rules-tools">
           <input class="search" id="rulesSearch" type="search" placeholder="Search the rules…" aria-label="Search the PG Rules" style="width:240px">
-          <button class="btn small" type="button" id="rulesOpen">Open all</button>
           <button class="btn small" type="button" id="rulesClose">Close all</button>
         </div>
       </div>
@@ -1166,10 +1165,12 @@ function ruleBlock(b){
   if(b.type==='table') return el('div',{class:'table-wrap'},el('table',null,el('thead',null,el('tr',null,(b.head||[]).map(h=>el('th',null,inl(h))))),el('tbody',null,(b.rows||[]).map(row=>el('tr',null,row.map(c=>el('td',null,inl(c))))))));
   return null;
 }
+// One chapter open at a time: opening one closes the others (search may still open every match).
+function closeOtherRules(keep){ $('rulesHost').querySelectorAll('details.rsec[open]').forEach(d=>{ if(d!==keep) d.open=false; }); }
 function openRuleSection(id){
   const target=document.getElementById(id)||document.getElementById('rule-'+String(id).replace(/\./g,'-'));
   if(!target) return;
-  const sec=target.closest('details.rsec')||target; if(sec.tagName==='DETAILS') sec.open=true;
+  const sec=target.closest('details.rsec')||target; if(sec.tagName==='DETAILS'){ closeOtherRules(sec); sec.open=true; }
   target.scrollIntoView({behavior:'smooth',block:'start'});
   sec.classList.add('hit-target'); setTimeout(()=>sec.classList.remove('hit-target'),1600);
 }
@@ -1197,7 +1198,7 @@ function renderRules(){
   (R.intro||[]).forEach(t=>host.append(el('p',{class:'rules-intro'},inl(t))));
   for(const sec of R.sections||[]){
     const d=el('details',{class:'rsec',id:sec.id},
-      el('summary',null,el('span',{class:'rnum'},sec.n||'·'),el('span',null,sec.title),sec.rules?el('span',{class:'pill'},plural(sec.rules,'rule')):null),
+      el('summary',{onclick:e=>{ const d=e.currentTarget.parentElement; if(!d.open) closeOtherRules(d); }},el('span',{class:'rnum'},sec.n||'·'),el('span',null,sec.title),sec.rules?el('span',{class:'pill'},plural(sec.rules,'rule')):null),
       el('div',{class:'rbody'},(sec.blocks||[]).map(ruleBlock)));
     d.dataset.text=(sec.title+' '+JSON.stringify(sec.blocks||[])).toLowerCase();
     host.append(d);
@@ -1206,7 +1207,6 @@ function renderRules(){
   filterRules();
 }
 $('rulesSearch').addEventListener('input',filterRules);
-$('rulesOpen').addEventListener('click',()=>$('rulesHost').querySelectorAll('details.rsec:not([hidden])').forEach(d=>d.open=true));
 $('rulesClose').addEventListener('click',()=>$('rulesHost').querySelectorAll('details.rsec').forEach(d=>d.open=false));
 
 /* ---------- routing ---------- */
