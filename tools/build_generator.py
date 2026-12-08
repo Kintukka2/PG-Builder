@@ -2,6 +2,7 @@
 
   python3 tools/build_generator.py --out <folder>      build the plugin into <folder>/pg-generator
   python3 tools/build_generator.py --out <folder> --version 1.1.0
+  python3 tools/build_generator.py --out <folder> --zip     also write <folder>/pg-generator-<version>.zip to upload
 
 The plugin is never edited by hand: its commands live in generator/skills/, and everything else is copied
 from the repository as it stands, so a rebuild always carries the current rules, template and links:
@@ -17,9 +18,11 @@ from the repository as it stands, so a rebuild always carries the current rules,
 
 The tools keep the repository's folder layout inside the plugin, so they run unchanged. BUILD.json records
 the commit, the PG Rules version and the template release. Publish the built folder with the PublishPlugin
-tool; never commit the build.
+tool, or upload the zip in Claude (Settings, Plugins, Upload a plugin); never commit the build. The zip is written
+here, with forward slashes in its paths: Windows PowerShell 5.1's Compress-Archive writes backslashes, which
+the uploader rejects as invalid characters.
 """
-import argparse, datetime, json, os, re, shutil, subprocess, sys
+import argparse, datetime, json, os, re, shutil, subprocess, sys, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NAME = 'pg-generator'
@@ -34,6 +37,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--out', required=True, help='folder to build into; the plugin goes in <out>/pg-generator')
     ap.add_argument('--version', default='1.0.0')
+    ap.add_argument('--zip', action='store_true', help='also write <out>/pg-generator-<version>.zip, ready to upload')
     a = ap.parse_args()
 
     out = os.path.join(os.path.abspath(a.out), NAME)
@@ -51,7 +55,7 @@ def main():
     # Template and authoring guide
     for f in os.listdir(R('templates')):
         if f.endswith('.docx'):
-            copy(R('templates', f), O('templates', f))
+            copy(R('templates', f), O('templates', f.replace(' ', '_')))  # no spaces in the plugin's paths
 
     # Rules, links, numbering
     copy(R('standards', 'rules', 'PG-Rules.md'), O('standards', 'rules', 'PG-Rules.md'))
@@ -88,7 +92,16 @@ def main():
     json.dump(build, open(O('BUILD.json'), 'w', encoding='utf-8'), indent=1)
 
     files = sum(len(fs) for _, _, fs in os.walk(out))
-    print(json.dumps({'out': out, 'files': files, **build}, indent=1))
+    result = {'out': out, 'files': files, **build}
+    if a.zip:
+        zpath = os.path.join(os.path.dirname(out), '%s-%s.zip' % (NAME, a.version))
+        with zipfile.ZipFile(zpath, 'w', zipfile.ZIP_DEFLATED) as z:
+            for d, _, fs in os.walk(out):
+                for f in sorted(fs):
+                    full = os.path.join(d, f)
+                    z.write(full, os.path.relpath(full, out).replace(os.sep, '/'))
+        result['zip'] = zpath
+    print(json.dumps(result, indent=1))
 
 
 if __name__ == '__main__':

@@ -12,7 +12,7 @@ The plugin's files are two folders above this skill's base directory (the plugin
 
 | What | Where |
 |---|---|
-| The master template | `templates/PG_Word_Template-MASTER TEMPLATE.docx` |
+| The master template | `templates/PG_Word_Template-MASTER_TEMPLATE.docx` |
 | How to complete it | `templates/PG_Template_Authoring_Guide_v2.docx` |
 | The rules | `standards/rules/PG-Rules.md`: sections 1 to 4 and 6.2 apply to a Generator draft. Sections 5 and 7 to 10 (codes, tickets, SME rounds, review and sign-off) apply after promotion. |
 | Published guides to link to | `standards/training-hub/README.md` |
