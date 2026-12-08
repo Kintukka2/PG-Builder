@@ -5,7 +5,7 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | Owner | Daniel Moreira. Rules change only with the owner's approval. |
-| Version | 1.3 (8 December 2026): ADO ticket fields, PG owners and taking over, /final-check levels (D-114) |
+| Version | 1.3 (8 December 2026): ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -35,7 +35,7 @@ Where this file and the authoring guide differ, this file governs.
 
 **2.2 The master template** (D-013). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.0), completed according to the authoring guide. The template changes only as a numbered release the owner approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
 
-**2.3 Page breaks** (D-022, D-086, D-087). Part 1, Part 2 and Part 3 each start on a new page, and so does every topic and subtopic in Part 2: Heading 3, Heading 4 and PG Further Subdivision. A heading that directly follows its parent heading stays on that page. Use **Page break before** on the heading's paragraph, set while drafting, never an empty paragraph with a manual break.
+**2.3 Page breaks** (D-022, D-086, D-087, D-115). Part 1, Part 2 and Part 3 each start on a new page, and so does every topic and subtopic in Part 2: Heading 3, Heading 4 and PG Further Subdivision. A heading that directly follows its parent heading stays on that page. Set it while drafting, with **Page break before** on the heading's paragraph or a manual page break just before the heading. Either is fine: use a manual break where Page break before causes layout problems.
 
 **2.4 Part 3 Reports** (D-081, D-109). Part 3 is a quick-access summary that gets the user to each report. How and when the user runs a report is up to them, so the guide does not describe it.
 
@@ -195,7 +195,7 @@ One or two sentences on what the guide says or lacks. Then the specific decision
 - [ ] File named to 5.3; the last version history row matches the file's version and its description is a few words (5.5).
 - [ ] Bulleted lists in Bullet 1.2, navigation paths in Bullet-nav, numbered lists in Numbered list 1.1; no CW_Bullet 1 (3.3).
 - [ ] Nested tables in PG Nested Table, of the two kinds only, with no steps inside and no vague values (3.6).
-- [ ] Every Part, and every topic and subtopic in Part 2, starts on a new page with Page break before; Contents page numbers refreshed (2.3).
+- [ ] Every Part, and every topic and subtopic in Part 2, starts on a new page (Page break before or a manual break); Contents page numbers refreshed (2.3).
 - [ ] No registered person's name in reader-facing text (4.1).
 - [ ] No security role or user group named; the support route goes through the D365 issue form (4.2).
 - [ ] No Favorites reminders outside the Getting Started guide (4.3).

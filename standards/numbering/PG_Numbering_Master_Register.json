@@ -1,6 +1,6 @@
 {
   "standard": "PG numbering master register",
-  "version": "2.3",
+  "version": "2.4",
   "date": "2026-12-08",
   "owner": "Daniel Moreira",
   "status": "Current numbering baseline. Held in the PG-Builder repository as the single allocation authority (D-070).",
@@ -12,7 +12,7 @@
       "end": 109,
       "family": "High-level and general D365 guides",
       "scope": "Guides for every D365 user, such as D365 F&O Getting Started and D365 Finance Basics (D-101, D-102).",
-      "status": "Planned (D-102): no code is allocated until 460 to 462 are approved and the legacy fixed assets guides now on the Training Hub at 100 to 102 are retired and released. Until then the guides use TBC."
+      "status": "Planned (D-102): no code is allocated until the owner opens the family. The Training Hub no longer uses 100 to 102: 100 Fixed Assets was replaced by 460 and 461, and 101 and 102 moved to 901 and 902 on 8 December 2026 (D-116). Until the family opens the guides use TBC."
     },
     {
       "series": "O2C",
@@ -595,6 +595,16 @@
       "former_title": "Fixed Assets combined predecessor"
     },
     {
+      "former_code": "101",
+      "successor_code": "901",
+      "former_title": "Capital Development (moved on the Training Hub on 8 December 2026 ahead of archiving; D-116)"
+    },
+    {
+      "former_code": "102",
+      "successor_code": "902",
+      "former_title": "Asset Leasing (moved on the Training Hub on 8 December 2026 ahead of archiving; D-116)"
+    },
+    {
       "former_code": "221",
       "successor_code": "220",
       "former_title": "Customer Payment Corrections (proposed; withdrawn before publication)"
@@ -674,6 +684,11 @@
       "version": "2.3",
       "date": "2026-12-08",
       "change": "General family 100-109 recorded as planned for high-level D365 guides (D-102, D-109, D-112); tools/pg_number.py proposes codes from the register and records them as Provisional for the register owner to confirm."
+    },
+    {
+      "version": "2.4",
+      "date": "2026-12-08",
+      "change": "101 Capital Development and 102 Asset Leasing moved on the Training Hub to 901 and 902 ahead of archiving, recorded as historical mappings, so the General family 100-109 has no clash on the Hub (D-116)."
     }
   ]
 }

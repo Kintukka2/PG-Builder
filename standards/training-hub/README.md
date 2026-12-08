@@ -13,10 +13,10 @@ When a guide is published or renamed on the Training Hub, export the library aga
 
 Added since the export: **460 Tangible Fixed Assets** and **461 Intangible Fixed Assets**, both published on 7 December 2026 (links from Daniel Moreira). They replace **100 Fixed Assets**, which Daniel Moreira deleted from the Training Hub on 7 December 2026 and is no longer listed. A reference to 100 in a guide now links to 460 or 461, whichever the topic covers.
 
+Renamed since the export: **101 Capital Development** is now **901 Capital Development** and **102 Asset Leasing** is now **902 Asset Leasing**, moved by Daniel Moreira on 8 December 2026 ahead of archiving, so the General family 100-109 has no clash on the Hub (D-116). The links follow the new file names.
+
 | Code | Published title | Business area | BPO | Link |
 |---|---|---|---|---|
-| 101 | Capital Development | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [101-Capital Development PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/101-Capital%20Development%20PG.pdf) |
-| 102 | Asset Leasing | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [102-Asset Leasing PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/102-Asset%20Leasing%20PG.pdf) |
 | 200 | Customer Onboarding and Maintenance | Order to Cash (O2C) | Christopher Clarke | [200-Customer Onboarding and Maintenance PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/200-Customer%20Onboarding%20and%20Maintenance%20PG.pdf) |
 | 210 | Customer Invoices | Order to Cash (O2C) | Christopher Clarke | [210-Customer Invoices PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/210-Customer%20Invoices%20PG.pdf) |
 | 211 | Subscription Billing | Order to Cash (O2C) | Christopher Clarke | [211-Subscription Billing PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/211-Subscription%20Billing%20PG.pdf) |
@@ -50,3 +50,5 @@ Added since the export: **460 Tangible Fixed Assets** and **461 Intangible Fixed
 | 460 | Tangible Fixed Assets | Record to Report (R2R) | Sarah Ge; Joe Turner | [460-Tangible Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/460-Tangible%20Fixed%20Assets%20PG.pdf) |
 | 461 | Intangible Fixed Assets | Record to Report (R2R) | Sarah Ge; Joe Turner | [461-Intangible Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/461-Intangible%20Fixed%20Assets%20PG.pdf) |
 | 500 | Tax | Tax | Gareth Kirkby; Eric Yuen | [500-Tax PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/500-Tax%20PG.pdf) |
+| 901 | Capital Development | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [901-Capital Development PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/901-Capital%20Development%20PG.pdf) |
+| 902 | Asset Leasing | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [902-Asset Leasing PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/902-Asset%20Leasing%20PG.pdf) |

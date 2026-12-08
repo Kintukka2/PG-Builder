@@ -121,8 +121,7 @@ def checks(g, level):
             elif not b and not follows_head: missing.append(t[:50])
         if t or el.find('.//' + q('sectPr')) is not None or any(x.get(q('type')) == 'page' for x in el.iter(q('br'))): prev = el
     if missing: add('FAIL', 'Page breaks (2.3)', '%d headings without a page break: %s' % (len(missing), '; '.join(missing[:4])), 'Set Page break before on the heading.')
-    elif manual: add('WARN', 'Page breaks (2.3)', '%d headings after a manual page break: %s' % (len(manual), '; '.join(manual[:3])), 'Replace the manual break with Page break before on the heading.')
-    else: add('PASS', 'Page breaks (2.3)', 'Every Part, topic and subtopic starts on a new page.')
+    else: add('PASS', 'Page breaks (2.3)', 'Every Part, topic and subtopic starts on a new page%s.' % (' (%d through a manual break, which is allowed, D-115)' % len(manual) if manual else ''))
 
     # People's names (4.1)
     names = set()

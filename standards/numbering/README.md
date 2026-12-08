@@ -25,6 +25,7 @@ The register owner is Daniel Moreira. The Word standards are views of the regist
 | 2.1 | 2026-11-17 | **221 Customer Payment Corrections is withdrawn**, with 220 Customer Payments as its successor, instead of on a consolidation hold (D-070). It is not released for reuse until 220 v3.0 is published and no maintained document refers to 221 as a current guide. **Test series added** (D-071). Only the O2C standard changes; the other five stay at v2.0. |
 | 2.2 | 2026-11-17 | **The test series becomes the Other series** (O-NNNN) for documents that are not procedure guides; T-0001 becomes O-0001 (D-076). No Word standard changes. |
 | 2.3 | 2026-12-08 | **The General family 100-109 is recorded as planned** for high-level D365 guides (D-102). No code is allocated from it until the legacy fixed assets guides at 100 to 102 are retired and released. **Codes are proposed by [`tools/pg_number.py`](../../tools/pg_number.py)** and recorded as *Provisional* until the register owner confirms them (D-112). No Word standard changes. |
+| 2.4 | 2026-12-08 | **101 Capital Development and 102 Asset Leasing moved to 901 and 902** on the Training Hub ahead of archiving, and are recorded as historical mappings, so the General family 100-109 has no clash on the Hub (D-116). No Word standard changes. |
 
 ## Other series: O-NNNN
 
