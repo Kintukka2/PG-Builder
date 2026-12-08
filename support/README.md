@@ -9,4 +9,4 @@ Documents for the people who build guides: quick references, how-tos and onboard
 
 ## Changing a document
 
-Edit the Word file and keep it to one page. Update these documents whenever a command, a board button or the PG Rules change what it says; each has its date and the PG Rules version in its header. The board's How we work tab links to both.
+Edit the Word file and keep it to its length (the cheat sheet one page, the getting started guide two). Update these documents whenever a command, a board button or the PG Rules change what it says; each has its date and the PG Rules version in its header. The board's How we work tab links to both.

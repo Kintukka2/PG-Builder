@@ -207,11 +207,27 @@ tr:last-child td{border-bottom:0}
 .mono{font-family:var(--mono);font-size:.9em}
 /* How we work: getting started, lanes, and the PG Rules (from meta/rules) */
 .hww{display:flex;flex-direction:column;gap:30px;max-width:1120px}
-.hww-head h2{font-size:28px;color:var(--band);margin-top:2px}
-.hww-head p{margin:6px 0 0;max-width:76ch;color:var(--muted);font-size:14.5px}
-.hww-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.hww-nav a{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;color:var(--band);text-decoration:none}
-.hww-nav a:hover{border-color:var(--purple);color:var(--purple-ink)}
+/* Index of rule chapters */
+.rules-index{display:flex;flex-wrap:wrap;gap:8px}
+.rules-index a{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 5px;font-size:13px;font-weight:600;color:var(--band);text-decoration:none}
+.rules-index a:hover{border-color:var(--purple);color:var(--purple-ink)}
+.rules-index .ri-n{width:22px;height:22px;border-radius:50%;background:#eeecf8;display:inline-flex;align-items:center;justify-content:center;font-size:11.5px}
+.tab-title{font-size:26px;color:var(--band)}
+.tab-lead{margin:6px 0 0;max-width:76ch;color:var(--muted);font-size:14.5px}
+.sub-h{margin:6px 0 0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.role{border-radius:12px;padding:14px 16px;border-top:4px solid}
+.role b{display:block;font-size:15px;margin-bottom:4px}
+.role p{margin:0;font-size:13.5px;color:var(--ink)}
+.role.claude{background:var(--purple-soft);border-color:var(--purple)}.role.claude b{color:var(--purple-ink)}
+.role.you{background:var(--green-bg);border-color:var(--green)}.role.you b{color:var(--green)}
+.role.admin{background:var(--amber-bg);border-color:var(--amber)}.role.admin b{color:var(--amber)}
+.doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.doc-card{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.doc-card:hover{border-color:var(--purple)}
+.doc-card b{color:var(--purple-ink);font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.doc-card span{font-size:13px;color:var(--muted)}
+.doc-card .doc-type{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
 .hww-sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:16px}
 .hww-sec>h3{font-size:20px;color:var(--band)}
 .hww-sec>.lead{margin:0;max-width:76ch;color:var(--muted)}
@@ -226,7 +242,7 @@ tr:last-child td{border-bottom:0}
 .cmd{font-family:var(--mono);font-weight:700;font-size:13px;color:var(--purple-ink);background:var(--purple-soft);border-radius:5px;padding:2px 7px;align-self:flex-start;white-space:nowrap}
 .docs{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13.5px;align-items:center}
 .rules-bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:space-between}
-.rules-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--muted)}
+.rules-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--muted);margin-top:10px}
 .rules-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .rules-intro{margin:0;max-width:80ch;font-size:14px}
 .rsecs{display:flex;flex-direction:column;gap:10px}
@@ -277,6 +293,7 @@ tr:last-child td{border-bottom:0}
       <a href="#weekly-sync" data-tab="weekly-sync">PG Weekly Sync</a>
       <a href="#numbering" data-tab="numbering">PG Numbering</a>
       <a href="#stakeholders" data-tab="stakeholders">PG Stakeholders</a>
+      <a href="#pg-rules" data-tab="pg-rules">PG Rules</a>
       <a href="#how-we-work" data-tab="how-we-work">How we work</a>
     </nav>
   </div>
@@ -319,27 +336,49 @@ tr:last-child td{border-bottom:0}
     <div id="stakeholders" class="panel"></div>
   </section>
 
+  <section class="panel" id="panel-pg-rules" hidden>
+    <div class="hww">
+      <div class="rules-bar">
+        <div>
+          <h2 class="tab-title">PG Rules</h2>
+          <p class="tab-lead">The rules every guide follows, for people and Claude alike. Generated from <a href="https://github.com/Kintukka2/PG-Builder/blob/main/standards/rules/PG-Rules.md" target="_blank" rel="noopener">standards/rules/PG-Rules.md</a>, so they always match the repository; only the PG Admin changes them.</p>
+          <div class="rules-meta" id="rulesMeta"></div>
+        </div>
+        <div class="rules-tools">
+          <input class="search" id="rulesSearch" type="search" placeholder="Search the rules…" aria-label="Search the PG Rules" style="width:240px">
+          <button class="btn small" type="button" id="rulesOpen">Open all</button>
+          <button class="btn small" type="button" id="rulesClose">Close all</button>
+        </div>
+      </div>
+      <nav class="rules-index" id="rulesIndex" aria-label="Rule chapters"></nav>
+      <div id="rulesHost" class="rsecs"></div>
+    </div>
+  </section>
+
   <section class="panel" id="panel-how-we-work" hidden>
     <div class="hww">
-      <div class="hww-head">
-        <p class="eyebrow" style="color:var(--muted);margin:0">How we work</p>
-        <h2>How we build guides</h2>
-        <p>How to start, how a guide moves across the board, and the PG Rules that every guide follows. The rules here are generated from the rules file in the repository, so they always match it.</p>
-        <nav class="hww-nav" aria-label="On this page">
-          <a href="#how-we-work" data-jump="hww-start">Getting started</a>
-          <a href="#how-we-work" data-jump="hww-lanes">The lanes</a>
-          <a href="#how-we-work" data-jump="hww-rules">The PG Rules</a>
-        </nav>
+      <div>
+        <h2 class="tab-title">How we work</h2>
+        <p class="tab-lead">Who does what, how to start, and how a guide moves across the board. The rules themselves are on the <a href="#pg-rules">PG Rules</a> tab.</p>
       </div>
 
-      <section class="hww-sec" id="hww-start">
+      <section class="hww-sec">
+        <h3>Who does what</h3>
+        <div class="roles">
+          <div class="role claude"><b>Claude</b><p>Runs the commands: drafts the guide and the SME questions, checks the work and updates the board.</p></div>
+          <div class="role you"><b>You, the PG owner</b><p>Create the ADO ticket, review Claude&#39;s work and send the questions to the SME. One PG owner per guide.</p></div>
+          <div class="role admin"><b>PG Admin</b><p>Daniel Moreira confirms codes, signs off and publishes guides, and owns the rules, template and board.</p></div>
+        </div>
+      </section>
+
+      <section class="hww-sec">
         <h3>Getting started</h3>
-        <p class="lead">Each guide has one PG owner, who runs these commands in a Claude Code session on the repository. Claude does the drafting and the checks; you review, and send the questions to the SME.</p>
         <ol class="gs-steps">
           <li><span class="gs-n">1</span><div><b>Get access</b><p>The PG Admin adds you to the GitHub repository <span class="mono">Kintukka2/PG-Builder</span> and shares this board with you.</p></div></li>
           <li><span class="gs-n">2</span><div><b>Open a session</b><p>Open Claude Code (claude.ai/code, the desktop app or the terminal) and start a session on the repository.</p></div></li>
           <li><span class="gs-n">3</span><div><b>Ask what&#39;s yours</b><p>Type <span class="cmd">/my-guides</span>, or say what you need in plain words.</p></div></li>
         </ol>
+        <h4 class="sub-h">The commands</h4>
         <div class="cmd-grid">
           <div class="cmd-card"><span class="cmd">/my-guides</span><p>Your guides, most urgent first, and the command to run next.</p></div>
           <div class="cmd-card"><span class="cmd">/build-pg</span><p>Start or update a guide: code, people, ADO ticket, draft and the first SME questions.</p></div>
@@ -347,36 +386,26 @@ tr:last-child td{border-bottom:0}
           <div class="cmd-card"><span class="cmd">/take-over</span><p>Take over a guide, assigned or not, and get a briefing on where it stands.</p></div>
           <div class="cmd-card"><span class="cmd">/final-check</span><p>Check a guide against the PG Rules before reviewers or sign-off.</p></div>
         </div>
-        <div class="docs"><span class="hint" style="font-size:13.5px">Keep these handy:</span>
-          <a href="https://github.com/Kintukka2/PG-Builder/blob/main/support/PG%20Builder%20-%20Getting%20Started.docx" target="_blank" rel="noopener">Getting started guide (Word)</a>
-          <a href="https://github.com/Kintukka2/PG-Builder/blob/main/support/PG%20Builder%20Commands%20-%20Cheat%20Sheet.docx" target="_blank" rel="noopener">Commands cheat sheet (Word)</a></div>
+        <h4 class="sub-h">Keep these handy</h4>
+        <div class="doc-grid">
+          <a class="doc-card" href="https://github.com/Kintukka2/PG-Builder/blob/main/support/PG%20Builder%20-%20Getting%20Started.docx" target="_blank" rel="noopener"><span class="doc-type">Word · 2 pages</span><b>Getting started guide</b><span>What to set up, your first session, working with Claude, and where to find things.</span></a>
+          <a class="doc-card" href="https://github.com/Kintukka2/PG-Builder/blob/main/support/PG%20Builder%20Commands%20-%20Cheat%20Sheet.docx" target="_blank" rel="noopener"><span class="doc-type">Word · 1 page</span><b>Commands cheat sheet</b><span>The five commands, how a guide moves, and how to send SME questions from the board.</span></a>
+        </div>
       </section>
 
-      <section class="hww-sec" id="hww-lanes">
+      <section class="hww-sec">
         <h3>The lanes</h3>
         <p class="lead">A card sits in one lane at a time, and the lane says whose turn it is. A card goes back and forth between <b>Waiting for SME feedback</b> and <b>Updating draft</b> once for each set of SME questions. Blocked and Withdrawn guides open from the pills above the board.</p>
         <ol class="flow">
       <li style="--lane-color:#9299b9"><h3>1 · Initial Ticket Created</h3><p><b>The PG owner's turn.</b> The card is created and the source is on its way: an SME draft, a legacy guide, a recording or meeting notes.</p><p class="exit"><b>Moves on when</b> the ADO ticket is linked to the card (nothing is drafted before), the source is in hand, the destination is agreed and the code is checked in the numbering register.</p></li>
-      <li style="--lane-color:#8873d3"><h3>2 · Drafting</h3><p><b>Claude's turn.</b> The guide is built in the master template, and every gap gets an item in the validation register.</p><p class="exit"><b>Moves on when</b> the Word guide, preview and register are committed and the first question round is on the card.</p></li>
+      <li style="--lane-color:#8873d3"><h3>2 · Drafting</h3><p><b>Claude's turn.</b> The guide is built in the master template, and every gap gets an item in the validation register.</p><p class="exit"><b>Moves on when</b> the Word guide, preview and register are committed and the first set of SME questions is on the card.</p></li>
       <li style="--lane-color:#d2a54b"><h3>3 · Waiting for SME feedback</h3><p><b>The SME's turn.</b> The card's questions are in the ADO ticket with a review copy of the guide.</p><p class="exit"><b>Moves on when</b> the answers or the SME's Word comments come back.</p></li>
-      <li style="--lane-color:#6f8fd6"><h3>4 · Updating draft</h3><p><b>Claude's turn.</b> The answers go into the guide and the register, and the guide moves up one minor version. Anything still open goes into the next round.</p><p class="exit"><b>Moves on when</b> no blocking item is open.</p></li>
+      <li style="--lane-color:#6f8fd6"><h3>4 · Updating draft</h3><p><b>Claude's turn.</b> The answers go into the guide and the register, and the guide moves up one minor version. Anything still open goes into the next set of SME questions.</p><p class="exit"><b>Moves on when</b> no blocking item is open.</p></li>
       <li style="--lane-color:#5096bf"><h3>5 · Sent for sign-off</h3><p><b>The approver's and BPO's turn.</b> A complete, clean copy: no notes, no comments, no placeholders. The approver is the stream's BPO or the person they nominate.</p><p class="exit"><b>Moves on when</b> the approval is recorded on the card.</p></li>
       <li style="--lane-color:#3d9a8b"><h3>6 · Ready to publish</h3><p><b>The publisher's turn.</b> Make the PDF, remove the <span class="mono">CLAUDE-</span> prefix and publish to the Training Hub.</p><p class="exit"><b>Moves on when</b> the Hub link is on the card and the ticket is closed.</p></li>
       <li style="--lane-color:#58a984"><h3>7 · Published</h3><p>On the Training Hub. A later change starts a new cycle, and the published version stays live until the new one is signed off.</p></li>
     </ol>
         <p class="hint" style="font-size:13px">Only the PG Admin moves a card into Sent for sign-off, Ready to publish or Published.</p>
-      </section>
-
-      <section class="hww-sec" id="hww-rules">
-        <div class="rules-bar">
-          <div><h3 style="font-size:20px;color:var(--band)">The PG Rules</h3><div class="rules-meta" id="rulesMeta"></div></div>
-          <div class="rules-tools">
-            <input class="search" id="rulesSearch" type="search" placeholder="Search the rules…" aria-label="Search the PG Rules" style="width:240px">
-            <button class="btn small" type="button" id="rulesOpen">Open all</button>
-            <button class="btn small" type="button" id="rulesClose">Close all</button>
-          </div>
-        </div>
-        <div id="rulesHost" class="rsecs"></div>
       </section>
     </div>
   </section>
@@ -1099,7 +1128,7 @@ function inl(text){
     else if(it) out.push(el('i',null,inl(it.slice(1,-1))));
     else { const mm=link.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/), href=mm[2];
       if(/^https:\/\//.test(href)) out.push(el('a',{href,target:'_blank',rel:'noopener'},inl(mm[1])));
-      else if(href.startsWith('#')) out.push(el('a',{href:'#how-we-work',onclick:e=>{e.preventDefault();openRuleSection(href.slice(1));}},inl(mm[1])));
+      else if(href.startsWith('#')) out.push(el('a',{href:'#pg-rules',onclick:e=>{e.preventDefault();openRuleSection(href.slice(1));}},inl(mm[1])));
       else out.push(inl(mm[1])); }
     last=idx+m.length; return m; });
   if(last<t.length) out.push(t.slice(last));
@@ -1135,15 +1164,15 @@ function filterRules(){
   if(q&&!n){ if(!none) host.append(el('div',{class:'notice rules-none'},'No rule mentions “'+$('rulesSearch').value.trim()+'”. Try another word, or ask Claude in a session.')); else none.firstChild.textContent='No rule mentions “'+$('rulesSearch').value.trim()+'”. Try another word, or ask Claude in a session.'; }
   else if(none) none.remove();
 }
-function renderHowWeWork(){
+function renderRules(){
   const R=S.rules, host=$('rulesHost'), meta=$('rulesMeta');
   const key=R?(R.version+'|'+R.generatedAt):(S.loaded?'none':'loading');
   if(S.rulesKey===key) return; S.rulesKey=key;
-  host.replaceChildren(); meta.replaceChildren();
+  host.replaceChildren(); meta.replaceChildren(); $('rulesIndex').replaceChildren();
   if(!R){ host.append(el('div',{class:'notice'},S.loaded?'The PG Rules have not been loaded onto the board yet. They are in standards/rules/PG-Rules.md in the repository.':'Loading the PG Rules…')); return; }
   meta.append(el('span',{class:'pill purple'},'Version '+R.version),
-    el('span',null,'Generated from ',el('a',{href:R.url,target:'_blank',rel:'noopener'},R.source),R.generatedAt?' on '+fmtDate(R.generatedAt):''),
-    el('span',null,'· '+plural((R.sections||[]).reduce((a,s)=>a+(s.rules||0),0),'rule')+' in '+plural((R.sections||[]).length,'section')));
+    el('span',null,R.generatedAt?'Updated on the board '+fmtDate(R.generatedAt):''),
+    el('span',null,plural((R.sections||[]).reduce((a,s)=>a+(s.rules||0),0),'rule')+' in '+plural((R.sections||[]).length,'section')));
   (R.intro||[]).forEach(t=>host.append(el('p',{class:'rules-intro'},inl(t))));
   for(const sec of R.sections||[]){
     const d=el('details',{class:'rsec',id:sec.id},
@@ -1151,16 +1180,16 @@ function renderHowWeWork(){
       el('div',{class:'rbody'},(sec.blocks||[]).map(ruleBlock)));
     d.dataset.text=(sec.title+' '+JSON.stringify(sec.blocks||[])).toLowerCase();
     host.append(d);
+    $('rulesIndex').append(el('a',{href:'#pg-rules',onclick:e=>{e.preventDefault();openRuleSection(sec.id);}},el('span',{class:'ri-n'},sec.n||'·'),sec.title));
   }
   filterRules();
 }
 $('rulesSearch').addEventListener('input',filterRules);
 $('rulesOpen').addEventListener('click',()=>$('rulesHost').querySelectorAll('details.rsec:not([hidden])').forEach(d=>d.open=true));
 $('rulesClose').addEventListener('click',()=>$('rulesHost').querySelectorAll('details.rsec').forEach(d=>d.open=false));
-document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); const t=$(a.dataset.jump); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); }));
 
 /* ---------- routing ---------- */
-const TABS=['board','weekly-sync','numbering','stakeholders','how-we-work'];
+const TABS=['board','weekly-sync','numbering','stakeholders','pg-rules','how-we-work'];
 function route(){
   const t=(location.hash||'').replace('#',''); S.tab=TABS.includes(t)?t:'board';
   TABS.forEach(x=>$('panel-'+x).hidden=x!==S.tab);
@@ -1169,7 +1198,7 @@ function route(){
 }
 function render(){
   renderSync();
-  if(S.tab==='board') renderBoard(); else if(S.tab==='weekly-sync') renderMeetings(); else if(S.tab==='numbering') renderNumbering(); else if(S.tab==='stakeholders') renderStakeholders(); else if(S.tab==='how-we-work') renderHowWeWork();
+  if(S.tab==='board') renderBoard(); else if(S.tab==='weekly-sync') renderMeetings(); else if(S.tab==='numbering') renderNumbering(); else if(S.tab==='stakeholders') renderStakeholders(); else if(S.tab==='pg-rules') renderRules();
   if($('qDlg').open&&S.q&&!S.q.form&&$('qText').readOnly){ if(S.q.round&&S.rounds.has(S.q.round.id)) S.q.round=S.rounds.get(S.q.round.id); renderQ(); }
   if($('linkDlg').open&&S.lnk) renderLinks();
 }

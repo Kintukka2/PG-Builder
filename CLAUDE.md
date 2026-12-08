@@ -21,7 +21,7 @@ The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) page c
 - **Start of a session that touches guides:** read what changed since `meta/sync.lastSyncAt`: `log` entries not written by `claude`, rounds with status `answered`, and meetings with `processed: false`. Carry them into the repository, then set `meta/sync.lastSyncAt`.
 - **Every change Claude commits to a guide updates its card in the same turn:** lane, version, next action, item counts and links, plus a `log` entry with `by: "claude"`.
 - **Lanes:** Claude never moves a card to Sent for sign-off, Ready to publish or Published, and never marks a round sent, unless the PG Admin says it happened. A lane Claude infers gets `confirmed: false`.
-- **Numbering and stakeholders** are read-only on the board. When the register in `standards/numbering/` or `standards/stakeholders/` changes, refresh `meta/register` or `meta/stakeholders` in the same turn. When `standards/rules/PG-Rules.md` changes, refresh `meta/rules` from `tools/board_rules.py`, which the How we work tab shows.
+- **Numbering and stakeholders** are read-only on the board. When the register in `standards/numbering/` or `standards/stakeholders/` changes, refresh `meta/register` or `meta/stakeholders` in the same turn. When `standards/rules/PG-Rules.md` changes, refresh `meta/rules` from `tools/board_rules.py`, which the PG Rules tab shows.
 - **Page code:** before republishing the board, read the live version and work from it.
 
 ## Guided commands (D-114)
@@ -30,4 +30,4 @@ The skills in [`.claude/skills/`](.claude/skills/) are the PG owners' commands: 
 
 ## Tools
 
-The scripts in [`tools/`](tools/README.md): `pg_number.py` (proposes the next free code, D-112), `pg_check.py` (the mechanical checks behind /final-check, D-114), `pg_new.py` (a new guide's folder from the template), `pg_bump.py` (the next version, with every link updated), `board_rules.py` (the PG Rules for the board's How we work tab), `pg_links.py` (links to other guides), `review_copy.py` (the `REVIEW COPY-` file), `question_locations.py` (where each review comment sits, for question references), and `docx_edit.py`. Render a PDF only in the scratchpad, to check layout or refresh the Contents page numbers, then delete it: never commit or send one (D-064).
+The scripts in [`tools/`](tools/README.md): `pg_number.py` (proposes the next free code, D-112), `pg_check.py` (the mechanical checks behind /final-check, D-114), `pg_new.py` (a new guide's folder from the template), `pg_bump.py` (the next version, with every link updated), `board_rules.py` (the PG Rules for the board's PG Rules tab), `pg_links.py` (links to other guides), `review_copy.py` (the `REVIEW COPY-` file), `question_locations.py` (where each review comment sits, for question references), and `docx_edit.py`. Render a PDF only in the scratchpad, to check layout or refresh the Contents page numbers, then delete it: never commit or send one (D-064).

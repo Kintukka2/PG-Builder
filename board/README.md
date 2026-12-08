@@ -14,7 +14,8 @@ It is private to its owner. Anyone the PG Admin shares it with can view it; only
 | PG Weekly Sync | Meeting notes. Claude turns new notes into decisions, actions and proposed card changes. |
 | PG Numbering | A read-only view of the master register in [`standards/numbering/`](../standards/numbering/). |
 | PG Stakeholders | A read-only view of the [stakeholder register](../standards/stakeholders/README.md): the default approver of each stream and who is involved in each stream's guides (D-108). |
-| How we work | Getting started (three steps, the five commands, and links to the getting started guide and cheat sheet in `support/`), the lanes, and the PG Rules from [`standards/rules/PG-Rules.md`](../standards/rules/PG-Rules.md) (D-109): one section per chapter, with search, decision tags and links between rules. The rules come from `meta/rules`, so a rule change needs no page change. |
+| PG Rules | The PG Rules from [`standards/rules/PG-Rules.md`](../standards/rules/PG-Rules.md) (D-109): a chapter index, one collapsible section per chapter, search, decision tags and links between rules. The rules come from `meta/rules`, so a rule change needs no page change. |
+| How we work | Who does what (Claude, the PG owner, the PG Admin), getting started (three steps and the five commands), the support documents in `support/`, and the lanes. |
 
 **Questions live on each card** (D-077). The card's questions link (for example *6 open questions*, with *Not sent yet*, *Sent · awaiting SME*, *Answers to apply* or *On hold*) opens a popup for that ticket: copy the questions, edit them, mark them sent, or paste the SME's answers. A card with no questions can have them added the same way.
 
@@ -33,7 +34,7 @@ It is private to its owner. Anyone the PG Admin shares it with can view it; only
 | `meta` | `register` | A copy of `PG_Numbering_Master_Register.json` |
 | `meta` | `stakeholders` | A copy of `PG_Stakeholder_Register.json` (D-108) |
 | `meta` | `sync` | `lastSyncAt`, `by`, `note` |
-| `meta` | `rules` | The PG Rules for the How we work tab, written from `standards/rules/PG-Rules.md` by `tools/board_rules.py`: `version`, `source`, `url`, `generatedAt`, `intro[]`, `sections[{id, n, title, rules, blocks[]}]` |
+| `meta` | `rules` | The PG Rules for the PG Rules tab, written from `standards/rules/PG-Rules.md` by `tools/board_rules.py`: `version`, `source`, `url`, `generatedAt`, `intro[]`, `sections[{id, n, title, rules, blocks[]}]` |
 | `meta` | `settings` | `adoPattern` (the ADO work item link, with `{id}` for the ticket number) |
 
 `stage` is one of `intake` (Initial Ticket Created), `drafting`, `sme` (Waiting for SME feedback), `updating`, `signoff` (Sent for sign-off), `ready`, `published`, `blocked` or `withdrawn`. `confirmed: false` marks a lane Claude inferred and the user has not confirmed.

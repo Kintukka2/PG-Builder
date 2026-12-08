@@ -1,4 +1,4 @@
-"""Turn the PG Rules into the data the board's How we work tab shows (D-068, D-109).
+"""Turn the PG Rules into the data the board's PG Rules tab shows (D-068, D-109).
 
   python3 tools/board_rules.py                 print the JSON
   python3 tools/board_rules.py --out rules.json
