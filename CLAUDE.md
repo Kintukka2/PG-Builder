@@ -12,7 +12,7 @@ Every decision ID is in the [decision log](standards/decisions/README.md). A new
 
 ## Pull requests: who merges (D-109)
 
-Claude merges a pull request it opens only when it changes nothing but the author's own guide files (the guide's folder under `streams/` and its board card), once it is ready: no merge conflict, every check that runs on it passed, and no review comment left open. A pull request that changes CLAUDE.md, `standards/`, `templates/`, `tools/`, `board/` or the repository layout waits for the owner to review and merge. Claude says which applies when it opens the pull request.
+Claude merges a pull request it opens only when it changes nothing but the author's own guide files (the guide's folder under `streams/` and its board card), once it is ready: no merge conflict, every check that runs on it passed, and no review comment left open. A pull request that changes CLAUDE.md, `standards/`, `templates/`, `tools/`, `board/` or the repository layout waits for the owner to review and merge. Claude says which applies when it opens the pull request. [`.github/CODEOWNERS`](.github/CODEOWNERS) names the owner as reviewer for everything except a guide's own folder (D-112).
 
 ## The board (D-068)
 
@@ -26,4 +26,4 @@ The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) page c
 
 ## Tools
 
-The scripts in [`tools/`](tools/README.md): `pg_links.py` (links to other guides), `review_copy.py` (the `REVIEW COPY-` file), `question_locations.py` (where each review comment sits, for question references), and `docx_edit.py`. Render a PDF only in the scratchpad, to check layout or refresh the Contents page numbers, then delete it: never commit or send one (D-064).
+The scripts in [`tools/`](tools/README.md): `pg_number.py` (proposes the next free code, D-112), `pg_links.py` (links to other guides), `review_copy.py` (the `REVIEW COPY-` file), `question_locations.py` (where each review comment sits, for question references), and `docx_edit.py`. Render a PDF only in the scratchpad, to check layout or refresh the Contents page numbers, then delete it: never commit or send one (D-064).

@@ -1,11 +1,19 @@
 {
   "standard": "PG numbering master register",
-  "version": "2.2",
-  "date": "2026-11-17",
+  "version": "2.3",
+  "date": "2026-12-08",
   "owner": "Daniel Moreira",
   "status": "Current numbering baseline. Held in the PG-Builder repository as the single allocation authority (D-070).",
   "evidence": "Daniel confirms numbering changes completed. November 17 screenshot verifies 300, 310, 320, 340, 350 and 361; prior screenshots confirm 398, 399 and 500. Other assignments use the established registers and chat decisions. This is not an independent live-link or content-approval audit.",
   "families": [
+    {
+      "series": "General",
+      "start": 100,
+      "end": 109,
+      "family": "High-level and general D365 guides",
+      "scope": "Guides for every D365 user, such as D365 F&O Getting Started and D365 Finance Basics (D-101, D-102).",
+      "status": "Planned (D-102): no code is allocated until 460 to 462 are approved and the legacy fixed assets guides now on the Training Hub at 100 to 102 are retired and released. Until then the guides use TBC."
+    },
     {
       "series": "O2C",
       "start": 200,
@@ -661,6 +669,11 @@
       "version": "2.2",
       "date": "2026-11-17",
       "change": "The test series (T-NNNN) is renamed the Other series (O-NNNN) for documents that are not procedure guides, and T-0001 becomes O-0001 (D-076). No Word standard changes."
+    },
+    {
+      "version": "2.3",
+      "date": "2026-12-08",
+      "change": "General family 100-109 recorded as planned for high-level D365 guides (D-102, D-109, D-112); tools/pg_number.py proposes codes from the register and records them as Provisional for the register owner to confirm."
     }
   ]
 }
