@@ -4,7 +4,7 @@ Use this checklist to review any D365 Procedure Guide (PG) before it goes to SME
 
 It combines:
 
-- the final checklist in [`PG_Template_Authoring_Guide_v1.docx`](../../templates/PG_Template_Authoring_Guide_v1.docx), which governs format and authoring rules;
+- the final checklist in [`PG_Template_Authoring_Guide_v2.docx`](../../templates/PG_Template_Authoring_Guide_v2.docx), which governs format and authoring rules;
 - the publication gate in source 1 §4 and the definition of ready for publication in source 2;
 - this project's evidence rules;
 - the PG numbering standards and master register in [`standards/numbering/`](../../standards/numbering/) (T3, D-070) and the [O2C PG suite plan](O2C-PG-Suite-Plan.md), which govern guide codes and where each topic belongs (D-045, D-046).
