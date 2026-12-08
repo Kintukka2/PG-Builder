@@ -85,7 +85,7 @@ def build():
         m = re.match(r'^\| Version \| ([\d.]+)', line)
         if m: version = m.group(1); break
     first = next(i for i, l in enumerate(lines) if l.startswith('## '))
-    intro = [l for l in lines[1:first] if l.strip() and not l.startswith('|') and not l.startswith('**Contents:**') and l.strip() != '---']
+    intro = [l.replace('this file governs', 'these rules govern').replace('this file', 'these rules') for l in lines[1:first] if l.strip() and not l.startswith('|') and not l.startswith('**Contents:**') and l.strip() != '---']
     sections, cur = [], None
     for line in lines[first:]:
         if line.startswith('## '):

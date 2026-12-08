@@ -376,7 +376,7 @@ tr:last-child td{border-bottom:0}
         <ol class="gs-steps">
           <li><span class="gs-n">1</span><div><b>Get access</b><p>The PG Admin adds you to the GitHub repository <span class="mono">Kintukka2/PG-Builder</span> and shares this board with you.</p></div></li>
           <li><span class="gs-n">2</span><div><b>Open a session</b><p>Open Claude Code (claude.ai/code, the desktop app or the terminal) and start a session on the repository.</p></div></li>
-          <li><span class="gs-n">3</span><div><b>Ask what&#39;s yours</b><p>Type <span class="cmd">/my-guides</span>, or say what you need in plain words.</p></div></li>
+          <li><span class="gs-n">3</span><div><b>See your guides</b><p>Type <span class="cmd">/my-guides</span>, or say what you need in plain words.</p></div></li>
         </ol>
         <h4 class="sub-h">The commands</h4>
         <div class="cmd-grid">
@@ -397,10 +397,10 @@ tr:last-child td{border-bottom:0}
         <h3>The lanes</h3>
         <p class="lead">A card sits in one lane at a time, and the lane says whose turn it is. A card goes back and forth between <b>Waiting for SME feedback</b> and <b>Updating draft</b> once for each set of SME questions. Blocked and Withdrawn guides open from the pills above the board.</p>
         <ol class="flow">
-      <li style="--lane-color:#9299b9"><h3>1 · Initial Ticket Created</h3><p><b>The PG owner's turn.</b> The card is created and the source is on its way: an SME draft, a legacy guide, a recording or meeting notes.</p><p class="exit"><b>Moves on when</b> the ADO ticket is linked to the card (nothing is drafted before), the source is in hand, the destination is agreed and the code is checked in the numbering register.</p></li>
-      <li style="--lane-color:#8873d3"><h3>2 · Drafting</h3><p><b>Claude's turn.</b> The guide is built in the master template, and every gap gets an item in the validation register.</p><p class="exit"><b>Moves on when</b> the Word guide, preview and register are committed and the first set of SME questions is on the card.</p></li>
+      <li style="--lane-color:#9299b9"><h3>1 · Initial Ticket Created</h3><p><b>The PG owner's turn.</b> The card is created and the source is on its way: an SME draft, a legacy guide, a recording or meeting notes.</p><p class="exit"><b>Moves on when</b> the ADO ticket is linked to the card (nothing is drafted before), the sources are in hand, it&#39;s agreed which guide the task belongs in, and the code is checked in the numbering register.</p></li>
+      <li style="--lane-color:#8873d3"><h3>2 · Drafting</h3><p><b>Claude's turn.</b> The guide is built in the master template, and every gap gets an item in the validation register.</p><p class="exit"><b>Moves on when</b> the Word guide, preview and register are saved to the repository and the first set of SME questions is on the card.</p></li>
       <li style="--lane-color:#d2a54b"><h3>3 · Waiting for SME feedback</h3><p><b>The SME's turn.</b> The card's questions are in the ADO ticket with a review copy of the guide.</p><p class="exit"><b>Moves on when</b> the answers or the SME's Word comments come back.</p></li>
-      <li style="--lane-color:#6f8fd6"><h3>4 · Updating draft</h3><p><b>Claude's turn.</b> The answers go into the guide and the register, and the guide moves up one minor version. Anything still open goes into the next set of SME questions.</p><p class="exit"><b>Moves on when</b> no blocking item is open.</p></li>
+      <li style="--lane-color:#6f8fd6"><h3>4 · Updating draft</h3><p><b>Claude's turn.</b> The answers go into the guide and the register, and the guide moves up one minor version. Anything still open goes into the next set of SME questions.</p><p class="exit"><b>Moves on when</b> no open point is left that blocks the guide.</p></li>
       <li style="--lane-color:#5096bf"><h3>5 · Sent for sign-off</h3><p><b>The approver's and BPO's turn.</b> A complete, clean copy: no notes, no comments, no placeholders. The approver is the stream's BPO or the person they nominate.</p><p class="exit"><b>Moves on when</b> the approval is recorded on the card.</p></li>
       <li style="--lane-color:#3d9a8b"><h3>6 · Ready to publish</h3><p><b>The publisher's turn.</b> Make the PDF, remove the <span class="mono">CLAUDE-</span> prefix and publish to the Training Hub.</p><p class="exit"><b>Moves on when</b> the Hub link is on the card and the ticket is closed.</p></li>
       <li style="--lane-color:#58a984"><h3>7 · Published</h3><p>On the Training Hub. A later change starts a new cycle, and the published version stays live until the new one is signed off.</p></li>
@@ -556,12 +556,12 @@ tr:last-child td{border-bottom:0}
 (function(){
 'use strict';
 const STAGES=[
-  {id:'intake',name:'Initial Ticket Created',turn:'You',desc:'Ticket raised; the source or scope is still coming.',color:'#9299b9'},
+  {id:'intake',name:'Initial Ticket Created',turn:'PG owner',desc:'Ticket raised; the source or scope is still coming.',color:'#9299b9'},
   {id:'drafting',name:'Drafting',turn:'Claude',desc:'Being built or converted in the master template.',color:'#8873d3'},
   {id:'sme',name:'Waiting for SME feedback',turn:'SME',desc:'Questions or a review pack are with the SME; answers outstanding.',color:'#d2a54b'},
   {id:'updating',name:'Updating draft',turn:'Claude',desc:'Answers are back and going into the draft.',color:'#6f8fd6'},
   {id:'signoff',name:'Sent for sign-off',turn:'Approver and BPO',desc:'Clean draft sent to the approver and BPO.',color:'#5096bf'},
-  {id:'ready',name:'Ready to publish',turn:'You',desc:'Approved. Make the PDF, remove CLAUDE- and publish.',color:'#3d9a8b'},
+  {id:'ready',name:'Ready to publish',turn:'Publisher',desc:'Approved. Make the PDF, remove CLAUDE- and publish.',color:'#3d9a8b'},
   {id:'published',name:'Published',turn:'',desc:'Approved and published to the Training Hub.',color:'#58a984'}
 ];
 const SIDE=[{id:'blocked',name:'Blocked',desc:'Waiting on something outside the PG work.'},{id:'withdrawn',name:'Withdrawn',desc:'Not going ahead as a separate guide.'}];
@@ -744,7 +744,7 @@ function card(g){
   const it=g.items;
   const pills=[...questionPills(g),linksPill(g),
     it&&it.open?el('span',{class:'pill',title:'Open items in the validation register'},plural(it.open,'item')+' open'+(it.blocking?' · '+it.blocking+' blocking':'')):null,
-    g.confirmed===false?el('span',{class:'pill dashed',title:'Daniel has not confirmed this stage yet'},'Stage to confirm'):null].filter(Boolean);
+    g.confirmed===false?el('span',{class:'pill dashed',title:'The PG Admin has not confirmed this stage yet'},'Stage to confirm'):null].filter(Boolean);
   c.append(el('div',{class:'pills'},pills));
   c.append(el('hr',{class:'divider'}));
   c.append(el('div',{class:'next-label'},'Next action'));
