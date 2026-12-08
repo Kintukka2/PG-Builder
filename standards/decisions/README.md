@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-111; D-057 never used. The next ID is **D-112**. |
+| IDs | D-001 to D-112; D-057 never used. The next ID is **D-113**. |
 | Owner | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -12,7 +12,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Status | Meaning | Count |
 |---|---|---|
-| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 46 |
+| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 47 |
 | **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 45 |
 | **Superseded** | Replaced by a later decision, named in *Goes to*. | 15 |
 | **Retired** | No longer applies. | 4 |
@@ -136,6 +136,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-109 | 2026-12-02 | The rules review: one decision log, consolidated rules, retirements and the owner's calls | Rule | All rules | Applied in batches; see below | This log |
 | D-110 | 2026-12-02 | One folder per guide, grouped by stream; frozen and withdrawn work in archive/ | Rule | Folder layout | Old PDFs of frozen drafts deleted | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-111 | 2026-12-08 | Nested tables (Field \| What to do, Option \| Meaning) in the PG Nested Table style; master template v2.0 | Rule | Nested tables; Lists | Template v2.0 style names: Bullet-nav, Numbered list 1.1 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-112 | 2026-12-08 | Codes proposed by tools/pg_number.py and confirmed by the register owner; the 100 family recorded as planned; CODEOWNERS | Rule | Numbering; Pull requests | Register v2.3; PG-Rules v1.2 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 

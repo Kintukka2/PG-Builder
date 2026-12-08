@@ -5,7 +5,7 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | Owner | Daniel Moreira. Rules change only with the owner's approval. |
-| Version | 1.1 (8 December 2026): nested tables, template v2.0 style names (D-111) |
+| Version | 1.2 (8 December 2026): codes proposed by tool, CODEOWNERS (D-112) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -94,7 +94,7 @@ Tables copy the concept table (dark blue header row), paragraphs use **PG Body T
 
 **5.1 Where files live** (D-110). Each guide has its own folder: `streams/<stream>/<code>-<title>/`, or `<title>` until it has a code. The folder holds the Word guide, its Markdown preview and its validation register, with `screenshots/`, `sources/` or `build/` only when needed. Each stream keeps its history in `Decisions.md`. Frozen and withdrawn work is in `archive/`.
 
-**5.2 Codes** (D-070, D-076). Guide codes come from the [numbering register](../numbering/README.md), the single allocation authority; the owner allocates them. A document that is not a procedure guide takes the next number in the Other series, O-0001 onwards.
+**5.2 Codes** (D-070, D-076, D-112). Guide codes come from the [numbering register](../numbering/README.md), the single allocation authority. Claude picks the family from the guide's main business outcome; `tools/pg_number.py` proposes the next free code and records it as *Provisional*; the register owner confirms it. A document that is not a procedure guide takes the next number in the Other series, O-0001 onwards. The 100 series is planned for high-level D365 guides and is not allocated from yet (D-102).
 
 **5.3 File names** (D-056, D-100).
 
