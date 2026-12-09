@@ -66,9 +66,8 @@ The PTRS Owner completes every task in this guide. The Accounts Payable Manager 
 | 1. Maintain Small Business Vendor Data | R |  |
 | 1.1 Extract Vendor Data from D365 | R |  |
 | 1.2 Input ABNs into SBI Tool | R |  |
-| 1.3 Check Invalid ABNs in the Vendor File | R |  |
-| 1.4 Update the Vendor File with SBI Tool Results | R |  |
-| 1.5 Import Updated Vendor Data into D365 | R |  |
+| 1.3 Update the Vendor File with SBI Tool Results | R |  |
+| 1.4 Import Updated Vendor Data into D365 | R |  |
 | 2. Generate Invoice Statistics in D365 | R |  |
 | 3. Generate PTRS Reports in D365 | R |  |
 | 4. Review and Validate PTRS Report Output | R | R |
@@ -197,9 +196,8 @@ This topic includes these steps:
 |---|---|
 | 1.1 Extract Vendor Data from D365 | Export the AMCSDataImp_VendTable vendor file from D365 for the PTRS legal entities, and prepare it. |
 | 1.2 Input ABNs into SBI Tool | Create a CSV of the VATNum (ABN) values and upload it to the SBI Tool. |
-| 1.3 Check Invalid ABNs in the Vendor File | Highlight the vendor records whose ABN the SBI Tool did not recognise. |
-| 1.4 Update the Vendor File with SBI Tool Results | Use the SBI Tool results to update the SmallBusiness value in the vendor file. |
-| 1.5 Import Updated Vendor Data into D365 | Import the updated vendor file into D365 to update the SmallBusiness flag. |
+| 1.3 Update the Vendor File with SBI Tool Results | Use the SBI Tool results to update the SmallBusiness value in the vendor file. |
+| 1.4 Import Updated Vendor Data into D365 | Import the updated vendor file into D365 to update the SmallBusiness flag. |
 
 #### 1.1 Extract Vendor Data from D365
 
@@ -221,7 +219,7 @@ Complete these steps to extract and prepare the vendor data:
 | 9. *Click* **OK**. | *Click* **OK** to start the template data export. |
 | 10. *Wait* for the export to complete. | The export runs.<br>**Note:** This may take a few minutes, because of the volume of vendor data across the legal entities. |
 | 11. *Click* **Download**. | Once the export has been processed, *click* **Download**. The exported **AMCSDataImp_VendTable** Excel file is saved to your **Downloads** folder. |
-| 12. *Save* a working copy of the exported file. | Save a copy of the exported file in the agreed PTRS working location before making changes: `[[Q06] G330-06]`<br>• Keep one unchanged copy as the original export.<br>• Use a separate working copy for the SmallBusiness update. |
+| 12. *Save* a working copy of the exported file. | Save a copy of the exported file in the agreed PTRS working location before making changes: `[[Q05] G330-06]`<br>• Keep one unchanged copy as the original export.<br>• Use a separate working copy for the SmallBusiness update. |
 | 13. *Open* the working copy in Excel. | Open the working copy of the **AMCSDataImp_VendTable** file. |
 | 14. *Delete* the columns that are not needed. | Delete the columns that are not part of the PTRS process, to reduce the risk of accidental updates to other fields:<br>• Delete columns **K** to **CA**.<br>• Keep the **SmallBusiness** column (**CB**).<br>• Keep the **VATNum** column (**CI**).<br>• Delete every column after **VATNum**.<br>**Important:** Delete the columns rather than hiding them. Hidden columns increase the risk of unintended field updates. |
 | 15. *Confirm* the remaining columns. | Columns A to L now hold:<br>• dataAreaId<br>• AccountNum<br>• VendGroup<br>• Currency<br>• Name<br>• NameAlias<br>• KnownAs<br>• LanguageId<br>• OrgNumber<br>• Party_Type<br>• SmallBusiness<br>• VATNum |
@@ -248,29 +246,9 @@ Complete these steps to upload the ABNs to the SBI Tool:
 | 8. *Click* **Submit**. | *Click* **Submit** to upload the file. The SBI Tool processes it and downloads the SBI Tool results file. |
 | 9. *Open* the SBI Tool results file. | Open the downloaded SBI Tool results CSV from your **Downloads** folder. |
 | 10. *Format* the **ABN** column as a number. | The ABNs may show in scientific notation because of their length. Change the **ABN** column format from **General** to **Number**, with **0** decimal places, so the ABNs show as full numbers. |
-| *STEP COMPLETE* | • The SBI Tool results file is downloaded and ready to use.<br>• Continue to 1.3 Check Invalid ABNs in the Vendor File |
+| *STEP COMPLETE* | • The SBI Tool results file is downloaded and ready to use.<br>• Continue to 1.3 Update the Vendor File with SBI Tool Results |
 
-#### 1.3 Check Invalid ABNs in the Vendor File
-
-##### Procedure
-
-Complete these steps to highlight the vendor records with an ABN the SBI Tool did not recognise:
-
-| **Action** | **Description** |
-|---|---|
-| *PROCESS START* | Pre-requisites:<br>• The SBI Tool results file is downloaded and formatted (1.2 Input ABNs into SBI Tool).<br>Responsibility:<br>• This step is performed by the PTRS Owner. |
-| 1. *Open* the vendor file. | Open the working copy of the **AMCSDataImp_VendTable** file. |
-| 2. *Create* a new worksheet. | In the **AMCSDataImp_VendTable** workbook, create a new worksheet. |
-| 3. *Rename* the worksheet to **Invalid**. | Rename the new worksheet to **Invalid**. It holds the ABNs the SBI Tool did not recognise. |
-| 4. *Filter* the **ABN** column of the SBI Tool results. | In the SBI Tool results file, *click* the filter drop-down on the **ABN** column, then **Text Filters** > **Custom Filter…**, and *enter* **???????????** (eleven question marks) in the **equals** field. The filter shows the 11-character values. |
-| 5. *Copy* the invalid ABN rows to the **Invalid** sheet. | Copy the rows that returned **Not recognised as a valid ABN - please check and try again**, and paste them into the **Invalid** sheet.<br>**Important:** Copy only the rows that returned Not recognised as a valid ABN. Do not copy valid ABNs. |
-| 6. *Add* a conditional formatting rule to the vendor data sheet. | Return to the vendor data sheet, select the whole sheet, then *select*:<br>• Conditional Formatting<br>• New Rule<br>• Use a formula to determine which cells to format |
-| 7. *Enter* the formula. | In **Format values where this formula is true**, *enter*:<br>**=COUNTIF(Invalid!$A:$A,$L2)>0**<br>**Note:** The rule highlights the vendor records whose VATNum the SBI Tool returned as not valid. |
-| 8. *Click* **Format…** and set the highlight. | The highlight format to set is to be confirmed. `[[Q02] G330-02]` |
-| 9. *Investigate* the highlighted vendor records. | What to check and do for each highlighted vendor record is to be confirmed. `[G330-02]` |
-| *STEP COMPLETE* | • The vendor records with an ABN the SBI Tool did not recognise are highlighted.<br>• Continue to 1.4 Update the Vendor File with SBI Tool Results |
-
-#### 1.4 Update the Vendor File with SBI Tool Results
+#### 1.3 Update the Vendor File with SBI Tool Results
 
 ##### Procedure
 
@@ -286,7 +264,7 @@ Complete these steps to update the SmallBusiness values in the vendor file:
 | 5. *Rename* the worksheet to **SBI Results**. | Rename the new worksheet to **SBI Results**. It is used to match the SBI Tool results against the vendor data. |
 | 6. *Copy* the small business rows to the **SBI Results** sheet. | Copy the rows that returned **small businesses for payment times reporting**, and paste them into the **SBI Results** sheet.<br>**Important:** Copy only the small business rows. Do not copy invalid ABNs or rows that are not small businesses. |
 | 7. *Insert* a temporary formula column. | Return to the vendor data sheet. In the first blank column after the vendor data columns (**M**), create a temporary formula column. It is deleted at the end of this procedure. |
-| 8. *Enter* the matching formula. | In the first vendor data row of the formula column, *enter*: `[[Q03] G330-03]`<br>**=IF(K2="","No",IF(COUNTIF('SBI Results'!$A:$A,L2)>0,"Yes","No"))**<br>**Note:** The formula checks whether the vendor's VATNum is on the SBI Results sheet. If it is, the formula returns Yes; if not, No. |
+| 8. *Enter* the matching formula. | In the first vendor data row of the formula column, *enter*: `[[Q02] G330-03]`<br>**=IF(K2="","No",IF(COUNTIF('SBI Results'!$A:$A,L2)>0,"Yes","No"))**<br>**Note:** The formula checks whether the vendor's VATNum is on the SBI Results sheet. If it is, the formula returns Yes; if not, No. |
 | 9. *Copy* the formula down to the last row. | Copy the formula down to the last vendor row in the sheet. |
 | 10. *Review* the formula results. | Compare the values the formula returns with the SBI Tool results, and confirm that:<br>• Vendors on the SBI Results sheet return **Yes**.<br>• Vendors not on the SBI Results sheet return **No**.<br>• The number of Yes values is reasonable against the SBI Tool results. |
 | 11. *Copy* the formula results. | Copy the values in the temporary formula column. |
@@ -295,9 +273,9 @@ Complete these steps to update the SmallBusiness values in the vendor file:
 | 14. *Review* the updated file. | Before the import, confirm that:<br>• The required columns are still included.<br>• The columns that are not needed have been removed.<br>• The SmallBusiness column has been updated correctly.<br>• No other vendor fields have changed.<br>• The number of rows is reasonable. |
 | 15. *Save* the updated import file. | Save the updated **AMCSDataImp_VendTable** file in the agreed PTRS working location. It is imported into D365 in the next procedure. |
 | 16. OPTIONAL: *Compare* the ABN lists. | If the SBI Tool returned more ABNs than expected:<br>• Copy the ABNs from the SBI Tool results into column **A** of a blank sheet.<br>• Copy the ABNs from the upload file into column **B**.<br>• Enter this formula in cell **C1** and copy it down: **=IF(COUNTIF($B:$B,A1)=0,"A not found in B","")** |
-| *STEP COMPLETE* | • The vendor file holds the updated SmallBusiness values.<br>• Continue to 1.5 Import Updated Vendor Data into D365 |
+| *STEP COMPLETE* | • The vendor file holds the updated SmallBusiness values.<br>• Continue to 1.4 Import Updated Vendor Data into D365 |
 
-#### 1.5 Import Updated Vendor Data into D365
+#### 1.4 Import Updated Vendor Data into D365
 
 ##### Procedure
 
@@ -305,12 +283,12 @@ Complete these steps to import the updated vendor data into D365:
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* | Pre-requisites:<br>• The **AMCSDataImp_VendTable** file holds the SBI Tool results (1.4 Update the Vendor File with SBI Tool Results).<br>Responsibility:<br>• This step is performed by the PTRS Owner. |
+| *PROCESS START* | Pre-requisites:<br>• The **AMCSDataImp_VendTable** file holds the SBI Tool results (1.3 Update the Vendor File with SBI Tool Results).<br>Responsibility:<br>• This step is performed by the PTRS Owner. |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, *click* **Modules**. |
 | 3. *Navigate* to the **Vendors** import page. | From the **Navigation Pane**, *select*:<br>• Avantiico Multi Company Solution<br>• Data import<br>• Vendors<br>• Vendors |
 | 4. *Click* **Select File**. | *Click* **Select File** to choose the updated vendor import file. |
-| 5. *Select* the updated file. | Select the updated **AMCSDataImp_VendTable** Excel file prepared in 1.4 Update the Vendor File with SBI Tool Results. |
+| 5. *Select* the updated file. | Select the updated **AMCSDataImp_VendTable** Excel file prepared in 1.3 Update the Vendor File with SBI Tool Results. |
 | 6. *Click* **OK**. | *Click* **OK** to upload and import the file into D365. |
 | 7. *Review* the import result. | Review the import result or the import log once the upload completes. Confirm the file has processed successfully, with no errors to correct. |
 | 8. *Check* the processed line count. | Compare the total and processed line counts in the import log.<br>**Note:** The total line count includes the header row, and the processed line count counts the vendor rows, so a difference of one is expected. If the difference is greater than one, investigate before continuing. |
@@ -347,9 +325,9 @@ Complete these steps to calculate the invoice statistics for the reporting perio
 | 4. *Click* **Calculate statistics**. | On the Action Pane, *click* **Calculate statistics**. The **Calculate statistics** dialog opens. |
 | 5. *Enter* the reporting period dates. | In **From date**, *enter* the first day of the reporting period, and in **To date** the last day: **1 January** to **30 June**, or **1 July** to **31 December**. |
 | 6. *Enter* the **Posting profile**. | *Enter* **DEF** in **Posting profile**.<br>**Note:** Do not use another posting profile without confirmation. |
-| 7. *Set* the **Vendor group** filter. | Include every relevant vendor group except those excluded from PTRS: intercompany vendors, government agencies and any other excluded groups. `[[Q04] G330-04]`<br>**Note:** Exclusion is applied at vendor group level. See Vendor group exclusions in Part 1 > Key concepts. |
+| 7. *Set* the **Vendor group** filter. | Include every relevant vendor group except those excluded from PTRS: intercompany vendors, government agencies and any other excluded groups. `[[Q03] G330-04]`<br>**Note:** Exclusion is applied at vendor group level. See Vendor group exclusions in Part 1 > Key concepts. |
 | 8. *Click* **Cross company**. | In the **Calculate statistics** dialog, *click* **Cross company** to open the cross-company selection. |
-| 9. *Add* the in-scope entities. | Select each in-scope AU entity that is not the run entity. <mark>The entity list is to be confirmed: the earlier draft lists 100A, 101A, 173A, 229A and 238A (ADO 7700), and 1.1 lists 15 entities.</mark> `[[Q05] G330-05]`<br>**Note:** Entities can be added one at a time, or by filling an Excel list and pasting it into the cross-company selection. |
+| 9. *Add* the in-scope entities. | Select each in-scope AU entity that is not the run entity. <mark>The entity list is to be confirmed: the earlier draft lists 100A, 101A, 173A, 229A and 238A (ADO 7700), and 1.1 lists 15 entities.</mark> `[[Q04] G330-05]`<br>**Note:** Entities can be added one at a time, or by filling an Excel list and pasting it into the cross-company selection. |
 | 10. *Add* the vendor groups for each entity. | For each entity added, enter the vendor groups to include. The selection can be pasted from Excel. `[G330-07]` |
 | 11. *Click* **OK**. | *Click* **OK** to apply the cross-company selection. D365 calculates statistics across the run entity and the entities you added. <mark>Whether the report ignores statistics data that is not deleted is to be confirmed in report testing.</mark> `[G330-08]` |
 | 12. *Confirm* the statistics were calculated. | The message **Statistics was updated for** *n* **invoices** is displayed. Confirm that statistics have been calculated for the expected entities and vendor groups. |
@@ -427,7 +405,7 @@ Complete these steps to review and validate the PTRS output:
 | 4. *Check* the TCP dataset fields. | Confirm the TCP dataset holds the expected fields:<br>• Payer Name, Payer ABN/ACN/ARBN.<br>• Payee Name, Payee ABN.<br>• Payment Date, Payment Amount.<br>• Credit Card Payment Y/N, eInvoice Enabled Payment Y/N.<br>• Partial Payment Y/N.<br>• Invoice Date, Invoice Receipt Date (if known).<br>• Payment Terms.<br>• RCTI Y/N.<br>• Small Business Payee Y/N.<br>• Payment Time. |
 | 5. *Check* the vendor exclusions. | Confirm that intercompany, government and any other excluded vendor groups do not appear in the TCP dataset. |
 | 6. *Flag* any RCTI issues. | RCTI Y/N is maintained by hand at vendor level. If a vendor in the dataset is suspected of raising both RCTI and non-RCTI invoices, flag it with the Accounts Payable Manager. <mark>The RCTI validation step is confirmed once the transaction-level RCTI user story is closed.</mark> `[G330-10]` |
-| 7. *Check* the SBTCP dataset. | In the **Datasets** tab, confirm that every row of the SBTCP dataset has **Small Business Payee** set to **Yes**, and that the vendors listed match the small business ABNs returned by the SBI Tool (1.4 Update the Vendor File with SBI Tool Results). |
+| 7. *Check* the SBTCP dataset. | In the **Datasets** tab, confirm that every row of the SBTCP dataset has **Small Business Payee** set to **Yes**, and that the vendors listed match the small business ABNs returned by the SBI Tool (1.3 Update the Vendor File with SBI Tool Results). |
 | 8. *Check* the partial payment treatment. | Where several payments settle one trade credit arrangement, confirm that only the payment that settles the full amount appears in the SBTCP dataset. <mark>The partial payment treatment is confirmed once ADO 9361 and 10642 are deployed.</mark> `[G330-11]` |
 | 9. *Send* the report to the BPO for validation. | Send the validated workbook to the Accounts Payable Manager. Once they approve it, the report is ready for consolidation. |
 | 10. *Consolidate* the D365 output. | The PTRS Owner consolidates the D365 output with the outputs from WiseTech's other ERPs and the EMS. |
