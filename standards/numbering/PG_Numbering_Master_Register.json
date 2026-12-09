@@ -326,10 +326,10 @@
     },
     {
       "code": "330",
-      "title": "PTRS Reporting",
+      "title": "PTRS (Payment Times Reporting Scheme)",
       "area": "P2P",
-      "numbering_status": "Provisional",
-      "note": "Proposed by tools/pg_number.py on 2026-12-09; the PG Admin confirms it (D-112)."
+      "numbering_status": "Assigned",
+      "note": "Proposed by tools/pg_number.py on 2026-12-09; confirmed by the PG Admin on 2026-12-09 (D-112)."
     },
     {
       "code": "340",
