@@ -16,7 +16,7 @@ All published on the Training Hub. Working copies stored 9 December 2026; no upd
 
 | Guide | Word file | Baseline `pg_check.py` fails (draft level) |
 |---|---|---|
-| 402 Daily General Journal | [v1.0](402-daily-general-journal/CLAUDE-402-Daily%20General%20Journal%20PG%20v1.0.docx) | 12 nested tables in Table Grid; Part 1 without a page break. Working copy replaced on 9 December 2026 by the PG Admin's revision (If… \| Then… cases within four actions), before the v1.1 update |
+| 402 Daily General Journal | [v1.1](402-daily-general-journal/CLAUDE-402-Daily%20General%20Journal%20PG%20v1.1.docx) | None since v1.1 (ADO 15757, 9 December 2026). v1.0 had 12 nested tables in Table Grid and Part 1 without a page break. v1.1: every nested table in PG Nested Table with the template's nested-table styles; the two-field Journal Header table split into two steps (*Select* the **Name**, *Enter* the **Description**), its note kept; headers Field \| What to do and Option \| Meaning; the Import Journal Name and Description row split; Cases actions one bullet each; Part 1 starts on a new page |
 | 406 Ledger Settlement | [v1.0](406-ledger-settlement/CLAUDE-406-Ledger%20Settlement%20PG%20v1.0.docx) | None |
 | 410 Bank Reconciliation | [v1.2](410-bank-reconciliation/CLAUDE-410-Bank%20Reconciliation%20PG%20v1.2.docx) | Version history ends at 1.0; 3 nested tables in Table Grid. The published file still holds 37 review comments (Ken Lee, Robie Cochon, Daniel Moreira) |
 | 420 Intercompany Accounting and Reconciliation | [v1.0](420-intercompany-accounting-and-reconciliation/CLAUDE-420-Intercompany%20Accounting%20and%20Reconciliation%20PG%20v1.0.docx) | None |
