@@ -91,13 +91,13 @@ def checks(g, level):
     for t in nested:
         st = t.find(q('tblPr') + '/' + q('tblStyle')); sid = st.get(q('val')) if st is not None else ''
         rows = t.findall(q('tr')); head = [text(c).strip() for c in rows[0].findall(q('tc'))] if rows else []
-        kind_ok = bool(head) and head[0] in ('Field', 'Option', 'Code')
+        kind_ok = bool(head) and (head[0] in ('Field', 'Option', 'Code') or (head[0].rstrip('.…') == 'If' and len(head) > 1 and head[1].rstrip('.…') == 'Then'))
         if head[:1] == ['Action'] or (head and head[0].lower().startswith('step')): bad.append('holds steps (%s)' % ' | '.join(head))
         elif sid != 'PGNestedTable': bad.append('style %s (%s)' % (g.style_names.get(sid, sid or 'none'), ' | '.join(head)))
         elif not kind_ok: bad.append('header %s' % ' | '.join(head))
         if any(any(a.tag == q('tc') for a in tt.iterancestors()) for tt in t.iter(q('tbl')) if tt is not t): bad.append('a table nested two levels')
     if not nested: add('PASS', 'Nested tables (3.6)', 'None in the guide.')
-    else: add('FAIL' if bad else 'PASS', 'Nested tables (3.6)', '%d nested tables%s' % (len(nested), ('; ' + '; '.join(bad[:4])) if bad else ''), 'PG Nested Table style; Field | What to do or Option | Meaning; numbered steps instead of a table of steps.' if bad else '')
+    else: add('FAIL' if bad else 'PASS', 'Nested tables (3.6)', '%d nested tables%s' % (len(nested), ('; ' + '; '.join(bad[:4])) if bad else ''), 'PG Nested Table style; Field | What to do, Option | Meaning or If… | Then…; numbered steps instead of a table of steps.' if bad else '')
     vague = sorted({m.group(0) for t in nested for m in re.finditer(r'(?i)\b(select|choose) the (appropriate|relevant|correct) [^.\n]{0,40}', text(t))})
     if vague: add('WARN', 'Values in nested tables (3.6)', '; '.join(vague[:3]), 'Give the value or the rule for choosing it.')
 

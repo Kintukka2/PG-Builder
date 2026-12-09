@@ -4,7 +4,7 @@
 |---|---|
 | Topic | D365 Record to Report: general ledger, bank, intercompany, period-end and fixed assets |
 | Last updated | 2026-12-09 |
-| Current focus | **Published guides stored** for future updates, one at a time. |
+| Current focus | **402 Daily General Journal v1.1**: alignment with the PG Rules and template (ADO 15757). |
 
 This file records the stream's context and the decisions made while building its guides. Decision IDs come from the [decision log](../../standards/decisions/README.md). A guide's own drafting choices are in the *Drafting decisions* section of its validation register.
 
@@ -43,4 +43,6 @@ Not stored: **400 General Ledger Reports**, **440 Payroll Accounting** and **450
 
 ## 3. Decisions log
 
-No stream-level decisions yet.
+| ID | Date | Decision |
+|---|---|---|
+| D-119 | 2026-12-09 | **A third kind of nested table: If… \| Then… (Cases).** Raised on 402 Daily General Journal, which uses it often: an error message or none after *Simulate posting*, approval required or not, a line kept or left out. The PG Admin added it to PG-Rules 3.6 (v1.5) beside Fields and Options, in the PG Nested Table style. Each **If…** row is one case the user can tell apart; **Then…** gives what it means and the next move: one short action, where to continue, or *End of the procedure*. A case that needs several actions in sequence is numbered steps, and **Then…** points to them. `tools/pg_check.py` accepts the header. The master template shows examples of Fields and Options only; a Cases example can be added at the next template release (PG-Rules 2.2). |

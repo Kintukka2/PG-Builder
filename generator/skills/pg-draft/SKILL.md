@@ -41,7 +41,7 @@ Read the sources in full, then the authoring guide and rules 1 to 4 and 6.2. The
 1. Copy the master template to `CLAUDE-TBC-<Title> PG v0.1.docx`, in the folder the person works in (or your output folder). `TBC` stands in for the code until the guide is promoted. Never edit the template itself.
 2. Complete it as the authoring guide shows, keeping the template's styles:
    - **Part 1**: what the reader needs to know. Key concepts in the form each needs (3.2).
-   - **Part 2**: one topic per task. Action and Description rows, one action per row, an *italic* verb and **bold** UI labels, the boundary rows, the navigation pattern (3.1). Nested tables only of the two kinds (3.6). Every Part, topic and subtopic starts on a new page (2.3).
+   - **Part 2**: one topic per task. Action and Description rows, one action per row, an *italic* verb and **bold** UI labels, the boundary rows, the navigation pattern (3.1). Nested tables only of the three kinds: Fields, Options and Cases (3.6). Every Part, topic and subtopic starts on a new page (2.3).
    - **Part 3**: a quick-access summary of the reports (2.4).
    - Roles, never people's names (4.1). No security roles; access through the manager's D365 profile request, problems to the BAU Support team through the D365 issue form (4.2). No Favorites reminders (4.3).
    - A reference to another published guide is a link to it, with its code and title (3.5).
