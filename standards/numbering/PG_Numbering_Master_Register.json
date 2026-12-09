@@ -325,6 +325,13 @@
       "note": "Hub filename confirmed in November 17 screenshot"
     },
     {
+      "code": "330",
+      "title": "PTRS Reporting",
+      "area": "P2P",
+      "numbering_status": "Provisional",
+      "note": "Proposed by tools/pg_number.py on 2026-12-09; the PG Admin confirms it (D-112)."
+    },
+    {
       "code": "340",
       "title": "Procurement (Purchase Requisitions)",
       "area": "Procurement",
