@@ -4,7 +4,7 @@
 |---|---|
 | Topic | D365 Record to Report: general ledger, bank, intercompany, period-end and fixed assets |
 | Last updated | 2026-12-09 |
-| Current focus | **402 Daily General Journal v1.1**: alignment with the PG Rules and template (ADO 15757). |
+| Current focus | **406 Ledger Settlement v1.1**: alignment with the PG Rules and template 2.1 (ADO 13784). 402 v1.1 done (ADO 15757). |
 
 This file records the stream's context and the decisions made while building its guides. Decision IDs come from the [decision log](../../standards/decisions/README.md). A guide's own drafting choices are in the *Drafting decisions* section of its validation register.
 
@@ -17,7 +17,7 @@ All published on the Training Hub. Working copies stored 9 December 2026; no upd
 | Guide | Word file | Baseline `pg_check.py` fails (draft level) |
 |---|---|---|
 | 402 Daily General Journal | [v1.1](402-daily-general-journal/CLAUDE-402-Daily%20General%20Journal%20PG%20v1.1.docx) | None since v1.1 (ADO 15757, 9 December 2026). v1.0 had 12 nested tables in Table Grid and Part 1 without a page break. v1.1: every nested table in PG Nested Table with the template's nested-table styles; the two-field Journal Header table split into two steps (*Select* the **Name**, *Enter* the **Description**), its note kept; headers Field \| What to do and Option \| Meaning; the Import Journal Name and Description row split; Cases actions one bullet each; Part 1 starts on a new page. Then rebuilt on master template 2.1 (PG Admin, 9 December 2026): the template's styles and lists throughout (PG Body Text, Bullet 1.2, Bullet-nav, Table-Heading, PROCESS START/END Body, PG Notes Box), no CW styles; About this guide from the template; automatic topic numbers; the four *Procedure: Follow the steps on the next page* callouts removed; template headings (Part Description, Process Area, Key Roles, Overview, *R = Responsible, Outcomes:); the second Petty Cash bullet removed |
-| 406 Ledger Settlement | [v1.0](406-ledger-settlement/CLAUDE-406-Ledger%20Settlement%20PG%20v1.0.docx) | None |
+| 406 Ledger Settlement | [v1.1](406-ledger-settlement/CLAUDE-406-Ledger%20Settlement%20PG%20v1.1.docx) | None. v1.1 (ADO 13784, 9 December 2026): rebuilt on master template 2.1 (template styles and lists, Bullet-nav paths, automatic topic numbers); the filter steps in 2.1, 2.2 and 3 become a Fields table; *Locate* the **Main Account** becomes *Check*; the three Remaining amount steps merged; *Part 3 topic 4* becomes a link to the Ledger settlements inquiry report; a missing settlement account goes to the Accounting Manager, then the BAU Support team through the D365 issue form (4.2), and D365 project / System Administration leaves Key Roles; US spelling Inquiries and reports, Ledger settlements inquiry (PG Admin) |
 | 410 Bank Reconciliation | [v1.2](410-bank-reconciliation/CLAUDE-410-Bank%20Reconciliation%20PG%20v1.2.docx) | Version history ends at 1.0; 3 nested tables in Table Grid. The published file still holds 37 review comments (Ken Lee, Robie Cochon, Daniel Moreira) |
 | 420 Intercompany Accounting and Reconciliation | [v1.0](420-intercompany-accounting-and-reconciliation/CLAUDE-420-Intercompany%20Accounting%20and%20Reconciliation%20PG%20v1.0.docx) | None |
 | 421 Intercompany Recharge | [v1.0](421-intercompany-recharge/CLAUDE-421-Intercompany%20Recharge%20PG%20v1.0.docx) | 105 paragraphs in CW_Bullet 1 |
