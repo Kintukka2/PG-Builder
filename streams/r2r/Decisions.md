@@ -1,0 +1,46 @@
+# Project Context and Decisions: R2R (Record to Report)
+
+| Field | Value |
+|---|---|
+| Topic | D365 Record to Report: general ledger, bank, intercompany, period-end and fixed assets |
+| Last updated | 2026-12-09 |
+| Current focus | **Published guides stored** for future updates, one at a time. |
+
+This file records the stream's context and the decisions made while building its guides. Decision IDs come from the [decision log](../../standards/decisions/README.md). A guide's own drafting choices are in the *Drafting decisions* section of its validation register.
+
+---
+
+## 1. Guides
+
+All published on the Training Hub. Working copies stored 9 December 2026; no update started.
+
+| Guide | Word file | Baseline `pg_check.py` fails (draft level) |
+|---|---|---|
+| 402 Daily General Journal | [v1.0](402-daily-general-journal/CLAUDE-402-Daily%20General%20Journal%20PG%20v1.0.docx) | 12 nested tables in Table Grid; Part 1 without a page break |
+| 406 Ledger Settlement | [v1.0](406-ledger-settlement/CLAUDE-406-Ledger%20Settlement%20PG%20v1.0.docx) | None |
+| 410 Bank Reconciliation | [v1.2](410-bank-reconciliation/CLAUDE-410-Bank%20Reconciliation%20PG%20v1.2.docx) | Version history ends at 1.0; 3 nested tables in Table Grid. The published file still holds 37 review comments (Ken Lee, Robie Cochon, Daniel Moreira) |
+| 420 Intercompany Accounting and Reconciliation | [v1.0](420-intercompany-accounting-and-reconciliation/CLAUDE-420-Intercompany%20Accounting%20and%20Reconciliation%20PG%20v1.0.docx) | None |
+| 421 Intercompany Recharge | [v1.0](421-intercompany-recharge/CLAUDE-421-Intercompany%20Recharge%20PG%20v1.0.docx) | 105 paragraphs in CW_Bullet 1 |
+| 422 Intercompany Settlement | [v1.0](422-intercompany-settlement/CLAUDE-422-Intercompany%20Settlement%20PG%20v1.0.docx) | None |
+| 430 Month-End Accruals | [v1.0](430-month-end-accruals/CLAUDE-430-Month-End%20Accruals%20PG%20v1.0.docx) | 3 paragraphs in CW_Bullet 1. One review comment (Ken Lee) left in the file |
+| 431 Prepaid Expense and Deferral Process | [v1.0](431-prepaid-expense-and-deferral-process/CLAUDE-431-Prepaid%20Expense%20and%20Deferral%20Process%20PG%20v1.0.docx) | Security roles named; 2.1 without a page break |
+| 432 Deferred Revenue Accounting | [v1.0](432-deferred-revenue-accounting/CLAUDE-432-Deferred%20Revenue%20Accounting%20PG%20v1.0.docx) | 5 paragraphs in CW_Bullet 1; 1.3 without a page break; BPO names in reader-facing text |
+| 433 Foreign Currency Revaluation | [v1.0](433-foreign-currency-revaluation/CLAUDE-433-Foreign%20Currency%20Revaluation%20PG%20v1.0.docx) | Security roles named; Part 1 without a page break |
+| 434 Reporting Currency Adjustment Journal (RCAJ) | [v1.0](434-reporting-currency-adjustment-journal-rcaj/CLAUDE-434-Reporting%20Currency%20Adjustment%20Journal%20%28RCAJ%29%20PG%20v1.0.docx) | 1.2.1 without a page break |
+| 460 Tangible Fixed Assets | [v1.0](460-tangible-fixed-assets/CLAUDE-460-Tangible%20Fixed%20Assets%20PG%20v1.0.docx) | Version history ends at 1.2; 13 paragraphs in CW_Bullet 1; 1.1.3 without a page break |
+| 461 Intangible Fixed Assets | [v1.0](461-intangible-fixed-assets/CLAUDE-461-Intangible%20Fixed%20Assets%20PG%20v1.0.docx) | Version history ends at 0.2; 9 paragraphs in CW_Bullet 1 |
+
+Not stored: **400 General Ledger Reports**, **440 Payroll Accounting** and **450 Financial Reporting**. They are published, but are older guides not reviewed or updated in the recent cycle (PG Admin, 9 December 2026).
+
+## 2. Context
+
+- **9 December 2026. Published Word files supplied** by the PG Admin: the Word files of the R2R guides published on the Training Hub. Each is stored unchanged, renamed to PG-Rules 5.3 with the `CLAUDE-` prefix, in its own guide folder.
+- **Former codes.** Two files arrived under their former codes: *401-Foreign Currency Revaluation* is **433** and *403-Reporting Currency Adjustment Journal (RCAJ)* is **434**, as the numbering register's historical mappings give (401 → 433, 403 → 434). They are stored under the current codes; the text inside each file is unchanged.
+- **Titles** follow the numbering register: *Intercompany Accounting and Reconciliation* (the Hub file uses "&"), *Prepaid Expense and Deferral Process* (the file arrived as *Prepaid Expense and Deferrals*) and *Month-End Accruals* (the file name had no "PG").
+- **Versions.** Each keeps the version its file name gave, except **431**: its file was named v0.01, but its version history and publication are v1.0, so it is stored as v1.0. **410** is v1.2 and **460** and **461** v1.0, while their version histories end at 1.0, 1.2 and 0.2; the matching row is added at each guide's update, when the PG Admin says what the version stands for. Until then `tools/pg_check.py` reports the mismatch.
+- **410 Bank Reconciliation.** v1.2 is the published file and replaces the v1.1 draft with Ken Lee's review comments (stored 25 November 2026) as the working copy. v1.1 moves to [`410-bank-reconciliation/sources/`](410-bank-reconciliation/sources/) as the review record. v1.2 still holds 37 review comments, which do not show in the published PDF.
+- **Baseline.** The fails in section 1 are what each published guide needs at its next update to meet the current PG Rules (v1.4) and master template v2.0. None is fixed now: the files are stored as published.
+
+## 3. Decisions log
+
+No stream-level decisions yet.
