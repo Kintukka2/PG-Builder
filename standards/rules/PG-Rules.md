@@ -5,7 +5,7 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | PG Admin | Daniel Moreira. Rules change only with the PG Admin's approval. |
-| Version | 1.5 (9 December 2026): a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
+| Version | 1.7 (9 December 2026): master template release 2.1, with a Cases example (D-121). 1.6: a Cases table allows up to four short actions for each case (D-120). 1.5: a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -33,7 +33,7 @@ Where this file and the authoring guide differ, this file governs.
 
 **2.1 One task, one topic, one guide** (D-045). Each D365 task and its controls is one topic, or a subtopic, in a process-level guide. A task lives in one guide only; other guides link to it. The published version of a guide stays live until its next draft is signed off.
 
-**2.2 The master template** (D-013). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.0), completed according to the authoring guide. The template changes only as a numbered release the PG Admin approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
+**2.2 The master template** (D-013, D-121). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.1), completed according to the authoring guide. The template changes only as a numbered release the PG Admin approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
 
 **2.3 Page breaks** (D-022, D-086, D-087, D-115). Part 1, Part 2 and Part 3 each start on a new page, and so does every topic and subtopic in Part 2: Heading 3, Heading 4 and PG Further Subdivision. A heading that directly follows its parent heading stays on that page. Set it while drafting, with **Page break before** on the heading's paragraph or a manual page break just before the heading. Either is fine: use a manual break where Page break before causes layout problems.
 
@@ -68,18 +68,18 @@ Tables copy the concept table (dark blue header row), paragraphs use **PG Body T
 - When a referenced guide is not on the Training Hub, or the guide refers to another document (a spreadsheet, a scheduling file, a recording) whose link is not known, it is an item for the PG owner, with a review comment at the main place.
 - Each guide's Additional Resources keeps the template's links to AVA, the Procedure Guides library and the Training Hub.
 
-**3.6 Nested tables** (D-111, D-119). A step may hold one nested table, in the **PG Nested Table** table style, of one of three kinds:
+**3.6 Nested tables** (D-111, D-119, D-120). A step may hold one nested table, in the **PG Nested Table** table style, of one of three kinds:
 
 | Kind | Columns | Use when |
 |---|---|---|
 | Fields | **Field** \| **What to do** | One step sets three or more fields: a filter pane, a form, a parameters dialog. The step names the action once, for example *Enter* the relevant **Filters**. One or two fields get their own steps. |
 | Options | **Option** \| **Meaning** (or **Code** \| **Meaning**) | The user chooses from listed values or codes. |
-| Cases | **If…** \| **Then…** | What the user does next depends on what they see or on the case: an error message or none, approval required or not, a line kept or left out. Each **If…** row is one case the user can tell apart; **Then…** says what it means and the next move: one short action, where to continue, or *End of the procedure.* |
+| Cases | **If…** \| **Then…** | What the user does next depends on what they see or on the case: an error message or none, approval required or not, a line kept or left out. Each **If…** row is one case the user can tell apart; **Then…** says what it means and the next move: up to four short actions, where to continue, or *End of the procedure.* |
 
 - Text uses the template's nested-table styles, as the template shows them: nested-table-heading for the header row, nested-table-line for the first column, nested-table-bullet for each point in the second column.
 - Each cell gives the value or the rule for choosing it, never a vague "select the appropriate value" (1.1). A field that defaults reads *Leave the default.*
 - A warning goes in a **PG Important Box** after the nested table, not inside a cell; a cross-reference is a normal topic link (3.4).
-- A nested table never holds steps: actions in sequence are numbered steps. A Cases table holds at most one short action for each case; where a case needs several actions in sequence, they are numbered steps (or a subtopic) and **Then…** points to them. One level of nesting only.
+- A nested table never holds steps: actions in sequence are numbered steps. A Cases table holds up to four short actions for each case, one bullet each in nested-table-bullet; where a case needs more, they are numbered steps (or a subtopic) and **Then…** points to them. One level of nesting only.
 
 **3.7 Screenshots** (D-008, D-012, D-017, D-109). Use screenshots where they add context. Capture them in a screen check or screen share. A screenshot still to be captured is tracked in the screenshot register, not held in the guide. Sensitive data is raised by the SME or BPO while the guide's information is gathered.
 
