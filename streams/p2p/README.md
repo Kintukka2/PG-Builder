@@ -4,4 +4,6 @@ One folder per guide (D-110). Status lives on the [PG Builder Board](https://cla
 
 | Guide | Folder |
 |---|---|
+| 310 Vendor Invoices | [`310-vendor-invoices/`](310-vendor-invoices/) |
+| 320 Vendor Payments | [`320-vendor-payments/`](320-vendor-payments/) |
 | 330 PTRS (Payment Times Reporting Scheme) | [`330-ptrs-payment-times-reporting-scheme/`](330-ptrs-payment-times-reporting-scheme/) |

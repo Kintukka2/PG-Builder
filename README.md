@@ -17,7 +17,8 @@ Each D365 task and its controls is **one topic** inside a process-level PG (D-04
 | **D365 F&O Getting Started** | [`streams/general/`](streams/general/README.md) | Discovery done (26 November 2026, [map](streams/general/d365-fo-getting-started/Discovery-Map.md)). Two guides planned (D-101): **D365 F&O Getting Started** for all D365 users and **D365 Finance Basics** for finance users, with codes from the 100 series once 460 to 462 are approved (D-102). 260 stays as it is (D-103); Copilot and AI are parked for a possible third guide (D-104). ADO 15454 and 15455; BPO and approver Ken Lee (D-106). **D365 F&O Getting Started v0.1** drafted 27 November ([Word](streams/general/d365-fo-getting-started/CLAUDE-TBC-D365%20F&O%20Getting%20Started%20PG%20v0.1.docx) · [Preview](streams/general/d365-fo-getting-started/PG-D365-FO-Getting-Started-DRAFT.md) · [Validation](streams/general/d365-fo-getting-started/D365-FO-Getting-Started-Validation.md)): 13 topics, 25 open blocking items; round 1 (8 questions on company rules and settings) drafted on the board; the clean-session test confirms the rest; Finance Basics not started. |
 | **Bank Reconciliation (R2R)** | [`streams/r2r/`](streams/r2r/) | Source stored. [`410-Bank_Reconciliation_PG_v1.1.docx`](streams/r2r/410-bank-reconciliation/410-Bank_Reconciliation_PG_v1.1.docx) is the v1.1 draft with Ken Lee's review comments (37, with 9 replies from Robie Cochon), stored unchanged on 25 November 2026. Daniel Moreira acts on some comments first and sends his version; Claude then reviews and updates it. |
 | **PTRS Reporting (P2P)** | [`streams/p2p/`](streams/p2p/README.md) | Active. **330 PTRS (Payment Times Reporting Scheme) v1.1** (9 December 2026): the v1.0 draft the BPO reviewed, converted to the master template with her five changes applied ([Word](streams/p2p/330-ptrs-payment-times-reporting-scheme/CLAUDE-330-PTRS%20%28Payment%20Times%20Reporting%20Scheme%29%20PG%20v1.1.docx) · [Preview](streams/p2p/330-ptrs-payment-times-reporting-scheme/PG-330-PTRS-Payment-Times-Reporting-Scheme-DRAFT.md) · [Validation](streams/p2p/330-ptrs-payment-times-reporting-scheme/330-PTRS-Payment-Times-Reporting-Scheme-Validation.md)): 11 open items, round 1 (4 questions) drafted on the board; topics 3 and 4 wait for the report testing and config changes. ADO 13416. |
-| *Further streams* | *A stream folder is created when its first guide arrives (Procurement, Tax)* | Planned |
+| **Procurement** | [`streams/procurement/`](streams/procurement/README.md) | Sources stored (9 December 2026). The Word files of the published **340 Procurement (Purchase Requisitions)**, **350 Procurement (Purchase Agreements)** and **361 RLPO (Reverse-Logic POs)**, and of **310 Vendor Invoices** and **320 Vendor Payments** in [`streams/p2p/`](streams/p2p/README.md), stored unchanged for an uplift one guide at a time, with the Procurement Operations SOPs as sources. |
+| *Further streams* | *A stream folder is created when its first guide arrives (Tax)* | Planned |
 
 ## Rules, template and standards
 
@@ -50,7 +51,7 @@ Guides live in one folder per guide, grouped by stream (D-110):
 
 ```
 streams/
-  <stream>/                  o2c, r2r, general (high-level D365 guides), other (O-series); more as guides arrive
+  <stream>/                  o2c, p2p, procurement, r2r, general (high-level D365 guides), other (O-series); more as guides arrive
     Decisions.md             the stream's decision log (history; status of every ID in standards/decisions/)
     <code>-<title>/          one folder per guide, or <title> until it has a code
       CLAUDE-<code>-<Title> PG v<x.y>.docx   the Word guide (editable source)
