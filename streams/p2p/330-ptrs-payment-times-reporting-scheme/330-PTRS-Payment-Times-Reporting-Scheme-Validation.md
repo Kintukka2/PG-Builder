@@ -5,7 +5,7 @@
 | Guide (editable source) | [`CLAUDE-330-PTRS (Payment Times Reporting Scheme) PG v1.1.docx`](CLAUDE-330-PTRS%20%28Payment%20Times%20Reporting%20Scheme%29%20PG%20v1.1.docx) |
 | Markdown preview | [`PG-330-PTRS-Payment-Times-Reporting-Scheme-DRAFT.md`](PG-330-PTRS-Payment-Times-Reporting-Scheme-DRAFT.md) |
 | Ticket | ADO 13416 |
-| Status | **Working draft v1.1** (2026-12-09): v1.0 converted into master template v2.0, with the BPO's review changes applied. Round 1 drafted on the board, not sent. |
+| Status | **Working draft v1.1** (2026-12-09): v1.0 converted into master template v2.0, with the BPO's review changes applied. Round 1 sent to the BPO on 9 December 2026. |
 | People | PG owner Daniel Moreira; BPO Ghada Boulos (Accounts Payable Manager); approver Ghada Boulos; SME Ghada Boulos |
 | Code | 330, confirmed by the PG Admin on 9 December 2026 |
 | Items | 11 open (7 blocking, 4 non-blocking), 1 closed. Round 1 asks 4 (Q01–Q04); 7 wait for the report testing and config changes (5) or the PG owner (2). |
@@ -74,16 +74,16 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 
 Each round is kept on the [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf), opened from the card's questions link (8.1). This section lists each round's questions and the route of every open item not asked (8.6).
 
-### Round 1 (`r-330-1`): draft, not sent
+### Round 1 (`r-330-1`): sent 9 December 2026
 
-To Ghada Boulos (BPO and SME), on ADO 13416. Topics 3 and 4 are not asked about until the report testing and config changes are complete.
+Sent by the PG owner to Ghada Boulos (BPO and SME) in ADO 13416, with the v1.1 review copy. Answers outstanding. Topics 3 and 4 are not asked about until the report testing and config changes are complete.
 
 | Q | Item | Question |
 |---|---|---|
 | Q01 | G330-01 | Role title for the person who runs PTRS reporting (Part 1 > Roles and responsibilities) |
 | Q02 | G330-04 | The vendor groups for the Vendor group filter (Topic 2 > step 7) |
 | Q03 | G330-05 | The cross-company entities (Topic 2 > step 9) |
-| Q04 | G330-06 | The agreed PTRS working location (Topic 1 > 1.1 > step 12) |
+| Q04 | G330-06 | The agreed PTRS working location: share, name or link it in the guide? (Topic 1 > 1.1 > step 12) |
 
 **Closed before round 1 was sent:** G330-02 (topic removed by the PG owner, D4). The questions were renumbered Q01–Q04 before sending.
 
