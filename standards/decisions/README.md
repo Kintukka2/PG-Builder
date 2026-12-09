@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-121; D-057 never used. The next ID is **D-122**. |
+| IDs | D-001 to D-122; D-057 never used. The next ID is **D-123**. |
 | PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -13,7 +13,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 | Status | Meaning | Count |
 |---|---|---|
 | **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 54 |
-| **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 46 |
+| **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 47 |
 | **Superseded** | Replaced by a later decision, named in *Goes to*. | 15 |
 | **Retired** | No longer applies. | 4 |
 
@@ -146,6 +146,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-119 | 2026-12-09 | A third kind of nested table: If… \| Then… (Cases), for a step whose next move depends on what the user sees or on the case | Rule | Nested tables | PG-Rules 3.6 v1.5; pg_check accepts the If… \| Then… header | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 | D-120 | 2026-12-09 | A Cases (If… \| Then…) nested table allows up to four short actions for each case | Rule | Nested tables | Amends D-119; PG-Rules 3.6 v1.6 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 | D-121 | 2026-12-09 | Master template release 2.1 and authoring guide 2.1: an example of the Cases (If… \| Then…) nested table | Rule | The master template | PG-Rules 2.2 v1.7; `templates/README.md` | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
+| D-122 | 2026-12-09 | 431 is renamed Prepaid Expense and Deferrals (was Prepaid Expense and Deferral Process) | Record | — | Numbering register 2.5 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 
