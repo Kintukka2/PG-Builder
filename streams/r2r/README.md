@@ -11,7 +11,7 @@ One folder per guide (D-110). Status lives on the [PG Builder Board](https://cla
 | 421 Intercompany Recharge | [`421-intercompany-recharge/`](421-intercompany-recharge/) |
 | 422 Intercompany Settlement | [`422-intercompany-settlement/`](422-intercompany-settlement/) |
 | 430 Month-End Accruals | [`430-month-end-accruals/`](430-month-end-accruals/) |
-| 431 Prepaid Expense and Deferral Process | [`431-prepaid-expense-and-deferral-process/`](431-prepaid-expense-and-deferral-process/) |
+| 431 Prepaid Expense and Deferrals | [`431-prepaid-expense-and-deferrals/`](431-prepaid-expense-and-deferrals/) |
 | 432 Deferred Revenue Accounting | [`432-deferred-revenue-accounting/`](432-deferred-revenue-accounting/) |
 | 433 Foreign Currency Revaluation | [`433-foreign-currency-revaluation/`](433-foreign-currency-revaluation/) |
 | 434 Reporting Currency Adjustment Journal (RCAJ) | [`434-reporting-currency-adjustment-journal-rcaj/`](434-reporting-currency-adjustment-journal-rcaj/) |

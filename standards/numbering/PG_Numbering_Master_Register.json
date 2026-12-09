@@ -1,7 +1,7 @@
 {
   "standard": "PG numbering master register",
-  "version": "2.4",
-  "date": "2026-12-08",
+  "version": "2.5",
+  "date": "2026-12-09",
   "owner": "Daniel Moreira",
   "status": "Current numbering baseline. Held in the PG-Builder repository as the single allocation authority (D-070).",
   "evidence": "Daniel confirms numbering changes completed. November 17 screenshot verifies 300, 310, 320, 340, 350 and 361; prior screenshots confirm 398, 399 and 500. Other assignments use the established registers and chat decisions. This is not an independent live-link or content-approval audit.",
@@ -424,7 +424,7 @@
     },
     {
       "code": "431",
-      "title": "Prepaid Expense and Deferral Process",
+      "title": "Prepaid Expense and Deferrals",
       "area": "R2R",
       "numbering_status": "Assigned",
       "note": "Current numbering; publication status tracked separately"
@@ -696,6 +696,11 @@
       "version": "2.4",
       "date": "2026-12-08",
       "change": "101 Capital Development and 102 Asset Leasing moved on the Training Hub to 901 and 902 ahead of archiving, recorded as historical mappings, so the General family 100-109 has no clash on the Hub (D-116)."
+    },
+    {
+      "version": "2.5",
+      "date": "2026-12-09",
+      "change": "431 renamed Prepaid Expense and Deferrals (was Prepaid Expense and Deferral Process), at the PG Admin's decision (D-122)."
     }
   ]
 }

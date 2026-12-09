@@ -6,7 +6,7 @@ Guide codes and file names for every Procedure Guide (PG) follow these standards
 
 | File | Role |
 |---|---|
-| [`PG_Numbering_Master_Register.json`](PG_Numbering_Master_Register.json) | **The authority.** The single allocation register for all six standards: families, assigned codes, withdrawn codes, historical mappings, the common rules and the Other series. Version 2.3. |
+| [`PG_Numbering_Master_Register.json`](PG_Numbering_Master_Register.json) | **The authority.** The single allocation register for all six standards: families, assigned codes, withdrawn codes, historical mappings, the common rules and the Other series. Version 2.5. |
 | [`CLAUDE-O2C_PG_Numbering_Standard_v2.1.docx`](CLAUDE-O2C_PG_Numbering_Standard_v2.1.docx) | O2C (200-series), the readable view of the register. Version 2.1 records 221 as withdrawn. The `CLAUDE-` prefix comes off when it is published (D-056). |
 | [`P2P_PG_Numbering_Standard_v2.0.docx`](P2P_PG_Numbering_Standard_v2.0.docx) | P2P (300-series, shared) |
 | [`Procurement_PG_Numbering_Standard_v2.0.docx`](Procurement_PG_Numbering_Standard_v2.0.docx) | Procurement (300-series, shared) |
@@ -26,6 +26,7 @@ The PG Admin is Daniel Moreira. The Word standards are views of the register: wh
 | 2.2 | 2026-11-17 | **The test series becomes the Other series** (O-NNNN) for documents that are not procedure guides; T-0001 becomes O-0001 (D-076). No Word standard changes. |
 | 2.3 | 2026-12-08 | **The General family 100-109 is recorded as planned** for high-level D365 guides (D-102). No code is allocated from it until the legacy fixed assets guides at 100 to 102 are retired and released. **Codes are proposed by [`tools/pg_number.py`](../../tools/pg_number.py)** and recorded as *Provisional* until the PG Admin confirms them (D-112). No Word standard changes. |
 | 2.4 | 2026-12-08 | **101 Capital Development and 102 Asset Leasing moved to 901 and 902** on the Training Hub ahead of archiving, and are recorded as historical mappings, so the General family 100-109 has no clash on the Hub (D-116). No Word standard changes. |
+| 2.5 | 2026-12-09 | **431 is renamed Prepaid Expense and Deferrals** (was *Prepaid Expense and Deferral Process*), at the PG Admin's decision (D-122). The R2R Word standard's 431 row changes to match. |
 
 ## Other series: O-NNNN
 
