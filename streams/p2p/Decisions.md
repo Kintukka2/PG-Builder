@@ -19,6 +19,7 @@ This file records the stream's context and the decisions made while building its
 ## 2. Context
 
 - **9 December 2026.** The PG Admin unblocked ADO 13416: the BPO's review changes can be made now, while the testing and config changes on the PTRS reports are still in progress. Code **330** was proposed by `tools/pg_number.py` in 330–339, AP Reconciliation and Close, because PTRS is periodic, statutory AP reporting, and the PG Admin confirmed it the same day (D-112).
+- **9 December 2026.** The PG owner removed the v1.0 *Vendor Master Data Sanity Check* (topic 0.1) from 330: it was the PG owner's own suggestion, not something the BPO asked for. Recorded in the guide's register (D4, G330-02).
 
 ## 3. Decisions log
 
