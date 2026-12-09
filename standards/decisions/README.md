@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-119; D-057 never used. The next ID is **D-120**. |
+| IDs | D-001 to D-120; D-057 never used. The next ID is **D-121**. |
 | PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -12,7 +12,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Status | Meaning | Count |
 |---|---|---|
-| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 52 |
+| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 53 |
 | **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 46 |
 | **Superseded** | Replaced by a later decision, named in *Goes to*. | 15 |
 | **Retired** | No longer applies. | 4 |
@@ -144,6 +144,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-117 | 2026-12-08 | The owner of the rules, template, registers and board is called the PG Admin (Daniel Moreira), to tell the role apart from a guide's PG owner | Rule | PG Admin, PG owners and taking over | PG-Rules v1.4 (7.4); CLAUDE.md, the commands, READMEs, tools and the board | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-118 | 2026-12-08 | The PG Generator plugin: untracked drafts in the template, built from the repository, promoted to a PG owner before review | Rule | Sharing; Starting a guide | `generator/`, `tools/build_generator.py`; CLAUDE.md | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-119 | 2026-12-09 | A third kind of nested table: If… \| Then… (Cases), for a step whose next move depends on what the user sees or on the case | Rule | Nested tables | PG-Rules 3.6 v1.5; pg_check accepts the If… \| Then… header | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
+| D-120 | 2026-12-09 | A Cases (If… \| Then…) nested table allows up to four short actions for each case | Rule | Nested tables | Amends D-119; PG-Rules 3.6 v1.6 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 
