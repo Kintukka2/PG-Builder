@@ -5,7 +5,7 @@ Who is involved in each stream's procedure guides: the business process owners (
 | Field | Value |
 |---|---|
 | Authority | [`PG_Stakeholder_Register.json`](PG_Stakeholder_Register.json). This page is its readable view; they change together. |
-| Version | 0.3 (2026-12-08): PG owners added (D-114) |
+| Version | 0.4 (2026-12-10): Taran Crowley-Sweet is a Reviewer and SME in P2P and R2R. 0.3 (2026-12-08): PG owners added (D-114) |
 | PG Admin | Daniel Moreira, as for the [numbering register](../numbering/README.md) |
 | Source | Copilot directory lookups (job titles as listed in Teams) and its stakeholder table of 2 December 2026, reviewed and curated by the PG Admin |
 
@@ -66,6 +66,7 @@ The people who build guides: the assignee on a card and on its ADO ticket, and t
 | Ken Lee | Finance Transformation Leader | Reviewer |
 | Lena Rulli | Accounts Payable Specialist | SME |
 | Robie Cochon | Accounting Transformation Manager | SME |
+| Taran Crowley-Sweet | Accounting Process & Simplification Leader | Reviewer; SME |
 
 ### Procurement: Procurement (340-389)
 
@@ -86,8 +87,8 @@ The people who build guides: the assignee on a card and on its ADO ticket, and t
 | Ken Lee | Finance Transformation Leader | Reviewer; SME |
 | Maria Florencia Ruiz | Group Accounting Transformation Lead | Reviewer; SME |
 | Robie Cochon | Accounting Transformation Manager | Reviewer; SME |
+| Taran Crowley-Sweet | Accounting Process & Simplification Leader | Reviewer; SME |
 | Norah Qi | Senior Financial Accountant | SME |
-| Taran Crowley-Sweet | Accounting Process & Simplification Leader | SME |
 | Wilson Yan | Functional Consultant | SME |
 | Zac Douglas | Graduate Accountant | SME |
 

@@ -1,6 +1,6 @@
 {
  "register": "PG stakeholder register",
- "version": "0.3",
+ "version": "0.4",
  "date": "2026-12-02",
  "owner": "Daniel Moreira",
  "decision": "D-108",
@@ -284,6 +284,16 @@
    "scope": "PG"
   },
   {
+   "stream": "P2P",
+   "series": "300-339, 398-399",
+   "person": "taran-crowley-sweet",
+   "types": [
+    "Reviewer",
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
    "stream": "Procurement",
    "series": "340-389",
    "person": "wayne-louys",
@@ -391,6 +401,7 @@
    "series": "400-469",
    "person": "taran-crowley-sweet",
    "types": [
+    "Reviewer",
     "SME"
    ],
    "scope": "PG"
@@ -838,6 +849,11 @@
    "version": "0.3",
    "date": "2026-12-08",
    "change": "PG owners added: Daniel Moreira, Ken Lee, Robie Cochon (D-114)."
+  },
+  {
+   "version": "0.4",
+   "date": "2026-12-10",
+   "change": "Taran Crowley-Sweet becomes a Reviewer and SME in P2P (he helps on PTRS and is copied on updates involving Ghada Boulos) and a Reviewer as well as SME in R2R (PG Admin, 10 December; 7 December sync)."
   }
  ]
 }
