@@ -5,7 +5,7 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | PG Admin | Daniel Moreira. Rules change only with the PG Admin's approval. |
-| Version | 1.7 (9 December 2026): master template release 2.1, with a Cases example (D-121). 1.6: a Cases table allows up to four short actions for each case (D-120). 1.5: a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
+| Version | 1.8 (10 December 2026): the reports rule covers Part 3 only; a report that drives a process step is a Part 2 procedure (D-125). 1.7 (9 December 2026): master template release 2.1, with a Cases example (D-121). 1.6: a Cases table allows up to four short actions for each case (D-120). 1.5: a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -37,7 +37,7 @@ Where this file and the authoring guide differ, this file governs.
 
 **2.3 Page breaks** (D-022, D-086, D-087, D-115). Part 1, Part 2 and Part 3 each start on a new page, and so does every topic and subtopic in Part 2: Heading 3, Heading 4 and PG Further Subdivision. A heading that directly follows its parent heading stays on that page. Set it while drafting, with **Page break before** on the heading's paragraph or a manual page break just before the heading. Either is fine: use a manual break where Page break before causes layout problems.
 
-**2.4 Part 3 Reports** (D-081, D-109). Part 3 is a quick-access summary that gets the user to each report. How and when the user runs a report is up to them, so the guide does not describe it.
+**2.4 Reports** (D-081, D-109, D-125). Part 3 is a quick-access summary that gets the user to each report the guide's work uses. How and when the user runs a report listed in Part 3 is up to them, so Part 3 does not describe it. When a process step is carried out by running a report, for example a month-end reconciliation report or a report the user reads to complete a match, running and reading that report is a task like any other: it is a topic in Part 2, with its own procedure, and Part 3 still lists the report.
 
 ## 3. Writing the guide
 
