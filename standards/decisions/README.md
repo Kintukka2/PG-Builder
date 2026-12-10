@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-122; D-057 never used. The next ID is **D-123**. |
+| IDs | D-001 to D-124; D-057 never used. The next ID is **D-125**. |
 | PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -147,6 +147,8 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-120 | 2026-12-09 | A Cases (If… \| Then…) nested table allows up to four short actions for each case | Rule | Nested tables | Amends D-119; PG-Rules 3.6 v1.6 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 | D-121 | 2026-12-09 | Master template release 2.1 and authoring guide 2.1: an example of the Cases (If… \| Then…) nested table | Rule | The master template | PG-Rules 2.2 v1.7; `templates/README.md` | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 | D-122 | 2026-12-09 | 431 is renamed Prepaid Expense and Deferrals (was Prepaid Expense and Deferral Process) | Record | — | Numbering register 2.5 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
+| D-123 | 2026-12-07 | O-0001 CW1 to D365 Migration need not take the PG format; processes for Maria's nine migration steps come first, owned by Ken Lee or Robie Cochon | Record | — | Round 1 on hold until the owner and format are decided | [Other](../../streams/other/Decisions.md#3-decisions-log) |
+| D-124 | 2026-12-07 | Feedback on published guides is collected on shared Word copies, validated by the core team and sent to the PG Builder as one ticket with the reviewed copy; the PG Admin is gatekeeper | Record | — | Piloted with the R2R team (Sarah); becomes a rule when the PG Admin confirms it | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 
