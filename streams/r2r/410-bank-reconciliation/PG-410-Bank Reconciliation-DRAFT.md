@@ -430,13 +430,17 @@ Obtain the bank transaction listing and closing balance, then create or reopen t
 
 #### 3.1 Obtain the Bank Statement
 
+**Off-System**: this step is completed outside the D365 system.
+
 ##### Procedure
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The account uses Simple reconciliation.<br>• Bank portal access is available. |
-| 1. Activity summary | • Download the transaction listing to CSV/Excel and obtain the bank closing balance as at the statement date.<br>• Retain the listing for comparison with D365. No bank transaction file is imported for this method.<br>• Handoff to D365: use the statement date and closing balance in 3.2, and compare each bank line with the posted D365 transactions. |
-| *STEP COMPLETE* (light blue) | Outcomes:<br>• The transaction listing and closing balance are ready for manual reconciliation. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The account uses Simple reconciliation.<br>• Bank portal access is available.<br>Responsibility:<br>• Bank Reconciler. |
+| 1. *Download* the **Transaction Listing**. | Download the bank transaction listing from the bank portal, in CSV or Excel format. |
+| 2. *Obtain* the **Closing Balance**. | Obtain the bank closing balance as at the statement date. |
+| 3. *Keep* the **Transaction Listing**. | Keep the listing to compare with the posted D365 transactions. No bank transaction file is imported for this method. |
+| *STEP COMPLETE* (light blue) | Outcomes:<br>• The transaction listing and closing balance are ready for manual reconciliation.<br>• In 3.2, use the statement date and closing balance, and compare each bank line with the posted D365 transactions.<br>• [Continue to 3.2 Clear Transactions and Reconcile the Account](#32-clear-transactions-and-reconcile-the-account) |
 
 #### 3.2 Clear Transactions and Reconcile the Account
 
