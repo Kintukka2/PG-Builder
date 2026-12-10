@@ -5,7 +5,7 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | PG Admin | Daniel Moreira. Rules change only with the PG Admin's approval. |
-| Version | 1.8 (10 December 2026): the reports rule covers Part 3 only; a report that drives a process step is a Part 2 procedure (D-125). 1.7 (9 December 2026): master template release 2.1, with a Cases example (D-121). 1.6: a Cases table allows up to four short actions for each case (D-120). 1.5: a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
+| Version | 1.9 (10 December 2026): off-system topics are written as procedures, with numbered steps, as master template release 2.2 shows (D-126). 1.8: the reports rule covers Part 3 only; a report that drives a process step is a Part 2 procedure (D-125). 1.7 (9 December 2026): master template release 2.1, with a Cases example (D-121). 1.6: a Cases table allows up to four short actions for each case (D-120). 1.5: a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -33,7 +33,7 @@ Where this file and the authoring guide differ, this file governs.
 
 **2.1 One task, one topic, one guide** (D-045). Each D365 task and its controls is one topic, or a subtopic, in a process-level guide. A task lives in one guide only; other guides link to it. The published version of a guide stays live until its next draft is signed off.
 
-**2.2 The master template** (D-013, D-121). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.1), completed according to the authoring guide. The template changes only as a numbered release the PG Admin approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
+**2.2 The master template** (D-013, D-121, D-126). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.2), completed according to the authoring guide. The template changes only as a numbered release the PG Admin approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
 
 **2.3 Page breaks** (D-022, D-086, D-087, D-115). Part 1, Part 2 and Part 3 each start on a new page, and so does every topic and subtopic in Part 2: Heading 3, Heading 4 and PG Further Subdivision. A heading that directly follows its parent heading stays on that page. Set it while drafting, with **Page break before** on the heading's paragraph or a manual page break just before the heading. Either is fine: use a manual break where Page break before causes layout problems.
 
@@ -82,6 +82,18 @@ Tables copy the concept table (dark blue header row), paragraphs use **PG Body T
 - A nested table never holds steps: actions in sequence are numbered steps. A Cases table holds up to four short actions for each case, one bullet each in nested-table-bullet; where a case needs more, they are numbered steps (or a subtopic) and **Then…** points to them. One level of nesting only.
 
 **3.7 Screenshots** (D-008, D-012, D-017, D-109). Use screenshots where they add context. Capture them in a screen check or screen share. A screenshot still to be captured is tracked in the screenshot register, not held in the guide. Sensitive data is raised by the SME or BPO while the guide's information is gathered.
+
+**3.8 Off-system topics** (D-126). A topic or subtopic carried out outside D365, for example in a bank portal, Excel or Outlook, is written as a procedure like any other topic, so the reader follows it the same way:
+
+- The Off-system callout, in the **PG Off-System Box** style, directly under the heading, naming the system or location where the sources give it.
+- A **Procedure** table: PROCESS START with **Pre-requisites** and **Responsibility**; one numbered action per row, with an *italic* verb and **bold** objects (3.1); then STEP COMPLETE, or PROCESS COMPLETE where the process ends there.
+- No summary in place of steps: an *Activity summary* row or a Step \| Description summary table becomes numbered steps.
+- A file, template or workbook the user opens is linked in the step that opens it, not in a separate box.
+- The closing row says what the next topic uses and, when the process continues, links to it (*Continue to* …, 3.4).
+- The D365 navigation pattern does not apply: the steps start in the external system. They go as far as the sources do (1.1): the steps the sources give, not a click-by-click account of a system the sources do not describe.
+- A single off-system action inside a D365 procedure stays one row, highlighted in light gray as the template shows.
+
+The template's *[Off-system activity]* topic shows the pattern, and the authoring guide's *Document work outside D365* explains it.
 
 ## 4. What a guide never says
 
@@ -196,6 +208,7 @@ One or two sentences on what the guide says or lacks. Then the specific decision
 - [ ] File named to 5.3; the last version history row matches the file's version and its description is a few words (5.5).
 - [ ] Bulleted lists in Bullet 1.2, navigation paths in Bullet-nav, numbered lists in Numbered list 1.1; no CW_Bullet 1 (3.3).
 - [ ] Nested tables in PG Nested Table, of the three kinds only (Fields, Options, Cases), with no steps inside and no vague values (3.6).
+- [ ] Off-system topics written as procedures: numbered steps, no Activity summary or summary section, no separate template box (3.8).
 - [ ] Every Part, and every topic and subtopic in Part 2, starts on a new page (Page break before or a manual break); Contents page numbers refreshed (2.3).
 - [ ] No registered person's name in reader-facing text (4.1).
 - [ ] No security role or user group named; the support route goes through the D365 issue form (4.2).

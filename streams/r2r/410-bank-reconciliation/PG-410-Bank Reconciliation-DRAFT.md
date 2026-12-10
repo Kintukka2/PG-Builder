@@ -201,7 +201,7 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The account uses TAS and the statement has arrived.<br>• TAS access is available for the relevant company. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The account uses TAS and the statement has arrived.<br>• TAS access is available for the relevant company.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Access* **D365**. | TAS is a global solution. That means that within D365, it can be accessed from any signed in entity. |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Process bank statements** page. | From the **Navigation Pane**, *select*:<br>Treasury Automation Suite › Periodic › Bank › Auto-created statements › Process bank statements |
@@ -221,8 +221,8 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The statement has passed 1.1.<br>• A proposed journal exists for the selected imported transaction.<br>• The user has the required journal access. |
-| 1. *OPTIONAL: Add* the **Journal batch number** column. | If the **Journal batch number** column is not shown in **Imported transactions**, add it:<br>• *Click* the **Vertical Ellipsis**<br>• *Click* **Insert column**<br>• *Select* **Journal batch number**<br>• *Click* **Update**. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The statement has passed 1.1.<br>• A proposed journal exists for the selected imported transaction.<br>• The user has the required journal access.<br>Responsibility:<br>• Bank Reconciler. |
+| 1. *OPTIONAL: Add* the **Journal batch number** column. | Check whether **Imported transactions** shows the **Journal batch number** column:<br>**If…**: ***Then…***<br>**The column is not shown.**: *Click* the **Vertical Ellipsis**. *Click* **Insert column**. *Select* **Journal batch number**. *Click* **Update**.<br>**The column is shown.**: Continue to step 2. |
 | 2. *Click* the **Journal Batch Number link**. | Scroll right in **Imported transactions** to the **Journal batch number** column, then click the link to open the proposed journal for the selected transaction. If no journal proposal exists, continue with [1.2.1 When no proposed journal exists](#121-when-no-proposed-journal-exists). |
 | 3. *Click* **Lines**. | Click Lines to view the proposed journal and journal lines. |
 | 4. *Review* every **Voucher**. | A proposed journal can hold a single voucher, or a batch of vouchers for different bank accounts in the same legal entity. In a batch, review every voucher. Do not post the journal until every voucher has been checked. |
@@ -259,13 +259,13 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The relevant imported bank transaction has been identified.<br>• No proposed journal exists for the transaction.<br>• The transaction does not require posting to a subledger. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The relevant imported bank transaction has been identified.<br>• No proposed journal exists for the transaction.<br>• The transaction does not require posting to a subledger.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Select* the **Imported Transaction**. | On the Process bank statements page, select the relevant bank statement transaction in Imported transactions. |
 | 2. *Open* **Transaction Reconciliation**. | In the Imported transactions section, select Transaction reconciliation. |
 | 3. *Select* **+New**. | Create a new journal using this option only where the transaction does not require posting to a subledger. |
 | 4. *Complete* and Post the **Journal**. | Enter, validate and post the journal as [402 Daily General Journal](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/402-Daily%20General%20Journal%20PG.pdf) describes. Posting does not match the journal to the bank transaction: the next step does that. |
-| 5. *Match* the **Posted Transaction**. | Return to the bank statement and follow section 1.3, Match Posted Transactions. |
-| *STEP COMPLETE* (light blue) | Outcomes:<br>• The required journal has been posted.<br>• The posted transaction has been matched to the bank statement using [topic 1.3](#13-match-posted-transactions). |
+| 5. *Match* the **Posted Transaction**. | Return to the bank statement and follow [1.3 Match Posted Transactions](#13-match-posted-transactions). |
+| *STEP COMPLETE* (light blue) | Outcomes:<br>• The required journal has been posted.<br>• The posted transaction has been matched to the bank statement using [1.3 Match Posted Transactions](#13-match-posted-transactions). |
 
 #### 1.3 Match Posted Transactions
 
@@ -273,7 +273,7 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The statement has passed 1.1.<br>• The manual journal or operational payment has already been posted.<br>• AR/AP breakdowns are available where needed. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The statement has passed 1.1.<br>• The manual journal or operational payment has already been posted.<br>• AR/AP breakdowns are available where needed.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Return* to **Process bank statements**. | Use the route and bank statement filters in 1.1. |
 | 2. *Identify* the **Posted Transactions** to match. | Use the manual journal, posted direct debit batch or vendor payment batch relevant to the statement item. |
 | 3. *Review* the **Supporting Breakdown**. | Use the AR spreadsheet for direct debits. For vendor batches, use AP EFT+ audit report in [5. Run and Review Bank Reconciliation Reports](#5-run-and-review-bank-reconciliation-reports) to identify the invoices in each batch. |
@@ -281,7 +281,7 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 | 5. *Click* **Transaction reconciliation**. | Open the matching window. |
 | 6. *Select* the matching **Posted Transaction** or **Batch**. | Select all entries needed to match the bank amount. Receipting books customer direct debits; AP books vendor payments, refunds and rejections. |
 | 7. *Compare* **Statement amount** with **Bank transaction sum**. | Check the selected entries fully represent the bank transaction. |
-| 8. *Confirm the* **Difference** is **0.00**. | Resolve any difference before posting the match. Use AP batch support to identify FX differences requiring a manual journal. |
+| 8. *Confirm* the **Difference** is **0.00**. | Resolve any difference before posting the match. Use AP batch support to identify FX differences requiring a manual journal. |
 | 9. *Click* **Post**. | Record the match. |
 | 10. *Confirm* the **Matching Result**. | Check that the transaction is matched. |
 | 11. *Repeat* the **Matching Process** for remaining items. | Continue until all relevant manual journals, direct debits and vendor payment batches are matched. |
@@ -293,7 +293,7 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• All relevant statement transactions are booked and matched.<br>• Unreconciled balance and unmatched count are zero. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• All relevant statement transactions are booked and matched.<br>• Unreconciled balance and unmatched count are zero.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Return* to **Process bank statements**. | Return to the required bank statement. |
 | 2. *Confirm* all **Statement Items** are matched. | Complete remaining journal or matching work first. |
 | 3. *Confirm* the **Unreconciled balance** is **0.00**. | Check the statement is ready to close. |
@@ -327,7 +327,7 @@ Prepare bank statements using the approved BAI2 Reconstructor, import and valida
 
 #### 2.1 Prepare the BAI2 File
 
-**Off-System**: this step is completed outside the D365 system.
+**Off-system**: this step is completed outside D365, in the bank portal and the BAI2 Reconstructor workbook.
 
 ##### Procedure
 
@@ -350,7 +350,7 @@ Prepare bank statements using the approved BAI2 Reconstructor, import and valida
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The BAI2 files are complete and account details have been checked.<br>• Multiple output files are packaged in a ZIP if required.<br>• The correct legal entity is selected. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The BAI2 files are complete and account details have been checked.<br>• Multiple output files are packaged in a ZIP if required.<br>• The correct legal entity is selected.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Bank statements** page. | From the **Navigation Pane**, *select*:<br>Cash and bank management › Bank statement reconciliation › Bank statements |
@@ -378,7 +378,7 @@ Prepare bank statements using the approved BAI2 Reconstructor, import and valida
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• Statements have passed 2.2.<br>• The relevant posted bank transactions are available.<br>• The account and month-end cutoff are identified. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• Statements have passed 2.2.<br>• The relevant posted bank transactions are available.<br>• The account and month-end cutoff are identified.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Bank reconciliation** page. | From the **Navigation Pane**, *select*:<br>Cash and bank management › Bank statement reconciliation › Bank reconciliation |
@@ -430,7 +430,7 @@ Obtain the bank transaction listing and closing balance, then create or reopen t
 
 #### 3.1 Obtain the Bank Statement
 
-**Off-System**: this step is completed outside the D365 system.
+**Off-system**: this step is completed outside D365, in the bank portal.
 
 ##### Procedure
 
@@ -448,7 +448,7 @@ Obtain the bank transaction listing and closing balance, then create or reopen t
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The CSV/Excel listing and closing balance have been downloaded.<br>• The statement date and bank account are identified.<br>• Operational postings and required manual journals are available. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The CSV/Excel listing and closing balance have been downloaded.<br>• The statement date and bank account are identified.<br>• Operational postings and required manual journals are available.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Bank accounts** page. | From the **Navigation Pane**, *select*:<br>Cash and bank management › Bank statement reconciliation › Bank accounts |
@@ -510,7 +510,7 @@ Remove incorrect TAS or Advanced matches, reverse completed reconciliations when
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The affected items are identified. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The affected items are identified.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Access* **D365**. | TAS is a global solution. That means that within D365, it can be accessed from any signed in entity. |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Process bank statements** page. | From the **Navigation Pane**, *select*:<br>Treasury Automation Suite › Periodic › Bank › Auto-created statements › Process bank statements |
@@ -533,7 +533,7 @@ Remove incorrect TAS or Advanced matches, reverse completed reconciliations when
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The incorrect match has been identified.<br>• The applicable period is open; the statement is available for correction. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The incorrect match has been identified.<br>• The applicable period is open; the statement is available for correction.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Access* **D365**. | TAS is a global solution. That means that within D365, it can be accessed from any signed in entity. |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Process bank statements** page. | From the **Navigation Pane**, *select*:<br>Treasury Automation Suite › Periodic › Bank › Auto-created statements › Process bank statements |
@@ -553,7 +553,7 @@ Remove incorrect TAS or Advanced matches, reverse completed reconciliations when
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The affected Advanced reconciliation is identified.<br>• The period is open and the worksheet is available for correction. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The affected Advanced reconciliation is identified.<br>• The period is open and the worksheet is available for correction.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Bank reconciliation** page. | From the **Navigation Pane**, *select*:<br>Cash and bank management › Bank statement reconciliation › Bank reconciliation |
@@ -562,7 +562,7 @@ Remove incorrect TAS or Advanced matches, reverse completed reconciliations when
 | 6. *Click* **Matched transactions**. | Display existing matches. |
 | 7. *Select* the **Matched Transaction**. | Choose the incorrect match. |
 | 8. *Click* **Unmatch**. | Remove the match. |
-| 9. *Review* the **Unmatched Transactions**. | Correct and rematch the entries using [topic 2.3](#23-match-and-complete-the-monthly-worksheet). |
+| 9. *Review* the **Unmatched Transactions**. | Correct and rematch the entries using [2.3 Match and Complete the Monthly Worksheet](#23-match-and-complete-the-monthly-worksheet). |
 | *PROCESS COMPLETE* (light green) | Outcomes:<br>• The incorrect Advanced match is removed. |
 
 #### 4.4 Reverse a Reconciliation
@@ -573,7 +573,7 @@ Remove incorrect TAS or Advanced matches, reverse completed reconciliations when
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The TAS statement is reconciled.<br>• The subledger is open and month-end close has not been finalized. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The TAS statement is reconciled.<br>• The subledger is open and month-end close has not been finalized.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Access* **D365**. | TAS is a global solution. That means that within D365, it can be accessed from any signed in entity. |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Process bank statements** page. | From the **Navigation Pane**, *select*:<br>Treasury Automation Suite › Periodic › Bank › Auto-created statements › Process bank statements |
@@ -592,7 +592,7 @@ Remove incorrect TAS or Advanced matches, reverse completed reconciliations when
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The Advanced reconciliation is complete.<br>• The period remains open. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The Advanced reconciliation is complete.<br>• The period remains open.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Bank reconciliation** page. | From the **Navigation Pane**, *select*:<br>Cash and bank management › Bank statement reconciliation › Bank reconciliation |
@@ -609,7 +609,7 @@ Remove incorrect TAS or Advanced matches, reverse completed reconciliations when
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• An imported duplicate has been confirmed.<br>• The duplicate statement has Open status. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• An imported duplicate has been confirmed.<br>• The duplicate statement has Open status.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Bank statements** page. | From the **Navigation Pane**, *select*:<br>Cash and bank management › Bank statement reconciliation › Bank statements |
@@ -677,8 +677,7 @@ Run bank reconciliation reports to support vendor-payment matching, weekly monit
 | 6. *Review* the **Bank-Currency Balances**. | For each bank account, check that **Ending balance**, **Calculated ending balance** and **Bank balance** agree. The amounts are in the account’s **Currency**. |
 | 7. *Review* the **Unreconciled Amounts**. | Check that **Statement trans not matched** and **Bank transactions not cleared on statement date** are zero. Both should be zero for month-end closing. |
 | 8. *Check* the **Difference**. | Check that **Calculated GL balance** agrees with **Bank balance**, and that **Difference** is zero. |
-| 9. *Compare* the **Accounting-Currency Balances**. | Compare the D365 bank-account balances in accounting currency with the corresponding general-ledger balances in the Trial balance. `[Steps 6 to 8 now name the page’s columns, from the PG owner's screen check, and the page shows each account in its own currency. For a foreign-currency account, where does the user read the balance in accounting currency for this step, and which Trial balance figure is it compared with? Or does step 8 replace this step? Please also confirm how steps 6 to 8 read the columns. Also at]` |
-| 10. *Investigate* any **Difference**. | Identify outstanding transactions or balance discrepancies requiring follow-up before month-end completion. |
+| 9. *Investigate* any **Difference**. | Identify outstanding transactions or balance discrepancies requiring follow-up before month-end completion. |
 | *PROCESS COMPLETE* (light green) | Outcomes:<br>• Reconciliation status has been reviewed for the selected entities and bank accounts.<br>• Outstanding transactions and balance discrepancies requiring follow-up have been identified. |
 
 #### 5.3 Run the TAS Bank Account Reconciliation Summary

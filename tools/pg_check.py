@@ -123,6 +123,33 @@ def checks(g, level):
     if missing: add('FAIL', 'Page breaks (2.3)', '%d headings without a page break: %s' % (len(missing), '; '.join(missing[:4])), 'Set Page break before on the heading.')
     else: add('PASS', 'Page breaks (2.3)', 'Every Part, topic and subtopic starts on a new page%s.' % (' (%d through a manual break, which is allowed, D-115)' % len(manual) if manual else ''))
 
+    # Off-system topics (3.8): written as procedures
+    sections, cur, part = [], None, 0
+    for el in g.body:
+        if el.tag == q('p'):
+            s, t = pstyle(el), text(el).strip()
+            if s == 'Heading2' and re.match(r'Part (\d)', t):
+                part = int(re.match(r'Part (\d)', t).group(1)); cur = None; continue
+            if part == 2 and s in ('Heading3', 'Heading4', 'PGFurtherSubdivision') and t:
+                cur = [t, []]; sections.append(cur); continue
+        if cur is not None: cur[1].append(el)
+    def cells(row): return [text(c).strip() for c in row.findall(q('tc'))]
+    off, off_bad = 0, []
+    for title, els in sections:
+        if not any(e.tag == q('p') and (pstyle(e) == 'PGOffSystemBox' or re.match(r'(?i)off-system\s*:', text(e).strip())) for e in els): continue
+        off += 1; why = []
+        h5 = [text(e).strip() for e in els if e.tag == q('p') and pstyle(e) == 'Heading5']
+        procs = [e for e in els if e.tag == q('tbl') and e.findall(q('tr')) and cells(e.findall(q('tr'))[0])[:2] == ['Action', 'Description']]
+        rows = [r for tb in procs for r in tb.findall(q('tr'))]
+        if any(cells(r)[:1] == ['Activity summary'] for r in rows): why.append('an Activity summary row')
+        if any(h in ('Summary', 'Task Overview') for h in h5): why.append('a summary section')
+        if any(e.tag == q('p') and text(e).strip().upper().startswith('TEMPLATE:') for e in els): why.append('a separate template box')
+        numbered = any(r.findall(q('tc')) and r.findall(q('tc'))[0].find('.//' + q('numPr')) is not None for r in rows)
+        if not numbered and 'Topic Overview' not in h5: why.append('no numbered steps')
+        if why: off_bad.append('%s (%s)' % (title[:45], ', '.join(why)))
+    if off_bad: add('FAIL', 'Off-system topics (3.8)', '%d of %d not written as procedures: %s' % (len(off_bad), off, '; '.join(off_bad[:3])), 'Procedure table: PROCESS START with Responsibility, numbered steps, the file linked in its step, STEP COMPLETE with Continue to.')
+    else: add('PASS', 'Off-system topics (3.8)', '%d off-system topic%s, each written as a procedure.' % (off, '' if off == 1 else 's') if off else 'No off-system topics.')
+
     # People's names (4.1)
     names = set()
     for f in ('stakeholders/PG_Stakeholder_Register.json',):

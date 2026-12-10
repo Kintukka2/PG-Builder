@@ -16,7 +16,7 @@ Run from the plugin root:
 python3 tools/pg_check.py "<guide>.docx"
 ```
 
-It checks the file name and version history, list styles, nested tables, page breaks, people's names, security roles and the support route, Favorites reminders, notes to the author and comments, template prompts, links to other guides and the Additional Resources links. In a Generator draft, three results are expected and are not problems: the code warning (a Generator draft is `TBC` until it is promoted), notes to the author, and review comments. Leave them out of the list of things to fix.
+It checks the file name and version history, list styles, nested tables, off-system topics, page breaks, people's names, security roles and the support route, Favorites reminders, notes to the author and comments, template prompts, links to other guides and the Additional Resources links. In a Generator draft, three results are expected and are not problems: the code warning (a Generator draft is `TBC` until it is promoted), notes to the author, and review comments. Leave them out of the list of things to fix.
 
 If Python 3 with `lxml` is not available, read the guide and check the same points by hand against rule 10 of `standards/rules/PG-Rules.md`.
 
