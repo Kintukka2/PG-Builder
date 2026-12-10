@@ -5,10 +5,10 @@
 | Guide (editable source) | [`CLAUDE-410-Bank Reconciliation PG v1.3.docx`](CLAUDE-410-Bank%20Reconciliation%20PG%20v1.3.docx) |
 | Markdown preview | [`PG-410-Bank Reconciliation-DRAFT.md`](PG-410-Bank%20Reconciliation-DRAFT.md) |
 | Ticket | ADO 10383 (reopened, In Progress) |
-| Status | **Working draft v1.3** (10 December 2026): Ken Lee's review comments and Robie Cochon's answers applied, rebuilt on master template 2.1. Round 1 (one question to Robie Cochon) is a draft on the board. Not sent for sign-off. |
+| Status | **Working draft v1.3** (10 December 2026): Ken Lee's review comments and Robie Cochon's answers applied, rebuilt on master template 2.1. No item is open: G410-01 closed by the PG owner (step 8 replaces the accounting-currency step), so round 1 was closed without being sent. Passes /final-check at final level. Not sent for sign-off. |
 | People | PG owner Daniel Moreira; BPO Sarah Ge; Joe Turner; approver Maria Ruiz (as on the card); reviewer Ken Lee; SME Robie Cochon |
 | Code | 410 |
-| Items | 1 item (`G410`): open and blocking, with one Word review comment ([Q01]). |
+| Items | 1 item (`G410`), closed. No item is open and the guide has no review comments. |
 | Last updated | 2026-12-10 |
 
 This file is the guide's question log (PG-Rules 6.1). Item IDs are stable and never reused, also after a merge. Each open item that still needs an answer has one Word review comment at the place it matters most, starting with its ID, or with its question number once asked (6.3, 8.6).
@@ -49,7 +49,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 | 156, 157 | 5.1, File number | Robie: the batch payment number is in the description. Written into the Fields table. |
 | 160, 161 | 5.1, filter area | Daniel added the **Records to include** > **Filter** step in v1.2 (checked in UAT). Comment removed. |
 | 164 | 5.1, *Investigate* any **Difference** | The reference is now a link to 402 Daily General Journal on the Training Hub. |
-| 168, 170 | 5.2, bank-currency and accounting-currency balances | Not answered by any source: item G410-01, asked as round 1 Q01. 168 is kept as the [Q01] comment; 170 removed (its step is listed in G410-01). |
+| 168, 170 | 5.2, bank-currency and accounting-currency balances | Not answered by any source: item G410-01, drafted as round 1 Q01. Closed 10 December by the PG owner: step 8 replaces the accounting-currency step, which is removed with the [Q01] comment (decision 12). |
 | 174 | 5.3, first step | TAS global wording, as in 1.1 (see below). |
 | 178 | 5.4 screenshot | Ken asks for similar screenshots for the TAS steps: in the [screenshot register](screenshots/410-Bank%20Reconciliation-Screenshots.md), to capture on a screen share (3.7). |
 
@@ -68,7 +68,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 | 9 | The roles matrix and Topic Overview links to 1.3 opened 1.2.1, and the 4.4.1 link opened 4.4; both now open their headings. The roles matrix and Part 3 name 5.3 as its heading does (*Run the TAS Bank Account Reconciliation Summary*). | 3.4. |
 | 10 | Template 2.1 rebuild: the template's styles and lists (Bullet 1.2, Bullet-nav without ">", PG Body Text, PROCESS START/END Body), automatic topic numbers, the three nested tables in PG Nested Table (Field \| What to do), About this guide from the template, the 15 Favorites notes removed (4.3), Cross-functional touchpoints as a Heading 5, typo *Note Description* in 1.1. | 2.2, 3.3, 3.6, 4.3. |
 | 11 | 2.1 *Prepare the BAI2 File* written as numbered steps, like an off-system 1.1 in the template (PG owner, 10 December): the Activity summary becomes eight steps (download, open the reconstructor, Bank Accounts, Transaction Data Drop, Run BaiGen, output details, generated files, ZIP), the reconstructor link moves from the TEMPLATE box into step 2, PROCESS START gains *Responsibility: Bank Reconciler* (roles matrix), and STEP COMPLETE gains the hand-off and *Continue to 2.2*. The PG owner added the Off-System box. 3.1 *Obtain the Bank Statement* the same way (PG owner): an Off-System box and three steps (download the listing, obtain the closing balance, keep the listing), *Responsibility: Bank Reconciler*, and the hand-off and *Continue to 3.2* in STEP COMPLETE. Wording from the Activity summaries; nothing new. Both boxes then take the template 2.2 wording and the PG Off-System Box style, naming the systems the steps already give: the bank portal and the BAI2 Reconstructor workbook in 2.1, the bank portal in 3.1 (D-126). | 1.1, 3.1, 3.4, 3.8. |
-| 12 | 5.2 steps 6 to 8 name the columns of the Bank/GL statement reconciliation page: **Ending balance**, **Calculated ending balance** and **Bank balance** agree in the account's **Currency** (6); **Statement trans not matched** and **Bank transactions not cleared on statement date** are zero (7); a new step 8, *Check* the **Difference**: **Calculated GL balance** agrees with **Bank balance** and **Difference** is zero. The accounting-currency comparison with the Trial balance becomes step 9 and keeps Q01. The PG owner recaptured the filter screenshot with **View** set to All. | PG owner's screen check on UAT, 10 December (1.3): View All, AUD and EUR accounts of 104A. Columns are in each account's currency: the EUR rows' statement balance equals Bank balance and Calculated GL balance. Q01 asks Robie to confirm the reading. |
+| 12 | 5.2 steps 6 to 8 name the columns of the Bank/GL statement reconciliation page: **Ending balance**, **Calculated ending balance** and **Bank balance** agree in the account's **Currency** (6); **Statement trans not matched** and **Bank transactions not cleared on statement date** are zero (7); a new step 8, *Check* the **Difference**: **Calculated GL balance** agrees with **Bank balance** and **Difference** is zero. The PG owner recaptured the filter screenshot with **View** set to All. Then the PG owner decided that step 8 replaces the accounting-currency comparison with the Trial balance (*Compare* the **Accounting-Currency Balances**), and removed that step and its [Q01] comment: *Investigate* any **Difference** is now step 9. | PG owner's screen check on UAT, 10 December (1.3): View All, AUD and EUR accounts of 104A. Columns are in each account's currency: the EUR rows' statement balance equals Bank balance and Calculated GL balance. PG owner's decision, 10 December: "step 8 replaces this step". |
 
 ---
 
@@ -78,7 +78,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 
 | ID | Item to confirm | Location | Priority | Route | Status |
 |---|---|---|---|---|---|
-| G410-01 | Partly answered by the PG owner's screen check (UAT, 10 December): steps 6 to 8 now name the page's columns, and the page shows each bank account in its own **Currency** (the EUR account's Ending balance, Bank balance and Calculated GL balance agree). Still open: for a foreign-currency account, where the user reads the balance in accounting currency for step 9, and which Trial balance figure it is compared with, or whether step 8 replaces step 9; and confirmation of how steps 6 to 8 read the columns (Ken Lee, comments 168 and 170). | Review comment [Q01] at Topic 5 > 5.2 > step 9 (*Compare* the **Accounting-Currency Balances**); also steps 6 to 8 | B | SME: round 1, Q01 (Robie Cochon) | Open: round 1 is a draft |
+| G410-01 | 5.2: how the user reads the Bank/GL statement reconciliation page's columns (steps 6 to 8, from the PG owner's UAT screen check: each bank account in its own **Currency**), and, for a foreign-currency account, where the balance in accounting currency is read for the Trial balance comparison, or whether step 8 replaces that step (Ken Lee, comments 168 and 170) | Topic 5 > 5.2 > steps 6 to 8 (the former step 9, *Compare* the **Accounting-Currency Balances**, is removed) | B | SME: round 1, Q01 (Robie Cochon), not sent | Closed 2026-12-10 by the PG owner's decision: step 8 (*Check* the **Difference**: **Calculated GL balance** agrees with **Bank balance**, and **Difference** is zero) replaces the accounting-currency step, which is removed with its comment. Steps 6 to 8 come from the PG owner's UAT screen check (decision 12). |
 
 ---
 
@@ -86,13 +86,13 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 
 Each round is kept on the [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf), opened from the card's questions link (8.1). This section lists each round's questions and the route of every open item not asked (8.6).
 
-### Round 1 (draft, 10 December 2026): Robie Cochon, ADO 10383
+### Round 1 (closed without being sent, 10 December 2026): Robie Cochon, ADO 10383
 
 | # | Question | Items |
 |---|---|---|
 | Q01 | 5.2 balance columns and accounting currency (Topic 5 > 5.2 > step 9; steps 6 to 8) | G410-01 |
 
-No other item is open. The TAS screenshots Ken asked for are in the screenshot register, not a question.
+Q01 was answered by the PG owner before the round went out (G410-01), so the round was closed and not sent. No item is open. The TAS screenshots Ken asked for are in the screenshot register, not a question.
 
 ---
 
@@ -103,4 +103,4 @@ No other item is open. The TAS screenshots Ken asked for are in the screenshot r
 | 1.0 | September 2026 | First version (published on the Training Hub). |
 | 1.1 | November 2026 | Review draft: Ken Lee's review comments and Robie Cochon's replies (stored in `sources/`). |
 | 1.2 | November 2026 | PG owner updates (Daniel Moreira, 25 November): about 24 of Ken's comments done, replies to the rest. |
-| 1.3 | 2026-12-10 | Ken's remaining comments and Robie's 30 November answers applied (section 2); rebuilt on master template 2.1; Contents refreshed. Register, preview and screenshot register started. Round 1 (Q01) drafted. PG owner edits (Off-System box in 2.1), and 2.1 and 3.1 written as numbered steps (decision 11); 5.2 steps 6 to 9 from the PG owner's screen check, Q01 narrowed (decision 12). Off-system boxes in 2.1 and 3.1 in the template 2.2 wording and style (D-126). |
+| 1.3 | 2026-12-10 | Ken's remaining comments and Robie's 30 November answers applied (section 2); rebuilt on master template 2.1; Contents refreshed. Register, preview and screenshot register started. Round 1 (Q01) drafted. PG owner edits (Off-System box in 2.1), and 2.1 and 3.1 written as numbered steps (decision 11); 5.2 steps 6 to 9 from the PG owner's screen check, Q01 narrowed (decision 12). Off-system boxes in 2.1 and 3.1 in the template 2.2 wording and style (D-126). PG owner's decision: step 8 replaces the 5.2 accounting-currency step, which is removed with the [Q01] comment; G410-01 closed, round 1 closed without being sent; no review comments left. |

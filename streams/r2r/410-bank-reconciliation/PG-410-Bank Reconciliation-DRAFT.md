@@ -677,8 +677,7 @@ Run bank reconciliation reports to support vendor-payment matching, weekly monit
 | 6. *Review* the **Bank-Currency Balances**. | For each bank account, check that **Ending balance**, **Calculated ending balance** and **Bank balance** agree. The amounts are in the account’s **Currency**. |
 | 7. *Review* the **Unreconciled Amounts**. | Check that **Statement trans not matched** and **Bank transactions not cleared on statement date** are zero. Both should be zero for month-end closing. |
 | 8. *Check* the **Difference**. | Check that **Calculated GL balance** agrees with **Bank balance**, and that **Difference** is zero. |
-| 9. *Compare* the **Accounting-Currency Balances**. | Compare the D365 bank-account balances in accounting currency with the corresponding general-ledger balances in the Trial balance. `[Steps 6 to 8 now name the page’s columns, from the PG owner's screen check, and the page shows each account in its own currency. For a foreign-currency account, where does the user read the balance in accounting currency for this step, and which Trial balance figure is it compared with? Or does step 8 replace this step? Please also confirm how steps 6 to 8 read the columns. Also at]` |
-| 10. *Investigate* any **Difference**. | Identify outstanding transactions or balance discrepancies requiring follow-up before month-end completion. |
+| 9. *Investigate* any **Difference**. | Identify outstanding transactions or balance discrepancies requiring follow-up before month-end completion. |
 | *PROCESS COMPLETE* (light green) | Outcomes:<br>• Reconciliation status has been reviewed for the selected entities and bank accounts.<br>• Outstanding transactions and balance discrepancies requiring follow-up have been identified. |
 
 #### 5.3 Run the TAS Bank Account Reconciliation Summary
