@@ -136,7 +136,7 @@ def checks(g, level):
     def cells(row): return [text(c).strip() for c in row.findall(q('tc'))]
     off, off_bad = 0, []
     for title, els in sections:
-        if not any(e.tag == q('p') and re.match(r'(?i)off-system\s*:', text(e).strip()) for e in els): continue
+        if not any(e.tag == q('p') and (pstyle(e) == 'PGOffSystemBox' or re.match(r'(?i)off-system\s*:', text(e).strip())) for e in els): continue
         off += 1; why = []
         h5 = [text(e).strip() for e in els if e.tag == q('p') and pstyle(e) == 'Heading5']
         procs = [e for e in els if e.tag == q('tbl') and e.findall(q('tr')) and cells(e.findall(q('tr'))[0])[:2] == ['Action', 'Description']]

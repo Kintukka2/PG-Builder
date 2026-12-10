@@ -327,7 +327,7 @@ Prepare bank statements using the approved BAI2 Reconstructor, import and valida
 
 #### 2.1 Prepare the BAI2 File
 
-**Off-System**: this step is completed outside the D365 system.
+**Off-system**: this step is completed outside D365, in the bank portal and the BAI2 Reconstructor workbook.
 
 ##### Procedure
 
@@ -430,7 +430,7 @@ Obtain the bank transaction listing and closing balance, then create or reopen t
 
 #### 3.1 Obtain the Bank Statement
 
-**Off-System**: this step is completed outside the D365 system.
+**Off-system**: this step is completed outside D365, in the bank portal.
 
 ##### Procedure
 
