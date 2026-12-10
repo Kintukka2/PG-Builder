@@ -327,17 +327,22 @@ Prepare bank statements using the approved BAI2 Reconstructor, import and valida
 
 #### 2.1 Prepare the BAI2 File
 
+**Off-System**: this step is completed outside the D365 system.
+
 ##### Procedure
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The account uses Advanced reconciliation.<br>• Bank portal access and the approved BAI2 Reconstructor are available. |
-| 1. Activity summary | • Download the bank statements and follow the File Instruction tab in BAI2 Reconstructor v1.11.6.<br>• Confirm Bank Accounts details. Populate Transaction Data Drop: HSBC data can be copied in the supplied format; data from other banks must be mapped to the required columns manually.<br>• Use Run BaiGen on Transaction Source. Confirm output location, company, bank, BSB/account number, opening balance and calculated closing balance before continuing.<br>• Review the generated files: one BAI2 file is produced per transaction date. For multiple files, prepare a ZIP containing the BAI2 files.<br>• Handoff to D365: use the completed BAI2 file or ZIP in 2.2. Do not upload the reconstructor workbook itself. |
-| *STEP COMPLETE* (light blue) | Outcomes:<br>• Complete BAI2 files are ready for D365 import. |
-
-**TEMPLATE:**
-
-[Download BAI2 Reconstructor v1.11.6 from the Training Hub](https://wisetechglobal.sharepoint.com/:x:/r/sites/Atlas/Training/D365%20Templates/BAI2%20Reconstructor%20File%20v1.11.6%20(self_cert).xlsm?d=waf4df3b23475480e8f4be0e238806dd3&csf=1&web=1&e=X3ValR)
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The account uses Advanced reconciliation.<br>• Bank portal access and the approved BAI2 Reconstructor are available.<br>Responsibility:<br>• Bank Reconciler. |
+| 1. *Download* the **Bank Statements**. | Download the bank statements for the account from the bank portal. |
+| 2. *Open* the **BAI2 Reconstructor**. | Open [BAI2 Reconstructor File v1.11.6 (self_cert).xlsm](https://wisetechglobal.sharepoint.com/:x:/r/sites/Atlas/Training/D365%20Templates/BAI2%20Reconstructor%20File%20v1.11.6%20(self_cert).xlsm?d=waf4df3b23475480e8f4be0e238806dd3&csf=1&web=1&e=X3ValR). Follow the **File Instruction** tab. |
+| 3. *Confirm* the **Bank Accounts** details. | Check that the **Bank Accounts** details are correct before you add the transaction data. |
+| 4. *Populate* the **Transaction Data Drop**. | HSBC data can be copied in the supplied format. Data from other banks must be mapped to the required columns manually. |
+| 5. *Click* **Run BaiGen**. | **Run BaiGen** is on **Transaction Source**. |
+| 6. *Confirm* the **Output Details**. | Check the output location, company, bank, BSB/account number, opening balance and calculated closing balance before continuing. |
+| 7. *Review* the **Generated Files**. | One BAI2 file is produced for each transaction date. |
+| 8. *Prepare* the **ZIP File**. | If more than one BAI2 file is produced, prepare a ZIP file that contains them. A single BAI2 file is imported on its own. |
+| *STEP COMPLETE* (light blue) | Outcomes:<br>• The BAI2 file, or the ZIP file, is ready to import in 2.2. Import the BAI2 file or ZIP file, not the reconstructor workbook.<br>• [Continue to 2.2 Import and Confirm Bank Statements](#22-import-and-confirm-bank-statements) |
 
 #### 2.2 Import and Confirm Bank Statements
 
