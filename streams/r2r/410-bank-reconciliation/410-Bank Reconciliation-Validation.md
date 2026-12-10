@@ -68,6 +68,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 | 9 | The roles matrix and Topic Overview links to 1.3 opened 1.2.1, and the 4.4.1 link opened 4.4; both now open their headings. The roles matrix and Part 3 name 5.3 as its heading does (*Run the TAS Bank Account Reconciliation Summary*). | 3.4. |
 | 10 | Template 2.1 rebuild: the template's styles and lists (Bullet 1.2, Bullet-nav without ">", PG Body Text, PROCESS START/END Body), automatic topic numbers, the three nested tables in PG Nested Table (Field \| What to do), About this guide from the template, the 15 Favorites notes removed (4.3), Cross-functional touchpoints as a Heading 5, typo *Note Description* in 1.1. | 2.2, 3.3, 3.6, 4.3. |
 | 11 | 2.1 *Prepare the BAI2 File* written as numbered steps, like an off-system 1.1 in the template (PG owner, 10 December): the Activity summary becomes eight steps (download, open the reconstructor, Bank Accounts, Transaction Data Drop, Run BaiGen, output details, generated files, ZIP), the reconstructor link moves from the TEMPLATE box into step 2, PROCESS START gains *Responsibility: Bank Reconciler* (roles matrix), and STEP COMPLETE gains the hand-off and *Continue to 2.2*. The PG owner added the Off-System box. 3.1 *Obtain the Bank Statement* the same way (PG owner): an Off-System box and three steps (download the listing, obtain the closing balance, keep the listing), *Responsibility: Bank Reconciler*, and the hand-off and *Continue to 3.2* in STEP COMPLETE. Wording from the Activity summaries; nothing new. | 1.1, 3.1, 3.4. |
+| 12 | 5.2 steps 6 to 8 name the columns of the Bank/GL statement reconciliation page: **Ending balance**, **Calculated ending balance** and **Bank balance** agree in the account's **Currency** (6); **Statement trans not matched** and **Bank transactions not cleared on statement date** are zero (7); a new step 8, *Check* the **Difference**: **Calculated GL balance** agrees with **Bank balance** and **Difference** is zero. The accounting-currency comparison with the Trial balance becomes step 9 and keeps Q01. The PG owner recaptured the filter screenshot with **View** set to All. | PG owner's screen check on UAT, 10 December (1.3): View All, AUD and EUR accounts of 104A. Columns are in each account's currency: the EUR rows' statement balance equals Bank balance and Calculated GL balance. Q01 asks Robie to confirm the reading. |
 
 ---
 
@@ -77,7 +78,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 
 | ID | Item to confirm | Location | Priority | Route | Status |
 |---|---|---|---|---|---|
-| G410-01 | Which fields on the Bank/GL statement reconciliation page the user reads for the bank-account balance in the account's currency and for the balance in accounting currency, and which Trial balance figure the accounting-currency balance is compared with (Ken Lee, comments 168 and 170). The 5.2 screenshot shows only the filters. | Review comment [Q01] at Topic 5 > 5.2 > step 6 (*Review* the **Bank-Currency Balances**); also step 8 (*Compare* the **Accounting-Currency Balances**) | B | SME: round 1, Q01 (Robie Cochon) | Open: round 1 is a draft |
+| G410-01 | Partly answered by the PG owner's screen check (UAT, 10 December): steps 6 to 8 now name the page's columns, and the page shows each bank account in its own **Currency** (the EUR account's Ending balance, Bank balance and Calculated GL balance agree). Still open: for a foreign-currency account, where the user reads the balance in accounting currency for step 9, and which Trial balance figure it is compared with, or whether step 8 replaces step 9; and confirmation of how steps 6 to 8 read the columns (Ken Lee, comments 168 and 170). | Review comment [Q01] at Topic 5 > 5.2 > step 9 (*Compare* the **Accounting-Currency Balances**); also steps 6 to 8 | B | SME: round 1, Q01 (Robie Cochon) | Open: round 1 is a draft |
 
 ---
 
@@ -89,7 +90,7 @@ Each round is kept on the [PG Builder Board](https://claude.ai/artifact/5GPzzPrE
 
 | # | Question | Items |
 |---|---|---|
-| Q01 | 5.2 balance fields (Topic 5 > 5.2 > step 6; step 8) | G410-01 |
+| Q01 | 5.2 balance columns and accounting currency (Topic 5 > 5.2 > step 9; steps 6 to 8) | G410-01 |
 
 No other item is open. The TAS screenshots Ken asked for are in the screenshot register, not a question.
 
@@ -102,4 +103,4 @@ No other item is open. The TAS screenshots Ken asked for are in the screenshot r
 | 1.0 | September 2026 | First version (published on the Training Hub). |
 | 1.1 | November 2026 | Review draft: Ken Lee's review comments and Robie Cochon's replies (stored in `sources/`). |
 | 1.2 | November 2026 | PG owner updates (Daniel Moreira, 25 November): about 24 of Ken's comments done, replies to the rest. |
-| 1.3 | 2026-12-10 | Ken's remaining comments and Robie's 30 November answers applied (section 2); rebuilt on master template 2.1; Contents refreshed. Register, preview and screenshot register started. Round 1 (Q01) drafted. PG owner edits (Off-System box in 2.1), and 2.1 and 3.1 written as numbered steps (decision 11). |
+| 1.3 | 2026-12-10 | Ken's remaining comments and Robie's 30 November answers applied (section 2); rebuilt on master template 2.1; Contents refreshed. Register, preview and screenshot register started. Round 1 (Q01) drafted. PG owner edits (Off-System box in 2.1), and 2.1 and 3.1 written as numbered steps (decision 11); 5.2 steps 6 to 9 from the PG owner's screen check, Q01 narrowed (decision 12). |
