@@ -22,7 +22,7 @@ Run:
 python3 tools/pg_check.py "<guide>.docx" --level <draft|final>
 ```
 
-It checks the file name and version history, list styles, nested tables, page breaks, people's names (against the stakeholder register), security roles and the support route, Favorites reminders, notes to the author, review comments, template prompts, links to other guides and the Additional Resources links.
+It checks the file name and version history, list styles, nested tables, off-system topics, page breaks, people's names (against the stakeholder register), security roles and the support route, Favorites reminders, notes to the author, review comments, template prompts, links to other guides and the Additional Resources links.
 
 ## 3. The judgement checks
 

@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-125; D-057 never used. The next ID is **D-126**. |
+| IDs | D-001 to D-126; D-057 never used. The next ID is **D-127**. |
 | PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -150,6 +150,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-123 | 2026-12-07 | O-0001 CW1 to D365 Migration need not take the PG format; processes for Maria's nine migration steps come first, owned by Ken Lee or Robie Cochon | Record | — | Round 1 on hold until the owner and format are decided | [Other](../../streams/other/Decisions.md#3-decisions-log) |
 | D-124 | 2026-12-07 | Feedback on published guides is collected on shared Word copies, validated by the core team and sent to the PG Builder as one ticket with the reviewed copy; the PG Admin is gatekeeper | Record | — | Trial with the R2R team (Sarah) from 10 December: review copies of 13 R2R guides in the Management Reporting folder; a rule once the PG Admin confirms it after the trial | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 | D-125 | 2026-12-10 | Reports: the "how and when to run it is up to the user" rule covers Part 3 only; a report that drives a process step is a Part 2 procedure | Rule | Part 3 Reports | PG-Rules 2.4 v1.8 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
+| D-126 | 2026-12-10 | Off-system topics are written as procedures: the Off-system callout, PROCESS START with Responsibility, numbered steps, the file linked in its step, and a closing row that hands off to the next topic | Rule | Off-system topics | PG-Rules 3.8 v1.9; `tools/pg_check.py` check; template release to follow | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 
