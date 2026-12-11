@@ -23,7 +23,7 @@ Each version that goes out for review keeps its number; when a round of answers 
 | 3.1 | 22 to 23 November 2026 | Maria Pabalan, with round 2 (ADO Task 16886, 23 November); Christopher Clarke and Ken Lee, for an early sign-off review (23 November, D-097) | Maria's round 1 answers applied (D-093), with the legacy 230 write-ins that waited for them. What changed is listed below. |
 | 3.2 | 27 November 2026 | Christopher Clarke (BPO) and Ken Lee, for sign-off, with Maria Pabalan; cc Mark Dunham and Robie Cochon (ADO Task 16886, 27 November) | Maria's round 2 answer applied (D-107). What changed is listed below. |
 | 3.3 | 11 December 2026 | Not sent yet: Maria Pabalan and Christopher Clarke (BPO) review it together on 14 December, in place of the v3.2 sign-off copy | Maria's step screenshots added. What changed is listed below. |
-| 3.4 | 11 December 2026 | Not sent yet: Maria Pabalan and Christopher Clarke (BPO) review it together on 14 December | v3.3 on master template 2.2 (PG Admin: a new version). What changed is listed below. |
+| 3.4 | 11 December 2026 | Maria Pabalan and Christopher Clarke (BPO), for their joint review the week of 14 December; cc Mark Dunham, Robie Cochon and Ken Lee (ADO 16886, 11 December, Daniel Moreira: `REVIEW COPY-230-Collections PG v3.4.docx`) | v3.3 on master template 2.2 (PG Admin: a new version). What changed is listed below. |
 
 ### What changed in v3.4
 
@@ -357,3 +357,4 @@ The answer was checked against the roles, prerequisites and reports it touches: 
 | 2026-12-11 | Brought onto master template 2.2 (PG Admin): template styles and lists, Bullet-nav paths, PG Nested Table, PG Off-System Box. Still v3.3. |
 | 2026-12-11 | **v3.4** (PG Admin): the master template 2.2 changes take their own version; file renamed, version history row *Master template 2.2 (draft)*. |
 | 2026-12-11 | v3.4: carried label items checked against Maria Pabalan's screenshots: 53 closed, `Aged Balances VG-12` and `Notes and Activities VG-04` narrowed (section 4.2); Descriptions take the screen labels; a name blanked in the 2.5 step 7 screenshot. Comments 61 → 8. |
+| 2026-12-11 | v3.4 review copy sent (Daniel Moreira, ADO 16886): to Maria Pabalan and Christopher Clarke for their review next week; cc Mark Dunham, Robie Cochon, Ken Lee. |
