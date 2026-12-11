@@ -2,7 +2,7 @@
 
 > **WORKING DRAFT. Not validated or approved.**
 >
-> This is a Markdown preview of the Word guide [`CLAUDE-220-Customer Payments PG v3.3.docx`](CLAUDE-220-Customer%20Payments%20PG%20v3.3.docx). It consolidates version 2.1 and 221 Customer Payment Corrections v0.1 (D-055). **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
+> This is a Markdown preview of the Word guide [`CLAUDE-220-Customer Payments PG v3.4.docx`](CLAUDE-220-Customer%20Payments%20PG%20v3.4.docx). It consolidates version 2.1 and 221 Customer Payment Corrections v0.1 (D-055). **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
 >
 > Markers such as `[G220-14]` or `[CPJ-14]` show the open items that have a review comment in the Word file: one per open blocking item, at the place it matters most (D-067). The register lists every item, the non-blocking ones included, and where each applies. Guide-level items and the index of carried items are in the [validation register](220-Customer-Payments-v3.0-Validation.md). Notes marked **ACTION: REVIEW REQUIREMENT**, and <mark>highlighted</mark> phrases, are internal notes to the author (yellow in the Word file); they are removed before publication (D-060). The markers are not part of the guide text.
 
@@ -19,6 +19,7 @@ The fixed template content is not repeated here: cover, Contents, *About this gu
 | 3.1 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME round 1 answers (draft) |
 | 3.2 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME round 2 answers (draft) |
 | 3.3 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME screenshots (draft) |
+| 3.4 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | Master template 2.2 (draft) |
 
 ---
 
