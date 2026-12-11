@@ -23,7 +23,7 @@ Each version that goes out for review keeps its number; when a round of answers 
 | 3.1 | 22 to 23 November 2026 | Maria Pabalan, with round 2 (ADO Task 16993, 23 November); Christopher Clarke and Ken Lee, for an early sign-off review (23 November, D-097) | Maria's round 1 answers applied (D-091). What changed is listed below. |
 | 3.2 | 25 November 2026 | Maria Pabalan (her copy of the review file, returned with her screenshots, received 11 December) | Maria's round 2 answers applied. What changed is listed below. |
 | 3.3 | 11 December 2026 | Not sent yet: Maria Pabalan and Christopher Clarke review the guides together on 14 December | Maria's step screenshots added, with the labels they show. What changed is listed below. |
-| 3.4 | 11 December 2026 | Not sent yet: Maria Pabalan and Christopher Clarke review it together on 14 December | v3.3 on master template 2.2 (PG Admin: a new version). What changed is listed below. |
+| 3.4 | 11 December 2026 | Maria Pabalan and Christopher Clarke (BPO), for their joint review the week of 14 December; cc Mark Dunham, Robie Cochon and Ken Lee (ADO 16993, 11 December, Daniel Moreira: `REVIEW COPY-220-Customer Payments PG v3.4.docx`) | v3.3 on master template 2.2 (PG Admin: a new version). What changed is listed below. |
 
 ### What changed in v3.4
 
@@ -396,3 +396,4 @@ The answers were checked against the roles, approvals and reports they touch. Th
 | 2026-12-11 | **v3.4** (PG Admin): the master template 2.2 changes take their own version; file renamed, version history row *Master template 2.2 (draft)*. |
 | 2026-12-11 | v3.4: the three two-field Fields tables split into steps (rule 3.6, PG owner): 2.2.1 step 5 into 5 and 6; topic 6 steps 5 and 8 into 5 and 6, and 9 and 10. 2.2.1 has 9 steps, topic 6 has 31. Screenshot register and board updated. |
 | 2026-12-11 | v3.4: label items checked against Maria Pabalan's screenshots: `G221-08`, `CPJ-01`, `CPJ-01 / CPJ-02`, `CPJ-06` (both), `TF-04`, `CPJ-13`, `PC-03` and `CPJ-16` closed, `CPJ-20` narrowed; the journal path in 3.3.1, 3.4.1 and 3.5.1 corrected to Accounts receivable > Payments > Customer payment journal. Comments 20 → 12. |
+| 2026-12-11 | v3.4 review copy sent (Daniel Moreira, ADO 16993): to Maria Pabalan and Christopher Clarke for their review next week; cc Mark Dunham, Robie Cochon, Ken Lee. |

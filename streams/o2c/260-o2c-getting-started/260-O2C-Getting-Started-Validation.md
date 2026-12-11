@@ -205,3 +205,4 @@ Maria Pabalan sent 56 step screenshots for the guide, with the PG owner's 27 Nov
 | 2026-12-11 | **v0.3**: the PG owner's 27 November copy becomes the master, with the rule items put back; Maria Pabalan's 56 step screenshots added (cropped); labels from them; `G260-06` to `G260-08` and 23 carried items closed; `G260-09` opened; 10 review comments. Contents refreshed. For the joint review by Maria Pabalan and Christopher Clarke on 14 December (section 6.2). |
 | 2026-12-11 | Brought onto master template 2.2 (PG Admin): template styles and lists. Still v0.3. |
 | 2026-12-11 | **v0.4** (PG Admin): the master template 2.2 change takes its own version; file renamed, version history row *Master template 2.2 (draft)*. |
+| 2026-12-11 | v0.4 review copy sent (Daniel Moreira, ADO 16994): to Maria Pabalan and Christopher Clarke for their review next week; cc Mark Dunham, Robie Cochon, Ken Lee. |
