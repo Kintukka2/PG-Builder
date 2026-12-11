@@ -2,11 +2,11 @@
 
 | Field | Value |
 |---|---|
-| Guide (editable source) | [`CLAUDE-260-O2C Getting Started PG v0.2.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v0.2.docx) |
+| Guide (editable source) | [`CLAUDE-260-O2C Getting Started PG v0.3.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v0.3.docx) |
 | Markdown preview | [`PG-260-O2C-Getting-Started-DRAFT.md`](PG-260-O2C-Getting-Started-DRAFT.md) |
-| Status | Working draft v0.2, **with Maria Pabalan for final approval**. The master copy is Daniel Moreira’s v0.2 of 12 November 2026, built from Maria Pabalan’s Word review of v0.1 (D-054; section 6) and made the master on 2026-11-18 (D-078; section 6.1). The repository copy adds to it: O2C End-user throughout, the topic bookmarks its links need, topic numbers in link text and the template step format (D-061), the note to the author for export limits (D-060), and one review comment per open blocking item (D-067). Code 260 is assigned in the PG numbering register v2.0 (D-070), and the BPO is recorded: Christopher Clarke (`G260-02` closed). It does not circulate beyond the project team until the BPO confirms its scope (D-048, `G260-01`). The PDF beside the Word file is out of date (D-064). |
-| Last updated | 2026-12-08 |
-| Items | 8 guide-level items (`G260`): 7 open (all blocking), 1 closed. **38 Word review comments** (D-067): 7 guide-level and 31 carried from the topic drafts; 25 removed (section 4.1). |
+| Status | Working draft v0.3 (11 December 2026). The master is now the PG owner's 27 November 2026 copy of v0.2 (Daniel Moreira), which came back inside Maria Pabalan's screenshot zip; it replaces the 12 November copy (PG owner, 11 December; section 6.2). The repository copy puts back what the PG Rules need: the ten topic bookmarks its links point to (again missing), topic numbers in link text (3.4), Responsibility in each PROCESS START (3.1), the Part 3 stub (2.4), the support route (4.2), a v0.3 draft row in place of *1.0 First published version*, and one review comment per open item (6.3). Maria Pabalan's 56 step screenshots are in each step's Description. Maria Pabalan and Christopher Clarke (BPO) review it together on 14 December. Code 260 is assigned (D-070); the BPO is Christopher Clarke. The PDF beside the Word file is out of date (D-064). |
+| Last updated | 2026-12-11 |
+| Items | 9 guide-level items (`G260`): 5 open (all blocking: `G260-01`, `G260-03`, `G260-04`, `G260-05`, `G260-09`), 4 closed. **10 Word review comments** (D-067): 5 guide-level and 5 carried from the topic drafts (section 4); 26 carried items closed by Maria Pabalan's screenshots on 11 December (section 6.2). |
 
 This file is the guide's **question log** (D-016). It holds the guide-level items, which are scoped to this guide and never renumbered. Review comments carried from the topic drafts keep their ID and draft name, for example *Legal Entities VG-01*, and their source register stays the record for them: an answer recorded there applies here (D-048). Each open item that affects the text is a Word review comment by "Validation register" (VR).
 
@@ -28,12 +28,12 @@ This file is the guide's **question log** (D-016). It holds the guide-level item
 | # | Decision | Reason |
 |---|---|---|
 | A1 | One task per topic: the two legal entity methods stay separate topics (1 and 2), as in the topic draft. Six topics since D-078; the repository build of 10 November had seven. | D-045; Legal Entities decision L1: each method is complete on its own. |
-| A2 | The role is **O2C End-user** throughout (v0.1 used *O2C user*), and the stream is Order to Cash (O2C). | The guide serves every O2C role. The drafts' Collections Officer label covers AR Collections only. The SME set the label in the review of 10 November 2026 (D-054; `G260-05`). |
+| A2 | **Superseded 2026-12-11 (PG owner, v0.3):** the role is **O2C user** throughout, as in the PG owner's 27 November copy (v0.2 used *O2C End-user*). The stream is Order to Cash (O2C). | The guide serves every O2C role. The drafts' Collections Officer label covers AR Collections only. The SME set the label in the review of 10 November 2026 (D-054; `G260-05`). |
 | A3 | Topic 3 *Add/Remove Pages to Favorites* gives the general steps for any page. The AR Collections page list is not in this guide. | General skills go in a Getting Started guide; role-specific content stays in the role's guide (suite plan, section 1). |
 | A4 | Personalized Views and Export to Excel point to 230 Collections Part 1 for the AR Collections columns and pages. | Same rule as A3. |
 | A5 | Part 3 says no reports apply. | A Getting Started guide has no process of its own to report on. |
 | A6 | Carried review comments keep their draft name and ID, for example *Legal Entities VG-01*. | Suite plan section 1: item IDs stay stable after a merge. |
-| A7 | **Superseded by D-078:** removing a page from Favorites is a second procedure inside topic 3 *Add/Remove Pages to Favorites*, as in Daniel Moreira’s v0.2, not a topic 7. | The master v0.2 (D-078). Topics 1 to 6 keep the numbers used in the SME review pack and in the 221 and 230 cross-references. |
+| A7 | **Superseded by D-078:** removing a page from Favorites is a second procedure inside topic 3 *Add/Remove Pages to Favorites*, as in Daniel Moreira’s v0.2, not a topic 7. | The master v0.2 (D-078). Topics 1 to 6 kept the numbers used in the SME review pack (since v0.3, *Update a Saved View* is 4.5 and *Export All Rows from a Grid* is topic 5) and in the 221 and 230 cross-references. |
 
 ---
 
@@ -48,30 +48,26 @@ This file is the guide's **question log** (D-016). It holds the guide-level item
 | G260-03 | Confirm the audience: all O2C roles now, or AR Collections first, with other streams added once they confirm the steps on their own pages. | Part 1 High-level process | B | Dec | Open |
 | G260-04 | Confirm the events that start these tasks. The SME review of 10 November 2026 kept one for the guide: initial set-up by a new O2C user. The topic drafts also gave work in another legal entity, a page that does not show the information needed, and grid data needed in Excel; each topic's own Initiation keeps its event. | Part 1 High-level process | B | SME | Open. SME edit applied in v0.2: Part 1 Initiation keeps the new-user set-up event only. |
 | G260-05 | Confirm the stream, process area and roles. The role label O2C End-user comes from the SME review of 10 November 2026. The topic drafts use Accounts Receivable, AR Collections and Collections Officer, which cover AR Collections only. | Part 1 Stream | B | SME | Open. SME edit applied in v0.2: role label O2C End-user. Stream and process area still to confirm. |
-| G260-06 | Confirm the general steps. The recording demonstrates them on four AR Collections pages (Favorites topic draft); that page list moves to 230 Collections Part 1. | Topic 3 Add/Remove Pages to Favorites | B | Test | Open |
-| G260-07 | Confirm the exact label and location of the option that sets a view as the default across all legal entities, and whether it is in the Save as dialog or the view selector. Added at the SME's request in the 10 November 2026 review (Personalized Views VG-14). | Topic 4.4 Save and Pin the View | B | Test | Open |
-| G260-08 | Test the steps to remove a page from Favorites. They were added at the SME's request in the 10 November 2026 review (Favorites VG-14, deferred until then) and are not demonstrated in the recording. Confirm that clicking a filled favorite star removes the favorite (Favorites VG-07). Since D-078 the steps are the second procedure in topic 3; its step 2 action reads *Confirm the page is listed* while its description removes the page, so confirm the action in the same test. | Topic 3, procedure *Remove a Page from Favorites* | B | Test | Open |
+| G260-06 | Confirm the general steps. The recording demonstrates them on four AR Collections pages (Favorites topic draft); that page list moves to 230 Collections Part 1. | Topic 3 Add/Remove Pages to Favorites | B | Test | **Closed 2026-12-11:** Maria Pabalan's step screenshots (December 2026) show each step of topic 3 in D365, on Credit and collections pages. |
+| G260-07 | Confirm the exact label and location of the option that sets a view as the default across all legal entities, and whether it is in the Save as dialog or the view selector. Added at the SME's request in the 10 November 2026 review (Personalized Views VG-14). | Topic 4.4 Save and Pin the View | B | Test | **Closed 2026-12-11:** Maria Pabalan's screenshots show it in the **Save view as** dialog: **Pin as default view** (Yes) and **Legal entity access** with All, Current only and Selected only. 4.4 steps 5 and 6 now use these labels, and step 5 no longer offers the current-entity scope that step 6 overrides. |
+| G260-08 | Test the steps to remove a page from Favorites. They were added at the SME's request in the 10 November 2026 review (Favorites VG-14, deferred until then) and are not demonstrated in the recording. Confirm that clicking a filled favorite star removes the favorite (Favorites VG-07). Since D-078 the steps are the second procedure in topic 3; its step 2 action reads *Confirm the page is listed* while its description removes the page, so confirm the action in the same test. | Topic 3, procedure *Remove a Page from Favorites* | B | Test | **Closed 2026-12-11:** Maria Pabalan's screenshots show the removal: in **Favourites**, click the filled star beside the page. The step's typo is fixed (*Find the page and click its selected star*). |
+| G260-09 | PG owner: say what the user changes in **Manage my views** at 4.5 step 5. The 27 November copy ends the description "…then click Manage my views, to"; v0.3 ends it at **Manage my views**. The location (the ellipses in the bottom-right corner of the view selector) is from Maria Pabalan's screenshot. | 4.5 Update a Saved View, step 5 | B | Owner | Open |
 
 ---
 
 ## 4. Review comments by section
 
-Every review comment in the master Word guide (D-078), in document order: one comment per open blocking item (D-067, D-073). IDs not starting `G260` are carried from the topic drafts.
+Every review comment in v0.3, in document order: one comment per open item (D-067). IDs not starting `G260` are carried from the topic drafts. The 27 November master came with no comments; these were added back on 11 December for the items still open.
 
 | Section | Items |
 |---|---|
-| Cover and version history | `G260-01` |
+| About this guide | `G260-01` |
 | Part 1 High-level process | `G260-03`, `G260-04`, `G260-05` |
+| Part 1 Process table (topic 2 row) | `Legal Entities VG-07` |
 | Part 1 Key concepts | `Export to Excel VG-06`, `Export to Excel VG-08` |
-| Topic 1 Switch Legal Entity with the Selector | `Legal Entities VG-01`, `Legal Entities VG-02`, `Legal Entities VG-04` |
-| Topic 2 Switch Legal Entity Using the Ledger Code | `Legal Entities VG-07`, `Legal Entities VG-05`, `Legal Entities VG-06` |
-| Topic 3 Add/Remove Pages to Favorites | `G260-06`, `Favorites VG-07`, `Favorites VG-02 / VG-06`, `Favorites VG-09 / VG-28`, `Favorites VG-13`, `G260-08` |
-| 4.1 Arrange the Columns | `Personalized Views VG-01`, `Personalized Views VG-03`, `Personalized Views VG-04`, `Personalized Views VG-05`, `Personalized Views VG-06` |
-| 4.2 Filter the List | `Personalized Views VG-07`, `Personalized Views VG-08` |
-| 4.3 Add a Footer Total | `Personalized Views VG-09`, `Personalized Views VG-10` |
-| 4.4 Save and Pin the View | `Personalized Views VG-11`, `Personalized Views VG-13`, `Personalized Views VG-14`, `G260-07`, `Personalized Views VG-15`, `Personalized Views VG-18 / VG-19` |
-| Topic 5 Update a Saved View | `Personalized Views VG-16`, `Personalized Views VG-17` |
-| Topic 6 Export All Rows from a Grid | `Export to Excel VG-02`, `Export to Excel VG-01`, `Export to Excel VG-03` |
+| Topic 3 Add/Remove Pages to Favorites, step 5 | `Favorites VG-09 / VG-28` (narrowed: the screen reads **Favourites**) |
+| 4.4 Save and Pin the View, PROCESS COMPLETE | `Personalized Views VG-18 / VG-19` |
+| 4.5 Update a Saved View, step 5 | `G260-09` |
 
 ### 4.1 Comments removed under D-067 (17 November 2026)
 
@@ -176,6 +172,18 @@ Daniel Moreira applied the same review in his own v0.2 of 12 November 2026, outs
 
 What the repository copy adds to it (D-078): **O2C End-user** in every role label (Daniel’s copy kept *O2C user* inside the topics; decision A2); the ten topic bookmarks its internal links point to, which were missing; topic numbers in the roles matrix and *Continue to* links, and the topic 3 title in the Process table (D-061); the italic verb and bold labels on the new steps in 4.3 and 4.4; the *Responsibility* label in the removal procedure as a label, not a bullet; three typos (a stray quote before **contains**, a space before **after**, "Find the and click"); the export-limits sentence as a note to the author (D-060); and the 39 review comments, one per open blocking item (D-067).
 
+### 6.2 v0.3: the 27 November master and Maria Pabalan's screenshots (11 December 2026)
+
+Maria Pabalan sent 56 step screenshots for the guide, with the PG owner's 27 November copy of v0.2 that she worked from (received 11 December through the PG owner). The PG owner chose that copy as the master, with the rule items put back (11 December). The file was renamed to v0.3 with every link updated (5.5).
+
+**What the 27 November copy changes from the 12 November master:** *Update a Saved View* becomes subtopic 4.5 and *Export All Rows from a Grid* becomes topic 5; *O2C user* is the role label (replacing decision A2's *O2C End-user*); 3 adds steps to remove a page from Favorites; 4.1 adds *Click Update* and removes a column with **Hide this column**; 4.3 opens the footer from the grid's ellipses and **Show footer**; 4.4 adds the view **Description**, **Legal entity access** and **Save**; 4.5 adds *Make high-level changes to the view*; Part 3 is removed; the version row reads *1.0 First published version*.
+
+**What v0.3 puts back or fixes:** the ten topic bookmarks (every internal link pointed at a missing bookmark); topic numbers in 23 link texts (3.4); Responsibility (*O2C user*) in the nine PROCESS START rows without it, and the *Responsibility:* label styled like *Pre-requisites:* in all ten; the Part 3 stub and its Contents line (2.4); topic 3 step 6 support route: the **BAU Support team** through the **D365 issue form** (4.2); a v0.3 row (*PG owner revision; SME screenshots (draft)*) in place of 1.0, since the guide is not published; *O2C user* in every role label; typos (*Find the page and click*, two quote marks in *Filter operators*); the 230 Collections link in 4.1 step 4 set to its Training Hub address (3.5).
+
+**From the screenshots (labels, 1.3):** 2 step 3 notes that the selector lists each legal entity's ledger code beside its business name; 4.1 step 3 *Right-click a column header and select* **Insert columns...**; 4.2 step 3 ends *Then click* **Apply**; 4.3 step 2 **Show footer**, headed **Total**; 4.4 step 2 **Save as...** opens **Save view as**, step 5 *Turn on* **Pin as default view**, step 6 *Set* **Legal entity access** *to* **All**; 4.5 step 5 the ellipses then **Manage my views** (`G260-09`); 5 step 6 **Download** in the **Export to Excel** pane. Screenshots are cropped to the part that matters, as for 220 and 230.
+
+**Closed by the screenshots:** `G260-06`, `G260-07`, `G260-08`; `Legal Entities VG-01`, `VG-02`, `VG-04`, `VG-05`, `VG-06`; `Favorites VG-07`, `VG-02 / VG-06`, `VG-13` (the list is alphabetical); `Personalized Views VG-01` (the guide stays general; the screenshots use Aged balances), `VG-03`, `VG-04`, `VG-05`, `VG-06`, `VG-07`, `VG-08`, `VG-09`, `VG-10`, `VG-11`, `VG-13`, `VG-14`, `VG-15`, `VG-16`, `VG-17`; `Export to Excel VG-01`, `VG-02`, `VG-03`. Still open: `G260-01`, `G260-03` to `G260-05` (for the review on 14 December), `G260-09` (new), `Legal Entities VG-07`, `Favorites VG-09 / VG-28`, `Personalized Views VG-18 / VG-19`, `Export to Excel VG-06`, `VG-08`.
+
 ---
 
 ## 7. Change log
@@ -192,3 +200,4 @@ What the repository copy adds to it (D-078): **O2C End-user** in every role labe
 | 2026-11-18 | `Favorites VG-16` and `Favorites VG-17` closed in the Favorites register (D-083): the guides do not name security roles, and a user who cannot see a module or page contacts the BAU Support team. Topic 3 step 6 now says so instead of pointing to the D365 issue form. The `VG-17` review comment is removed and the `VG-13 / VG-16` comment keeps `VG-13` only: 39 → 38 comments. Round 1 question 3 (a) and (b) are dropped. |
 | 2026-11-22 | Links to other guides (D-096): the three references to 230 Collections now link to its published file on the Training Hub. No content or item changes; the version stays v0.2. |
 | 2026-12-08 | Ken Lee reviewed v0.2 in ADO 16994: "this one is ok, pretty straightforward", and asked Christopher Clarke (BPO) whether he wants to review and sign off before it is published (cc Maria Pabalan). Waiting for Christopher Clarke. No content or item changes. |
+| 2026-12-11 | **v0.3**: the PG owner's 27 November copy becomes the master, with the rule items put back; Maria Pabalan's 56 step screenshots added (cropped); labels from them; `G260-06` to `G260-08` and 23 carried items closed; `G260-09` opened; 10 review comments. Contents refreshed. For the joint review by Maria Pabalan and Christopher Clarke on 14 December (section 6.2). |
