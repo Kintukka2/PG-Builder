@@ -2,7 +2,7 @@
 
 > **WORKING DRAFT. Not validated or approved.**
 >
-> This is a Markdown preview of the Word guide [`CLAUDE-230-Collections PG v3.2.docx`](CLAUDE-230-Collections%20PG%20v3.2.docx). It was assembled from the topic drafts named in its version history, under D-045 and D-046. **The Word file is the editable source.**
+> This is a Markdown preview of the Word guide [`CLAUDE-230-Collections PG v3.3.docx`](CLAUDE-230-Collections%20PG%20v3.3.docx). It was assembled from the topic drafts named in its version history, under D-045 and D-046. **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
 >
 > Markers such as `[G230-05]` or `[Aged Balances VG-03]` show the open items that have a review comment in the Word file: one per open blocking item, at the place it matters most (D-067). The register lists every item, the non-blocking ones included, and where each applies. Guide-level items and the index of carried items are in the [validation register](230-Collections-v3.0-Validation.md). Notes marked **ACTION: REVIEW REQUIREMENT**, and <mark>highlighted</mark> phrases, are internal notes to the author (yellow in the Word file); they are removed before publication (D-060). The markers are not part of the guide text.
 
@@ -20,6 +20,7 @@ The fixed template content is not repeated here: cover, Contents, *About this gu
 | 3.0 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | Template rebuild (draft) |
 | 3.1 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME round 1 answers (draft) |
 | 3.2 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME round 2 answer (draft) |
+| 3.3 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME screenshots (draft) |
 
 ---
 
@@ -1028,7 +1029,7 @@ Complete these steps to send the statement:
 | 3. *Select* the customer. `[Statement Distribution VG-02]` | Select the customer account the statement is for. |
 | 4. *Select* **Only open**. | Include only open transactions. |
 | 5. *Include* the company logo. | Select the option that includes the company logo. |
-| 6. *Check* the statement date. | The statement is dated today. Keep today's date, even if the customer asks for a month-end date. `[G230-15]` |
+| 6. *Check* the **To date**. | In the **Criteria** section, keep today's date in the **To date** field, even if the customer asks for a month-end date. |
 | 7. *Select* **Print management destination**. | Select this option. D365 sends the statement straight away to the customer's statement contacts: the email contacts with Purpose = Business (see Key concepts, *Customer Contact Integration*). |
 | 8. *Generate* the statement. `[Statement Distribution VG-07]` | Generate the statement. D365 sends it to the customer. |
 | *STEP COMPLETE* (light blue) | • The statement has been generated and sent.<br>• Continue to [6.2.2 Verify Statement Delivery](#622-verify-statement-delivery) |
