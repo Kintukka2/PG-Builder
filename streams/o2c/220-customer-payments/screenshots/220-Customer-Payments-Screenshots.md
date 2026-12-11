@@ -4,7 +4,7 @@ Screenshots for the guide (PG Rules 3.7, D-008, D-017). A screenshot goes into t
 
 ## Received
 
-Maria Pabalan's step screenshots: 286 images, sent in three zip files and received 11 December 2026 through the PG owner. Each image carries its step number, a caption and the topic, and is named `Step <n> - <action>.png` by topic folder. All are placed in v3.3, in the Description cell of their step.
+Maria Pabalan's step screenshots: 286 images, sent in three zip files and received 11 December 2026 through the PG owner. Each image carries its step number, a caption and the topic, and is named `Step <n> - <action>.png` by topic folder. All are placed in v3.3, in the Description cell of their step, cropped to the part that matters: the caption band comes off, the D365 bar stays, and each image ends a little below its lowest red box or arrow (PG owner, 11 December).
 
 | Topic | Images | Steps without one |
 |---|---|---|
@@ -38,3 +38,4 @@ Maria Pabalan's step screenshots: 286 images, sent in three zip files and receiv
 |---|---|
 | 2026-12-08 | Register started for the 2.4 screenshots Maria Pabalan will add in ADO 16993. |
 | 2026-12-11 | Maria Pabalan's 286 screenshots received for the whole guide and placed in v3.3. |
+| 2026-12-11 | Screenshots cropped to the part that matters (PG owner). |
