@@ -90,35 +90,37 @@ For 7.4, the Collections Officer requests the write-off by email to the Group Bi
 
 | **Tasks / Business Roles** | **Collections Officer** | **Group Billing and Credit Manager** |
 |---|---|---|
-| 1. Start the Collections Day | R |  |
-| 1.1 Open the Customer Credit and Collections Workspace | R |  |
-| 1.2 Locate Collection Work in the Workspace | R |  |
-| 2. Monitor Customers | R |  |
-| 2.1 Review Customers Overdue | R |  |
-| 2.2 Review Customer Aged Balances | R |  |
-| 2.3 Filter Aged Balances by Customer or Currency | R |  |
-| 2.4 Investigate a Customer Account | R |  |
-| 2.5 Review Customer Notes | R |  |
-| 2.6 Review All Customer Activities | R |  |
-| 2.7 Update Customer Details | R |  |
-| 2.8 Maintain Customer Direct Debit & eBanking Details | R |  |
+| 1. Start the Collections Day | R | - |
+| 1.1 Open the Customer Credit and Collections Workspace | R | - |
+| 1.2 Locate Collection Work in the Workspace | R | - |
+| 2. Monitor Customers | R | - |
+| 2.1 Review Customers Overdue | R | - |
+| 2.2 Review Customer Aged Balances | R | - |
+| 2.3 Filter Aged Balances by Customer or Currency | R | - |
+| 2.4 Investigate a Customer Account | R | - |
+| 2.5 Review Customer Notes | R | - |
+| 2.6 Review All Customer Activities | R | - |
+| 2.7 Update Customer Details | R | - |
+| 2.8 Maintain Customer Direct Debit & eBanking Details | R | - |
 | 3. Manage Customer Pools and Collection Agents | R | R |
-| 3.1 Create Customer Pools for Collections |  | R |
-| 3.2 Add a New Collections Agent |  | R |
-| 4. Contact the Customer | R |  |
-| 4.1 Check an Overdue Balance Before Contact | R |  |
-| 5. Record a Customer Collection Activity | R |  |
-| 6. Manage Customer Statements | R |  |
-| 6.1 Preview and Download a Customer Statement | R |  |
-| 6.2 Generate and Send a Customer Statement | R |  |
+| 3.1 Create Customer Pools for Collections | - | R |
+| 3.2 Add a New Collections Agent | - | R |
+| 4. Contact the Customer | R | - |
+| 4.1 Check an Overdue Balance Before Contact | R | - |
+| 5. Record a Customer Collection Activity | R | - |
+| 6. Manage Customer Statements | R | - |
+| 6.1 Preview and Download a Customer Statement | R | - |
+| 6.2 Generate and Send a Customer Statement | R | - |
 | 7. Resolve the Account | R | R |
-| 7.1 View and Download a Customer Invoice | R |  |
-| 7.2 Create and Send a Collection Letter | R |  |
-| 7.3 Change Customer Status | R |  |
+| 7.1 View and Download a Customer Invoice | R | - |
+| 7.2 Create and Send a Collection Letter | R | - |
+| 7.3 Change Customer Status | R | - |
 | 7.4 Write Off an Uncollectible Debt | R | R |
-| 8. Update and Close a Customer Activity | R |  |
+| 8. Update and Close a Customer Activity | R | - |
 
 *R = Responsible
+
+<br>
 
 ### Key concepts
 
@@ -348,7 +350,7 @@ The note must include:
 
 Do not attach documents to the activity. Supporting documents are kept in CW1, so the note must say enough to stand on its own.
 
-**Important:** Never record card numbers, bank account or BSB numbers, or other payment credentials, and no personal opinions about the customer.
+Important: Never record card numbers, bank account or BSB numbers, or other payment credentials, and no personal opinions about the customer.
 
 ##### Statements and destinations
 
@@ -414,8 +416,8 @@ This topic includes these steps:
 
 | **Step** | **Description** |
 |---|---|
-| 1.1 Open the Customer Credit and Collections Workspace | Open the workspace from the dashboard or the Navigation Pane. |
-| 1.2 Locate Collection Work in the Workspace | Find the workspace section needed for the task. |
+| 1.1 Open the Customer Credit and Collections Workspace | Check the legal entity, then open Workspaces in the Navigation Pane and select Customer credit and collections.<br>**Output**: the workspace is open. |
+| 1.2 Locate Collection Work in the Workspace | Locate Customers overdue, Payment journals not posted, Notes and Open payment journals, then open the section needed for the task.<br>**Output**: the workspace section for the task is open. |
 
 #### 1.1 Open the Customer Credit and Collections Workspace
 
@@ -498,14 +500,14 @@ This topic includes these steps:
 
 | **Step** | **Description** |
 |---|---|
-| 2.1 Review Customers Overdue | List customers with overdue balances and open an account to follow up. |
-| 2.2 Review Customer Aged Balances | Review customer balances by aging period. |
-| 2.3 Filter Aged Balances by Customer or Currency | Limit Aged balances to one customer or currency. |
-| 2.4 Investigate a Customer Account | Open the account and review its transactions and settlement history. |
-| 2.5 Review Customer Notes | Read the notes recorded for a customer. |
-| 2.6 Review All Customer Activities | Review previous collection activities for a customer. |
-| 2.7 Update Customer Details | Update customer contact details with 200 Customer Onboarding and Maintenance, section 3.4. |
-| 2.8 Maintain Customer Direct Debit & eBanking Details | See 240 Direct Debit and Credit Card Payments, topic 1. |
+| 2.1 Review Customers Overdue | Open Customers overdue from the Customer credit and collections workspace, select the aging period and sort by overdue amount, largest first.<br>**Output**: the overdue customers are listed, largest first. |
+| 2.2 Review Customer Aged Balances | Open Aged balances in the Credit and collections module, add the Currency column, filter out zero balances and sort from largest to smallest.<br>**Output**: the list shows non-zero balances, largest first, with each account’s currency. |
+| 2.3 Filter Aged Balances by Customer or Currency | Filter the prepared Aged balances list by customer account, currency or both.<br>**Output**: only the selected customers or currencies are listed. |
+| 2.4 Investigate a Customer Account | Open the customer account from All customers, review its open and closed transactions, and optionally check how a transaction was settled.<br>**Output**: you know what makes up the balance and can contact the customer. |
+| 2.5 Review Customer Notes | Open the Notes page, filter it to one customer account, optionally narrow by creator, date or note type, and read the notes.<br>**Output**: you have the customer’s collection history. |
+| 2.6 Review All Customer Activities | Open the customer account from All customers, open All activities, and filter the activities.<br>**Output**: you have reviewed the customer’s previous contact. |
+| 2.7 Update Customer Details | Update the customer’s contact details by following 200 Customer Onboarding and Maintenance, section 3.4. Name, address, VAT ID and country changes go to License Management.<br>**Output**: the customer’s contact details are updated. |
+| 2.8 Maintain Customer Direct Debit & eBanking Details | Maintain the customer’s direct debit and credit card details by following 240 Direct Debit and Credit Card Payments, topic 1.<br>**Output**: the customer’s direct debit details are maintained. |
 
 #### 2.1 Review Customers Overdue
 
@@ -560,7 +562,7 @@ Complete these steps to prepare the aged balances list:
 | *PROCESS START* | Pre-requisites:<br>• Access to D365 and to the **Credit and collections** module.<br>Responsibility:<br>• Collections Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **Aged balances** page. | From the **Navigation Pane**, *select*:<br>• **Credit and collections**<br>• **Collections**<br>• **Aged balances** |
+| 3. *Navigate* to the **Aged balances** page. | From the **Navigation Pane**, *select*:<br>• Credit and collections<br>• Collections<br>• Aged balances |
 | 4. *Click* **Insert columns**. `[Aged Balances VG-12]` | Right-click a column header and select **Insert columns...** to add the **Currency** column if the grid does not already show it. |
 | 5. *Select* the **Currency** column. | Select **Currency** in the list of columns. |
 | 6. *Confirm* the **Currency** column is displayed. | Check that each account now shows its currency. |
@@ -626,9 +628,9 @@ This topic includes these steps:
 
 | **Step** | **Description** |
 |---|---|
-| 2.4.1 Open the Customer Account | Open the customer account and check the balance and overdue amount. Output: the account is open. |
-| 2.4.2 Review Customer Transactions | Review open and closed transactions without currency revaluations. Output: you know what makes up the balance. |
-| 2.4.3 Review Settlement History | Optional. Review what a transaction was settled against. Output: you know how a payment or credit was applied. |
+| 2.4.1 Open the Customer Account | Open All customers under Credit and collections > Customers, find the customer and open the account, then check the Balance and, for the overdue amount, the Ageing periods.<br>**Output**: the customer account is open and you know its balance and overdue amount. |
+| 2.4.2 Review Customer Transactions | From the account's Customer tab, open Transactions, show open transactions without currency revaluations and review them; optionally show closed transactions too.<br>**Output**: you know what makes up the balance. |
+| 2.4.3 Review Settlement History | Optional. Highlight a transaction, click View settlements and review what it was settled against, the amounts and the settlement date.<br>**Output**: you know how a payment or credit was applied. |
 
 #### 2.4.1 Open the Customer Account
 
@@ -641,7 +643,7 @@ Complete these steps to open the customer account:
 | *PROCESS START* | Pre-requisites:<br>• Access to D365 and to the **Credit and collections** module.<br>• The customer account number or name.<br>Responsibility:<br>• Collections Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **All customers** page. | From the **Navigation Pane**, *select*:<br>• **Credit and collections**<br>• **Customers**<br>• **All customers** |
+| 3. *Navigate* to the **All customers** page. | From the **Navigation Pane**, *select*:<br>• Credit and collections<br>• Customers<br>• All customers |
 | 4. *Open* the customer account. | Find the customer in the **Filter** box, then click the **Account** link to open the account. |
 | 5. *Review* the account balance. | On the **Customer** tab, click **Balance** and check the customer's **Balance**. For the overdue amount, click **Ageing periods**. |
 | *STEP COMPLETE* | • The customer account is open.<br>• Continue to 2.4.2 Review Customer Transactions |
@@ -735,7 +737,7 @@ Complete these steps to review a customer's activities:
 | *PROCESS START* | Pre-requisites:<br>• Access to D365 and to the **Credit and collections** module.<br>• The customer account number.<br>Responsibility:<br>• Collections Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **All customers** page. | From the **Navigation Pane**, *select*:<br>• **Credit and collections**<br>• **Customers**<br>• **All customers** |
+| 3. *Navigate* to the **All customers** page. | From the **Navigation Pane**, *select*:<br>• Credit and collections<br>• Customers<br>• All customers |
 | 4. *Open* the customer account. | Find the customer in the **Filter** box, then click the **Account** link to open the account. |
 | 5. *Click* **All activities**. | On the action pane, click the ellipsis (**...**), then **General** > **Activities** > **All activities**, to open the activities recorded for the customer. |
 | 6. *Filter* the activities. | Optional. Filter the list to the activities you need. If you don't need to filter, go to step 7. |
@@ -751,7 +753,7 @@ Customer details are maintained in 200 Customer Onboarding and Maintenance, sect
 
 Collections Officers update a customer's contact details when the customer sends new ones, for example a new accounts payable (AP) contact or a new statement email address. Follow 200 Customer Onboarding and Maintenance, section 3.4.
 
-**Important:** Collections Officers do not change a customer's name, address, VAT ID or country in D365. Any change to these goes to License Management.
+Important: Collections Officers do not change a customer's name, address, VAT ID or country in D365. Any change to these goes to License Management.
 
 <br>
 
@@ -783,8 +785,8 @@ The **Customer Pool and Collection Agent Configurationtopic** includes these ste
 
 | **Step** | **Description** |
 |---|---|
-| 3.1 Create Customer Pools for Collections | Create a Customer Pool with a unique ID, description and pool type of Collections. Define the approved criteria, preview the included customers to validate membership, and save. |
-| 3.2 Add a New Collections Agent | Add the Worker to the Collections team, select the agent and assign one or more existing Customer Pools. Set a default pool where applicable and save the assignments. |
+| 3.1 Create Customer Pools for Collections | Check the legal entity, then open Customer pools under Credit and collections > Setup. Create a new pool with a unique ID, description and the Collections pool type, define the approved criteria, preview the included customers and save.<br>**Output**: the Customer Pool is created with the correct customers included. |
+| 3.2 Add a New Collections Agent | Open Collections agents under Credit and collections > Setup, create a new agent and add the worker to the Collections team. Then select the agent, add one or more Customer Pools, set the default pool where applicable and save.<br>**Output**: the Collections Agent is set up with its Customer Pools assigned. |
 
 <br>
 
@@ -799,7 +801,7 @@ Complete the steps below to Create Customer Pools for Collections.
 | *PROCESS START* | ***Pre-requisite:***<br>• *Customer grouping criteria (e.g., customer group, legal entity or financial dimensions) must be defined in line with approved business rules**.* |
 | 1. *Check* the **Entity**. | Confirm that you are signed into the correct legal entity. The entity name is shown in the top-right corner of the screen. |
 | 2. *Click* **Modules**. | From the navigation pane, *click* **Modules** to expand the list of available functional areas. |
-| 3. *Navigate* to **Customer Pools**. | • **Credit and collections**<br>• **Setup**<br>• **Customer pools** |
+| 3. *Navigate* to **Customer Pools**. | • Credit and collections<br>• Setup<br>• Customer pools |
 | 4. *Click* **New**. | Create a new **Customer PoolRecord**. |
 | 5. *Enter* the **Pool ID**. | In the **Pool ID** field, enter the unique code for the Customer Pool. |
 | 6. *Enter the* ***Pool Description.* | In the **Pool description** field, enter a clear description of the Customer Pool. |
@@ -825,13 +827,13 @@ Complete the steps below to Add a New Collections Agent.
 | *PROCESS START* | ***Pre-requisite:***<br>• *A* *customer pool must already be created before it can be assigned to a* *C**ollections* *A**gent.* |
 | 1. *Check* the **Entity**. | Confirm that you are signed into the correct legal entity. The entity name is shown in the top-right corner of the screen. |
 | 2. *Click* **Modules**. | From the navigation pane, *click* **Modules** to expand the list of available functional areas. |
-| 3. *Navigate* to the **Collections Agents** page. | • **Credit and collections**<br>• **Setup**<br>• **Collections agents** |
+| 3. *Navigate* to the **Collections Agents** page. | • Credit and collections<br>• Setup<br>• Collections agents |
 | 4. Click **New**. | Create a new **Collections Agent Record**. |
 | 5. *Add* the **Worker** to the Collections Team. | Scroll to **Team members**, search for and select the worker’s name, then click **Add**. |
 | 6. *Select* the **New Agent**. | Return to **Credit and collections > Setup > Collections agents** and select the newly added agent. |
-| 7. *Expand* the **Customer PoolsFastTab**. | Open the **Customer pools** section for the selected agent. |
+| 7. *Expand* the **Customer Pools FastTab**. | Open the **Customer pools** section for the selected agent. |
 | 8. *Click* **Add**. | Add a **New Customer Pool** assignment line. |
-| 9. *Select* the **PoolID**. | Select the **Pool ID** the agent will manage. |
+| 9. *Select* the **Pool ID**. | Select the **Pool ID** the agent will manage. |
 | 10. *Set* the **Default Pool**. | If applicable, set **Default pool = Yes** for the agent’s primary customer pool. |
 | 11. *Repeat* for additional pools. | If the agent manages multiple customer pools, repeat the pool assignment steps as required. |
 | 12. *Click* **Save**. | Save the **Collections Agent** and assigned **Customer Pools**. |
@@ -869,15 +871,13 @@ Customer contact may also occur:
 
 - As part of routine collection monitoring to ensure timely payment.
 
-<br>
-
 ##### Topic Overview
 
 This topic includes these steps:
 
 | **Step** | **Description** |
 |---|---|
-| 4.1 Check an Overdue Balance Before Contact | Confirm the overdue balance before contacting the customer. |
+| 4.1 Check an Overdue Balance Before Contact | In Customers overdue, select the customer and open the customer account. Review which transactions make up the overdue amount, check low-value balances for fees or overpayments, and confirm the balance is valid before contacting the customer.<br>**Output**: you have confirmed whether the overdue balance is valid before contact. |
 
 #### 4.1 Check an Overdue Balance Before Contact
 
@@ -932,7 +932,7 @@ Complete these steps to record a collection activity:
 | *PROCESS START* | Pre-requisites:<br>• Access to D365 and to the **Credit and collections** module.<br>• The details of the interaction.<br>Responsibility:<br>• Collections Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **Aged balances** page. | From the **Navigation Pane**, *select*:<br>• **Credit and collections**<br>• **Aged balances** |
+| 3. *Navigate* to the **Aged balances** page. | From the **Navigation Pane**, *select*:<br>• Credit and collections<br>• Aged balances |
 | 4. *Open* the customer's **Collections** page. | Click the customer's name to open their Collections page. |
 | 5. *Create* a new activity. | On the **Collections** page, use **Action**, **Appointment**, **Event** or **Task** to create a new activity for the customer. |
 | 6. *Select* the activity type. | Select the activity type that fits: Action, Appointment, Event or Task (see Key concepts, *Collection Activities*). Action is used for a call or email that has happened. |
@@ -964,8 +964,8 @@ This topic includes these steps:
 
 | **Step** | **Description** |
 |---|---|
-| 6.1 Preview and Download a Customer Statement | Generate the statement on screen and download it as a PDF. |
-| 6.2 Generate and Send a Customer Statement | Send the statement and verify delivery. |
+| 6.1 Preview and Download a Customer Statement | Generate the statement for a customer with Only open selected and Print management destination cleared, review it on screen, and optionally download it as a PDF.<br>**Output**: the statement is reviewed on screen and, if needed, saved as a PDF. |
+| 6.2 Generate and Send a Customer Statement | Generate the statement with Print management destination selected so D365 sends it, then check the delivery banner and record a note on the customer’s Collections page.<br>**Output**: the statement is sent to the customer and delivery is recorded. |
 
 #### 6.1 Preview and Download a Customer Statement
 
@@ -987,8 +987,8 @@ This topic includes these steps:
 
 | **Step** | **Description** |
 |---|---|
-| 6.1.1 Generate the Statement Preview | Set the statement options and generate it with Screen as the destination. Output: the statement is shown on screen. |
-| 6.1.2 Download the Statement as PDF | Optional. Download the statement as a PDF with a meaningful file name. Output: a PDF copy of the statement. |
+| 6.1.1 Generate the Statement Preview | Open Customer account statement, filter to the customer, select Only open and the company logo, clear Print management destination, set Screen as the destination and click OK.<br>**Output**: the statement is shown on screen. |
+| 6.1.2 Download the Statement as PDF | Optional. Click the Download icon on the on-screen statement, name the file so the customer and date can be identified, save it and check the PDF.<br>**Output**: a PDF copy of the statement is saved and has not been sent. |
 
 #### 6.1.1 Generate the Statement Preview
 
@@ -1000,7 +1000,7 @@ Complete these steps to generate the statement preview:
 |---|---|
 | *PROCESS START* | Pre-requisites:<br>• Access to D365 and to customer statements.<br>• The customer account number.<br>Responsibility:<br>• Collections Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
-| 2. *Open* the **Statements** page. | From the **Navigation Pane**, select:<br>• **Credit and collections**<br>• **Periodic tasks**<br>• **Customer account statement**<br>The **Statements** dialog opens. |
+| 2. *Open* the **Statements** page. | From the **Navigation Pane**, select:<br>• Credit and collections<br>• Periodic tasks<br>• Customer account statement<br>The **Statements** dialog opens. |
 | 3. *Select* the customer. | Under **Records to include**, click **Filter**. In the **Criteria** for **Customer account**, enter the customer account, then click **OK**. |
 | 4. *Select* **Only open**. | Include only open transactions. |
 | 5. *Include* the company logo. | Select the option that includes the company logo. |
@@ -1047,8 +1047,8 @@ This topic includes these steps:
 
 | **Step** | **Description** |
 |---|---|
-| 6.2.1 Send the Statement | Set the statement options and generate it with Print management destination. Output: the statement is sent. |
-| 6.2.2 Verify Statement Delivery | Check the banner that confirms the statement was sent, and record a note on the customer's Collections page. |
+| 6.2.1 Send the Statement | Open Customer account statement, filter to the customer, select Only open and the company logo, keep today’s date in the To date field, select Print management destination and click OK.<br>**Output**: the statement is generated and sent to the customer’s statement contacts. |
+| 6.2.2 Verify Statement Delivery | Check that the banner confirms the statement was sent to the right recipient, record the statement as a collection activity note, and fix the delivery if the banner shows a failure.<br>**Output**: delivery is confirmed and a note is recorded on the customer’s Collections page. |
 
 #### 6.2.1 Send the Statement
 
@@ -1060,7 +1060,7 @@ Complete these steps to send the statement:
 |---|---|
 | *PROCESS START* | Pre-requisites:<br>• Access to D365 and to customer statements.<br>• The customer account number.<br>• A customer has asked for a statement.<br>Responsibility:<br>• Collections Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
-| 2. *Open* the **Statements** page. | From the **Navigation Pane**, select:<br>• **Credit and collections**<br>• **Periodic tasks**<br>• **Customer account statement**<br>The **Statements** dialog opens. |
+| 2. *Open* the **Statements** page. | From the **Navigation Pane**, select:<br>• Credit and collections<br>• Periodic tasks<br>• Customer account statement<br>The **Statements** dialog opens. |
 | 3. *Select* the customer. | Under **Records to include**, click **Filter**. In the **Criteria** for **Customer account**, enter the customer account, then click **OK**. |
 | 4. *Select* **Only open**. | Include only open transactions. |
 | 5. *Include* the company logo. | Select the option that includes the company logo. |
@@ -1105,10 +1105,10 @@ This topic includes these steps:
 
 | **Step** | **Description** |
 |---|---|
-| 7.1 View and Download a Customer Invoice | Open an invoice copy and download it as a PDF. |
-| 7.2 Create and Send a Collection Letter | Generate and issue a formal collection letter. Only required if automation fails. |
-| 7.3 Change Customer Status | Update the customer's account status, or exclude the customer or a transaction from credit management. |
-| 7.4 Write Off an Uncollectible Debt | Initiate and process the write-off once management approval has been obtained. |
+| 7.1 View and Download a Customer Invoice | Highlight the invoice transaction, open its Original document in Print preview, and optionally download a PDF or resend a copy from the Tax invoice journal.<br>**Output**: the invoice is reviewed and, if needed, saved and sent to the customer. |
+| 7.2 Create and Send a Collection Letter | Only needed if automated processing fails. Create the collection letter for the customer, post it from Review and Process Collection Letters, print it with Use print management destination set to Yes, and send the PDF by Outlook.<br>**Output**: the collection letter is generated and issued to the customer. |
+| 7.3 Change Customer Status | Open the customer account, edit Account status and Account status reason, check the dependent fields and save, then record an activity and notify stakeholders. Optionally exclude the customer or a transaction from credit management.<br>**Output**: the customer’s account status is updated and recorded. |
+| 7.4 Write Off an Uncollectible Debt | After management approval, select the invoices on the customer’s Open transactions, enter the Write-off details, post and validate the write-off journal, record the activity, submit the journal for approval and notify stakeholders.<br>**Output**: the approved debt is written off and the journal is submitted for approval. |
 
 **Note:** Receipting Officers settle and unsettle customer accounts, transfer open or closed payments, and write off bank fees or small residuals, in 220 Customer Payments (topics 2.3, 3.1, 3.3 and 3.6). Ask the Receipting team when one of these is needed.
 
@@ -1132,9 +1132,9 @@ This topic includes these steps:
 
 | **Step** | **Description** |
 |---|---|
-| 7.1.1 Open the Invoice Preview | Highlight the invoice transaction and open the invoice in Print preview. Output: the invoice is shown on screen. |
-| 7.1.2 Download the Invoice as PDF | Optional. Download the invoice as a PDF with a meaningful file name. Output: a PDF copy of the invoice. |
-| 7.1.3 Resend the Invoice to the Customer | Optional. Send a copy of the invoice to the customer from the Tax invoice journal. Output: the invoice is sent to the customer. |
+| 7.1.1 Open the Invoice Preview | Open the customer’s Transactions, highlight the invoice, click Original document, select the invoice and click Print preview.<br>**Output**: the invoice is shown on screen. |
+| 7.1.2 Download the Invoice as PDF | Optional. Click the Download icon in the print preview, name the file so the customer and invoice can be identified, save it and check the PDF.<br>**Output**: a PDF copy of the invoice is saved. |
+| 7.1.3 Resend the Invoice to the Customer | Optional. Open the customer’s Tax invoice journal, select the invoice, click Document, select Send > Copy, check the Print management settings, click OK and record the contact.<br>**Output**: the invoice is sent to the customer and the contact is recorded. |
 
 #### 7.1.1 Open the Invoice Preview
 
@@ -1184,9 +1184,9 @@ Complete these steps to resend the invoice:
 | *PROCESS START* | Pre-requisites:<br>• The customer account and the invoice to resend.<br>Responsibility:<br>• Collections Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct Legal Entity (top-right). |
 | 2. *Click* **Modules**. | From the left-hand Navigation Pane, click Modules. |
-| 3. *Navigate* to the **All customers** page. | From the **Navigation Pane**, *select*:<br>• **Credit and collections**<br>• **All customers** |
+| 3. *Navigate* to the **All customers** page. | From the **Navigation Pane**, *select*:<br>• Credit and collections<br>• All customers |
 | 4. *Open* the customer account. | In the **Account** field, enter or search for the customer account, then click the **Account** link to open the customer record. |
-| 5. *Navigate* to the **Tax invoice journal** page. | On the Main Toolbar, select:<br>• **Invoice**<br>• **Journals**<br>• **Tax invoice journal** |
+| 5. *Navigate* to the **Tax invoice journal** page. | On the Main Toolbar, select:<br>• Invoice<br>• Journals<br>• Tax invoice journal |
 | 6. *Select* the tax invoice. | A list of the customer's tax invoice journals is displayed. Click the invoice to highlight the line. |
 | 7. *Click* **Document**. | On the Action Pane, click **Document** to open the invoice output options. |
 | 8. *Select* **Send** > **Copy**. | Select **Send** > **Copy** to prepare the invoice for delivery with the customer's print management settings. |
@@ -1203,13 +1203,13 @@ Complete the steps below to Create & Send Collection Letter:
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* | ***Pre-requisite:***<br>• *The customer must have overdue invoices requiring a* *collection letter* *and a valid recipient email address set to Purpose = Business. Manual processing is only required if automated collection letter processing fails.* |
+| *PROCESS START* | ***Pre-requisite:***<br>• *The customer must have overdue invoices requiring a collection letter and a valid recipient email address set to Purpose = Business. Manual processing is only required if automated collection letter processing fails.* |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **Create Collection Letter** page. | From the **Navigation Pane**, *select*:<br>• **Credit and Collections**<br>• **Collection Letter**<br>• **CreateCollectionLetter** |
+| 3. *Navigate* to the **Create Collection Letter** page. | From the **Navigation Pane**, *select*:<br>• Credit and Collections<br>• Collection Letter<br>• Create Collection Letter |
 | 4. *Populate* the **Create Collection Letter** form. | Enter the required fields:<br>Field<br>What to do<br>*Collection letter date*<br>*Enter the relevant date.*<br>*Use Posting Profile from*<br>*Ensure this field is set to ‘Account’*<br>*Posting Profile*<br>*Ensure this field is set to ‘DEF’*<br>*Customer account*<br>*Under Records to include, click the Filter (funnel) icon and select a specific Customer/s.* |
 | 5. *Click* **OK**. | The system will process and generate the collection letter. |
-| 6. *Navigate* to the **Review and Process Collection Letters** page. | From the **Navigation Pane**, *select*:<br>• **Modules**<br>• **Credit and Collections**<br>• **Collection Letter**<br>• **Review and Process Collection Letters** |
+| 6. *Navigate* to the **Review and Process Collection Letters** page. | From the **Navigation Pane**, *select*:<br>• Modules<br>• Credit and Collections<br>• Collection Letter<br>• Review and Process Collection Letters |
 | 7. *Select* the relevant **Collection Letter/s**. | *Click* the checkbox to the left for one or more collection letters. |
 | 8. *Click* **Post**. | This will open the **Post collection letter note** form. |
 | 9. *Click* **OK**. | This will post the collection letter. |
@@ -1232,7 +1232,7 @@ Complete the steps below to Change Customer Status:
 | *PROCESS START* | ***Pre-requisite:***<br>• *The customer account must exist in D365 F&O, and the required account status and reason for the change must be confirmed before updating the record.* |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **All Customers** page. | From the **Navigation Pane**, *select*:<br>• **Credit and Collections**<br>• **Customers**<br>• **All Customers** |
+| 3. *Navigate* to the **All Customers** page. | From the **Navigation Pane**, *select*:<br>• Credit and Collections<br>• Customers<br>• All Customers |
 | 4. *Select* the relevant **Customer**. | In the **Account** field, enter or search for the customer whose account status needs to be changed.<br>*Click* the **Account** hyperlink to open the customer record. |
 | 5. *Enable* **Edit** in the **Account Status** field. | Under the **Credit andcollections** FastTab, *hover* over the **Accountstatus** field. When the pencil (edit) icon appears, *click* the **Edit** icon to enable editing. |
 | 6. *Select* the new **Account Status**. | From the **Accountstatus** drop-down list, select the most relevant status based on the customer’s condition.<br>Typical options include:<br>• *Account on Hold* – used when further invoicing or delivery should be paused.<br>• *Collection Agency* – used when the debt has been referred to an external collection agency.<br>• *Legal Process* – used when legal action is underway. |
@@ -1244,7 +1244,7 @@ Complete the steps below to Change Customer Status:
 | 12. *Update* **Local systems** <br>(if applicable). | Where applicable, notify the operational or billing team to block the customer account in local systems, ensuring the hold is enforced consistently across platforms. |
 | 13. *Confirm* **Completion**. | Ensure the customer’s account now reflects the correct status and that relevant parties have acknowledged the change.<br>***Note:*** *ensure to document this in the Customer Activity record.* |
 | 14. *OPTIONAL:*<br>Add visibility to the customer list view. | On the **All customers** grid, right-*click* the column header and select Insert columns. Add:<br>• **Account status**,<br>• **Account status reason**, then<br>• *Click* **Update**.<br>These columns will display directly on the All Customers grid, allowing for quick visibility of customers on hold or in collection. |
-| 15. *OPTIONAL*<br>• *Exclude* **Customer from Credit Management** | If the customer should not be included in automated collection activities or Direct Debit processing, navigate to the Customer record.<br>From the Navigation pane, select:<br>• **Modules**<br>• **Credit and collections**<br>• **Customers**<br>• **Allcustomers** |
+| 15. *OPTIONAL*<br>• *Exclude* **Customer from Credit Management** | If the customer should not be included in automated collection activities or Direct Debit processing, navigate to the Customer record.<br>From the Navigation pane, select:<br>• Modules<br>• Credit and collections<br>• Customers<br>• All customers |
 | 16. *Search* for the **Customer**. | In the Customer account field, enter or search for the customer account requiring exclusion for collections processing.<br>*Click* the **accounthyperlink** to open the customer record |
 | 17. *Open* the **Credit andcollectionsfasttab***.* | *Scroll* down and *expand* the **Credit and collections** fasttab. |
 | 18. *Enable* **Exclude from Credit Management.** | In the Credit and collections fasttab, *click* the **Exclude from credit management** checkbox. |
@@ -1267,7 +1267,7 @@ Complete the steps below to Write-off Debt:
 | *PROCESS START* | ***Pre-requisites:***<br>*When all reasonable collection efforts have failed, send a Debt Write-off Request to the Group Billing & Credit Manager via Outlook email.* *Include:*<br>• *customer account,*<br>• *outstanding balance,*<br>• *collection history summary, and*<br>• *justification for the write-off.*<br>*The Group Billing & Credit Manager reviews the request and determines* *write-off* *eligibility**.* *If approved**,* *Group Billing & Credit Manager will complete the* *below steps**.* |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **AgedBalances** page. | From the **Navigation Pane**, *select*:<br>• **Credit and Collections**<br>• **Collections**<br>• **Aged balances** |
+| 3. *Navigate* to the **AgedBalances** page. | From the **Navigation Pane**, *select*:<br>• Credit and Collections<br>• Collections<br>• Aged balances |
 | 4. *Select* the relevant **Customer**. | In the **Account** field, enter or search for the customer account.<br>*Click* the **Account** hyperlink to open the customer record. |
 | 5. *Review* the **Outstanding Balance**. | Verify the **Overdue Transactions** to confirm the correct amount and ensure it aligns with the approved write-off value. |
 | 6. *Navigate* to **Open Transactions**. | From the customer record, *click* **Open** transactions to view the individual invoices or balances eligible for write-off. |
@@ -1320,9 +1320,9 @@ Complete the steps below to Update & Close Customer Activity:
 | *PROCESS START* | ***Pre-requisite:***<br>• *The customer account must exist in D365 F&O, and the required account status and reason for the change must be confirmed before updating the record.* |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **All Customers** page. | From the **Navigation Pane**, *select*:<br>• **Modules**<br>• **Credit and Collections**<br>• **Customers**<br>• **All Customers** |
+| 3. *Navigate* to the **All Customers** page. | From the **Navigation Pane**, *select*:<br>• Modules<br>• Credit and Collections<br>• Customers<br>• All Customers |
 | 4. *Select* the relevant **Customer**. | In the **Customer** account field, enter or search for the customer whose account status needs to be changed.<br>*Click* the **Account number** to open the customer record. |
-| 5. *Navigate* to **All Activities > Record Event.** | From the **Main Toolbar**, *select*:<br>• **General**<br>• **Activities**<br>• **Activities**<br>• **All Activities**<br>A list of customer activities will be displayed. |
+| 5. *Navigate* to **All Activities > Record Event.** | From the **Main Toolbar**, *select*:<br>• General<br>• Activities<br>• Activities<br>• All Activities<br>A list of customer activities will be displayed. |
 | 6. *Select* the relevant **Activity** from the list. | Identify and open the activity to be updated and closed. |
 | 7. *Populate* the **Resolution** section. | Enter the outcome or resolution details, such as payment received, collection letter sent, or debt written off. Ensure all notes are clear and concise. |
 | 8. *Click* **Set as complete**. | Mark the activity as complete to close it. The activity will move from an active to a closed status. |
@@ -1340,25 +1340,25 @@ This page contains various reports related to the **Credit Collectionsprocess**.
 
 | **Navigation** | **Description** |
 |---|---|
-| • ***Credit and Collections***<br>• ***Enquiries and reports***<br>• ***Customers***<br>• ***Customer**ageing**report*** | The Customer aging report displays the balances that are due from customers, sorted by date interval, or aging period. |
+| • *Credit and Collections*<br>• *Enquiries and reports*<br>• *Customers*<br>• *Customer ageing report* | The Customer aging report displays the balances that are due from customers, sorted by date interval, or aging period. |
 
 ##### Customer Report
 
 | **Navigation** | **Description** |
 |---|---|
-| • ***Credit and Collections***<br>• ***Enquiries and reports***<br>• ***Customers***<br>• ***Customer report*** | The customer report displays detailed insights on customer data such as contact information, purchasing history, and payment details. |
+| • *Credit and Collections*<br>• *Enquiries and reports*<br>• *Customers*<br>• *Customer report* | The customer report displays detailed insights on customer data such as contact information, purchasing history, and payment details. |
 
 ##### Customer Balance list
 
 | **Navigation** | **Description** |
 |---|---|
-| • ***Credit and Collections***<br>• ***Enquiries and reports***<br>• ***Customers***<br>• ***Customer balance list report*** | The customer balance list report displays side by side customer balances for the defined periods. This report helps you quickly analyses changes in accounts receivable. |
+| • *Credit and Collections*<br>• *Enquiries and reports*<br>• *Customers*<br>• *Customer balance list report* | The customer balance list report displays side by side customer balances for the defined periods. This report helps you quickly analyses changes in accounts receivable. |
 
 ##### Customer Account Statement
 
 | **Navigation** | **Description** |
 |---|---|
-| • ***Credit and Collections***<br>• ***Enquiries and reports***<br>• ***Customers***<br>• ***Customer account statement*** | The customer statement outlines a customer’s financial transactions over a certain period and highlights the current outstanding balance. |
+| • *Credit and Collections*<br>• *Enquiries and reports*<br>• *Customers*<br>• *Customer account statement* | The customer statement outlines a customer’s financial transactions over a certain period and highlights the current outstanding balance. |
 
 <br>
 

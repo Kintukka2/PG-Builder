@@ -29,6 +29,8 @@ Each version that goes out for review keeps its number; when a round of answers 
 
 Master template 2.2 (PG Admin, 11 December): the version goes up for it (PG Admin). The file was renamed to v3.4 with every link updated, and the version history has a 3.4 row (Maria Pabalan; Daniel Moreira; *Master template 2.2 (draft)*). The changes are the bullet *Master template 2.2* under v3.3 below.
 
+**Topic Overviews rewritten (PG Admin, 11 December; D-127, PG Rules 3.9).** The PG Admin rewrote the Topic Overview Descriptions in the review copy (`REVIEW COPY-230-Collections PG v3.4.docx`, edited 11 December): each says what the user does in the subtopic, in order, with the screen labels, then an **Output:** line; empty roles-matrix cells read "-". That copy becomes the master, with the 8 review comments put back where they were. Claude wrote 2.4.1 to 2.4.3 (the rows inside topic 2.4, not in the PG Admin's edit) in the same form from their steps. Still v3.4: the edit belongs to the copy sent for review. pg_check at draft level: 15 pass, 0 fail; Contents refreshed.
+
 **Label items checked against Maria Pabalan's screenshots (11 December; still v3.4: it had not gone out).** 53 carried items closed and two narrowed (section 4.2): the steps' Descriptions name the screen labels and locations, the 2.2 step 3, 2.4.1 step 3 and 2.6 step 3 paths gain their middle level, and the 6.1.1 and 6.2.1 Statements path becomes a Bullet-nav path; 2.4.2 step 2, 2.6 step 5, 5 step 5 and 5 step 11 take the screen's labels. A person's name blanked in the 2.5 step 7 screenshot (4.1). Review comments 61 → 8. Contents refreshed; pg_check at draft level: 14 pass, 0 fail.
 
 ### What changed in v3.3
@@ -358,3 +360,4 @@ The answer was checked against the roles, prerequisites and reports it touches: 
 | 2026-12-11 | **v3.4** (PG Admin): the master template 2.2 changes take their own version; file renamed, version history row *Master template 2.2 (draft)*. |
 | 2026-12-11 | v3.4: carried label items checked against Maria Pabalan's screenshots: 53 closed, `Aged Balances VG-12` and `Notes and Activities VG-04` narrowed (section 4.2); Descriptions take the screen labels; a name blanked in the 2.5 step 7 screenshot. Comments 61 → 8. |
 | 2026-12-11 | v3.4 review copy sent (Daniel Moreira, ADO 16886): to Maria Pabalan and Christopher Clarke for their review next week; cc Mark Dunham, Robie Cochon, Ken Lee. |
+| 2026-12-11 | v3.4: the PG Admin's Topic Overview rewrite (D-127) and roles-matrix dashes taken from the edited review copy, which becomes the master with the 8 review comments restored; 2.4.1 to 2.4.3 rewritten in the same form. |
