@@ -2,7 +2,7 @@
 
 > **WORKING DRAFT. Not validated or approved.**
 >
-> This is a Markdown preview of the Word guide [`CLAUDE-220-Customer Payments PG v3.2.docx`](CLAUDE-220-Customer%20Payments%20PG%20v3.2.docx). It consolidates version 2.1 and 221 Customer Payment Corrections v0.1 (D-055). **The Word file is the editable source.**
+> This is a Markdown preview of the Word guide [`CLAUDE-220-Customer Payments PG v3.3.docx`](CLAUDE-220-Customer%20Payments%20PG%20v3.3.docx). It consolidates version 2.1 and 221 Customer Payment Corrections v0.1 (D-055). **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
 >
 > Markers such as `[G220-14]` or `[CPJ-14]` show the open items that have a review comment in the Word file: one per open blocking item, at the place it matters most (D-067). The register lists every item, the non-blocking ones included, and where each applies. Guide-level items and the index of carried items are in the [validation register](220-Customer-Payments-v3.0-Validation.md). Notes marked **ACTION: REVIEW REQUIREMENT**, and <mark>highlighted</mark> phrases, are internal notes to the author (yellow in the Word file); they are removed before publication (D-060). The markers are not part of the guide text.
 
@@ -18,6 +18,7 @@ The fixed template content is not repeated here: cover, Contents, *About this gu
 | 3.0 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | Template rebuild; 221 merged (draft) |
 | 3.1 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME round 1 answers (draft) |
 | 3.2 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME round 2 answers (draft) |
+| 3.3 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME screenshots (draft) |
 
 ---
 
@@ -274,7 +275,7 @@ When the customer for a payment cannot be identified, the Receipting Officer tag
 | **Confirm the original entry** | Confirm the original overpayment voucher, and why the amount is being put back. |
 | **Use the original currency** | The currency must match the original transaction. |
 | **Describe the entry** | Use a clear description that includes the customer code, for example "Overpayment put back on customer account". |
-| **Leave unsupported fields blank** | Do not enter financial tags, an invoice number or a bank account. |
+| **Leave unsupported fields blank** | Do not enter **Financial tags**, a **Tax Invoice** or a **Bank account**. |
 | **Keep pre-populated dimensions** | Do not change the financial dimensions that fill in automatically. |
 | **Simulate before posting** | Run Simulate Posting and resolve every error before you post. |
 | **Record the restoration** | No sign-off is needed. Keep the evidence in CW1 and add a note on the customer's Collections page: the voucher, amount, currency, reason and where the evidence is. |
@@ -354,7 +355,7 @@ Use the method that fits where the payment is:
 |---|---|
 | [2.1 Settle Bank Statement Payments](#21-settle-bank-statement-payments) | The payment came in on the bank statement. This is the default method: TAS matches most payments automatically. Work the lines it could not match, Blue (customer identified, On Account) or Red (not identified), using the alternate name and the payment reference. Green and Yellow payments need no action. |
 | [2.2 Record and Settle a Manual Payment Journal](#22-record-and-settle-a-manual-payment-journal) | Only when the transaction was not pushed into Process customer settlements, or the payment was received into a bank account that is not connected to TAS. Record it in a customer payment journal and settle it before you post. |
-| [2.3 Settle Open Customer Transactions](#23-settle-open-customer-transactions) | The payment is already on the customer account but not settled, for example On Account, and you now know which invoices or credits it pays. Settle it from the customer's Transactions page (Settlements > Settle transactions). |
+| [2.3 Settle Open Customer Transactions](#23-settle-open-customer-transactions) | The payment is already on the customer account but not settled, for example On Account, and you now know which invoices or credits it pays. Settle it from the customer's Transactions page (Settlement > Settle transactions). |
 | [2.4 Paste Payment Lines into a Customer Payment Journal](#24-paste-payment-lines-into-a-customer-payment-journal) | Several receipts must be posted at once from the receipting spreadsheet: paste the payment lines into a customer payment journal in bulk instead of entering them one by one. Mainly used for entities whose bank account is held in another entity. |
 | [6. Process Direct Debit Customer Payments](#6-process-direct-debit-customer-payments) | The payment is a direct debit receipt. Direct debit receipts use their own journal name, DD-CPJL. |
 
@@ -425,7 +426,7 @@ Complete these steps to Access Customer Settlement:
 | 2. *Click* **Modules**. | From the left-hand navigation pane, *click* **Modules** to display the full list of available modules in Finance and Operations. |
 | 3. *Navigate* to the **Process Customer Settlements** page. | From the Navigation Pane, select:<br>• **Treasury** **Automation** **Suite** ><br>• **Periodic** ><br>• **Payment** **remit** **automation** ><br>• **Process** **customer** **settlements**<br>The Process customer settlements page is displayed. |
 | 4. *Apply* **Filters.** | Review or update the filter fields to refine the transactions displayed.;<br>***Field***<br>***Action***<br>*Settlement Status*<br>• *Click dropdown arrow to select All.*<br>*Link status*<br>• *Click dropdown arrow to select All.*<br>*Journal status*<br>• *Click dropdown arrow to select All.*<br>*Reconciled*<br>• *Click dropdown arrow to select All.*<br>*Company*<br>• *Click the dropdown arrow to select the required company.*<br>*Bank statement*<br>• *Click dropdown arrow to select the required bank statement.*<br>***Note****: If this field is left blank all transactions for all bank statements will be displayed in the Imported transactions list.*<br>*Bank account*<br>• *Click dropdown arrow to select the required bank account.* |
-| 5. *Click* **Apply filters.** | *Click* the **Apply filters** tab whenever the filters criteria are changed e.g. when selecting a different bank statement or bank account.<br>**5**<br>**5** |
+| 5. *Click* **Apply filter.** | *Click* the **Apply filter** tab whenever the filters criteria are changed e.g. when selecting a different bank statement or bank account.<br>**5**<br>**5** |
 | 6. *Review I***mported transactions.** | In the **Imported** **transactions** section, review the list of transactions displayed.<br>Each row represents a bank transaction imported from the bank statement. |
 | 7. *Review* **Key transaction** **details.** | For each transaction review:<br>• Customer account<br>• Statement account<br>• Statement date<br>• Note (Bank Narrative). |
 | 8. *Review* the **Match** **color**. | Locate the Match color column, which displays colored indicators (Blue, Red and Yellow) |
@@ -446,7 +447,7 @@ Complete these steps to Process Customer Settlement – Blue Status (On Account)
 | 2. *Review* the **Selected** **transaction.** | From [2.1.1 Access Customer Settlements](#211-access-customer-settlements), a transaction is already selected.<br>Review the newly selected transaction before proceeding. |
 | 3. *Confirm* the **Match** **status is Blue***.* | Check the **Match status** column for the selected transaction.<br>• If **Match** **status** is **Blue**, continue with this process.<br>• If **Match** **status** is **Red**, refer to [2.1.3 Process Customer Settlements – Red Status (Customer or Invoice Not Identified).](#213-process-customer-settlements--red-status-customer-or-invoice-not-identified)<br>• If **Match status** is **Green** or **Yellow**, no manual processing is required. |
 | 4. *Select* a **Blue** **transaction***.* | If the selected transaction is not **Blue**, *click* the transaction displaying **Blue** in the **Match** **status** column before continuing.<br>**4**<br>**4** |
-| 5. *Click* **Settlement transactions**. | On the **Action** Toolbar, *click* **Settle transactions**.<br>The **Customer** **settlement** **details** screen is displayed showing the **Header** and **Proposed settlement** sections.<br>**5**<br>**5** |
+| 5. *Click* **Settle transactions**. | On the **Action** Toolbar, *click* **Settle transactions**.<br>The **Customer** **settlement** **details** screen is displayed showing the **Header** and **Proposed settlement** sections.<br>**5**<br>**5** |
 | 6. *Review* **Header** **details**. | In the Header section, review:<br>• Statement amount<br>• Settlement amount<br>• Difference<br>The **Difference** represents the remaining amount to allocate and must equal **0.00** before posting. |
 | 7. *Review* **Bank** **narrative.** | *Scroll* to the **Note** section and review the narrative to understand payment details.<br>Use this information to confirm the customer and identify whether invoice allocation is possible. Look for:<br>• Customer name or trading name.<br>• Invoice numbers (may include formatting issues such as missing zeros, spaces or symbols).<br>• Payment references or remittance details.<br>• Indicators of multiple invoices or combined payments.<br>This step determines whether the payment can be matched to invoice(s) or should remain on account.<br>**7**<br>**7** |
 | 8. *Review* the **Proposed** **settlement** line. | In the **Proposed** **settlement** section, review the system generated settlement line.<br>For Blue status:<br>• The **Customer** **account** is populated<br>• The payment is typically recorded on Account (no invoice selected).<br>Blue transactions typically contain a proposed customer only with no invoice allocation initially applied.<br>**8**<br>**8** |
@@ -472,7 +473,7 @@ Complete these steps to Process Customer Settlement – Red Status (Customer or 
 | 3. *Confirm* **Match status is Red.** | Check the Match status column for the selected transaction.<br>• If the **Match** **color** is **Red**, continue with this process.<br>• If the **Match** **color** is **Blue**, refer to [2.1.2 Process Customer Settlements – Blue Status (Customer Identified, On Account)](#212-process-customer-settlements--blue-status-customer-identified-on-account)<br>• If Green or Yellow, no manual processing is required. |
 | 4. *Select* a **Red transaction.** | If the selected transaction is not **Red**, *click* a transaction displaying **Red** in the **Match status** column before continuing.<br>**4**<br>**4** |
 | 5. *Confirm* **No journal exists.** | *Scroll* to the **Voucher number** column and confirm it is blank, indicating no payment journal has been created.<br>**5**<br>**5** |
-| 6. *Click* **Settlement transactions**. | On the **Action** toolbar, *click* **Settle transactions**.<br>The Customer settlement details screen is displayed showing the **Header** section and **Proposed** **settlement** section.<br>**6**<br>**6** |
+| 6. *Click* **Settle transactions**. | On the **Action** toolbar, *click* **Settle transactions**.<br>The Customer settlement details screen is displayed showing the **Header** section and **Proposed** **settlement** section.<br>**6**<br>**6** |
 | 7. *Review* **Header** details**.** | At the top of the screen, *review* the **Header** values:<br>• Statement amount<br>• Settlement amount<br>• Difference.<br>Confirm the **Statement** **amount** reflects the **Bank** **transaction** **value** and the **Difference** represents the amount remaining to be allocated. This value must equal **0.00** before posting. |
 | 8. *Go* to **Note** section**.** | *Scroll* to and *expand* the **Note** section to review the Bank narrative.<br>**6**<br>**6** |
 | 9. *Review* the **Bank narrative.** | Review the full bank reference. Use this information to determine how the payment should be applied.<br>Look for:<br>• Customer name or trading name.<br>• Invoice numbers (may include formatting issues such as missing zeros, spaces or symbols).<br>• Payment references or remittance details.<br>• Indicators of multiple invoices or combined payments.<br>This step determines whether the payment can be matched to invoice(s) or should remain on account.<br>**7**<br>**7** |
@@ -612,7 +613,7 @@ Complete these steps to settle customer transactions:
 | 5. *Open* the customer's transactions. | On the Main Toolbar, *select*:<br>**Customer >**<br>**Transactions >**<br>**Transactions**<br>The **Customer transactions** page is displayed. |
 | 6. *Show* open transactions. | In the **Show** field, select **Open**. Only open transactions can be settled. |
 | 7. *Select* the payment. | Click the payment voucher to highlight it. |
-| 8. *Open* **Settle transactions**. `[G221-09]` | On the Main Toolbar, click **Settlements** and open **Settle transactions**. The page lists the open invoices and credits that can be settled. |
+| 8. *Open* **Settle transactions**. | On the Main Toolbar, click **Settlement > Settle transactions**. The page lists the open invoices and credits that can be settled. |
 | 9. *Mark* the invoices to settle. `[G221-10]` | In the **Mark** column, select each invoice or credit the payment pays.<br>**Note:** For a partial settlement, reduce the **Amount to settle** on the line. |
 | 10. *Confirm* the total settlement amount. | Check that the **Total settlement amount** at the bottom of the page is 0.00. If it is not, review the marked lines and amounts. |
 | 11. *Click* **Post**. | Click **Post**. The marked transactions are settled and no longer show when **Show** is **Open**. |
@@ -675,7 +676,6 @@ A payment settled on the wrong customer account is corrected in three steps: und
 
 A write-off posted in error is corrected by reversing the original write-off journal (WOJL), with the same steps as [3.2 Reverse a Customer Payment Journal](#32-reverse-a-customer-payment-journal); no approval is needed. Do not use [3.5 Restore an Overpayment Amount](#35-restore-an-overpayment-amount) or a new journal for it.
 
-> **ACTION: REVIEW REQUIREMENT.** Topics 3.3 to 3.5 and the journal controls in Part 1 come from AI-generated notes of the AR Training D365 Part 2 session and have not been checked against the recording. Topics 2.3, 3.1 and 3.6 come from the legacy 230 Collections PG (v2.3, sections 6.5, 6.6 and 6.8), which is about a year old, and have not been checked against current D365. Do not use these topics on live customer accounts until their blocking items are closed. `[G220-10]`
 
 ##### Responsibility
 
@@ -732,7 +732,7 @@ Complete these steps to undo a settlement:
 | 5. *Open* the customer's transactions. | On the Main Toolbar, *select*:<br>**Customer >**<br>**Transactions >**<br>**Transactions**<br>The **Customer transactions** page is displayed. |
 | 6. *Show* all transactions. | In the **Show** field, select **All**. Settled transactions are not shown when **Show** is **Open**. |
 | 7. *Click* the voucher. | Click the **Voucher** link of the payment, or of a settled invoice, that needs to be unsettled. The **Customer transaction** page is displayed. |
-| 8. *Open* **Undo settlement**. `[G221-12]` | On the Main Toolbar, click **Settlements > Undo settlement**. The **Undo settlement** page is displayed. |
+| 8. *Open* **Undo settlement**. | On the Main Toolbar, click **Settlement > Undo settlement**. The **Undo settlement** page is displayed. |
 | 9. *Mark* the lines to reverse. | In the **Mark** column, select the lines to unsettle, usually the payment and the invoices it was settled against. |
 | 10. *Click* **Reverse**. | Click **Reverse**. The settlement is removed, and the payment and the invoices return to open. |
 | 11. *Confirm* the transactions are open. | Set **Show** to **Open** and check that the payment and the invoices are listed. Settle them correctly with [2.3 Settle Open Customer Transactions](#23-settle-open-customer-transactions). |
@@ -810,13 +810,13 @@ Complete these steps to create the journal and enter the source line:
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Customer payment journal** page. `[CPJ-01]` | From the **Navigation Pane**, *select*:<br>**Credit and collections >**<br>**Customer payment journal** |
 | 4. *Create* a new journal. `[CPJ-01 / CPJ-02]` | Start a new CPJL journal. |
-| 5. *Enter* the journal description. `[CPJ-03]` | Describe the transfer clearly and include the customer codes, for example "Transfer funds from customer A to customer B". |
+| 5. *Enter* the journal description. | Describe the transfer clearly and include the customer codes, for example "Transfer funds from customer A to customer B". |
 | 6. *Open* the journal lines. | Open the lines of the new journal. |
 | 7. *Enter* the transaction date. `[CPJ-05]` | The current date is the default. A wrong-account correction may use the original customer payment date when appropriate. |
 | 8. *Select* the source customer account. | Select the customer account the funds are being removed from. The customer name fills in automatically. |
 | 9. *Enter* the amount as a debit. `[CPJ-06]` | Enter the amount being removed from the source customer as a debit, in the currency of the original payment. |
 | 10. *Enter* the line description. | Use the same clear transfer description, so the transaction can be identified in the customer's history. |
-| 11. *Select* **Ledger** as the **Offset account type**. `[CPJ-08]` | Set the offset account type to **Ledger**. |
+| 11. *Select* **Ledger** as the **Offset account type**. | Set the offset account type to **Ledger**. |
 | 12. *Select* the bank-to-bank transfer clearing account. | Select the clearing account used for transfers between customer accounts: **100949 Bank to bank transfer clearing**. |
 | 13. *Complete* the line. | Tab through every field in the line before you start the next one, so that fields such as the voucher fill in correctly. |
 | *STEP COMPLETE* (light blue) | • The source line is complete.<br>• Continue to [3.3.2 Enter the Destination Line](#332-enter-the-destination-line) |
@@ -849,7 +849,7 @@ Complete these steps to validate and post the journal:
 |---|---|
 | *PROCESS START* (light blue) | Pre-requisites:<br>• Both lines are complete (see [3.3.2 Enter the Destination Line](#332-enter-the-destination-line)).<br>Responsibility:<br>• Receipting Officer |
 | 1. *Check* the journal balances. `[CPJ-13]` | Confirm that total debits equal total credits, and that the currency and date are correct. |
-| 2. *Run* **Simulate Posting**. `[CPJ-14]` | Check the journal before posting. A blue result means the journal is ready to post. |
+| 2. *Run* **Simulate posting**. `[CPJ-14]` | Click **Validate > Simulate posting** to check the journal before posting. A blue result means the journal is ready to post. |
 | 3. *Correct* any errors. | If Simulate Posting shows an error, read it, correct the line it names and run Simulate Posting again. If you cannot resolve the error, log a request through the D365 issue form (see **Additional Resources**) before you post. |
 | 4. *Post* the journal. | Post only when every line is complete, the journal balances and Simulate Posting succeeds. |
 | 5. *Verify* the transfer. | Check that the transfer appears with its description on both customer accounts. |
@@ -933,7 +933,7 @@ Complete these steps to validate and post the journal:
 |---|---|
 | *PROCESS START* (light blue) | Pre-requisites:<br>• The parent line and every child line are complete (see [3.4.2 Enter the Child Lines](#342-enter-the-child-lines)).<br>Responsibility:<br>• Receipting Officer |
 | 1. *Check* the distributed total. | Confirm that the child credits add up to the parent debit, and that the currency and date are correct. |
-| 2. *Run* **Simulate Posting**. | Check the journal before posting. A blue result means the journal is ready to post. |
+| 2. *Run* **Simulate posting**. | Click **Validate > Simulate posting** to check the journal before posting. A blue result means the journal is ready to post. |
 | 3. *Correct* any errors. | If Simulate Posting shows an error, read it, correct the line it names and run Simulate Posting again. If you cannot resolve the error, log a request through the D365 issue form (see **Additional Resources**) before you post. |
 | 4. *Post* the journal. | Post only when every line is complete, the totals match and Simulate Posting succeeds. |
 | 5. *Add* a note on each account. | On the **Collections** page of the parent account and of each child account, add a note with the voucher, amount, currency, reason and where the evidence is kept (in CW1).<br>In a partial allocation, also say on the parent account why the rest stays there, for example: *USD x left unallocated: awaiting remittance for remaining invoices*. |
@@ -982,7 +982,7 @@ Complete these steps to create the restoration line:
 | 8. *Select* the customer account. | Select the customer the amount is returned to. The name fills in automatically. |
 | 9. *Enter* the amount as a credit. `[CPJ-06]` | Enter the amount as a credit. The currency fills in from the customer account: check that it matches the original transaction. |
 | 10. *Enter* the line description. | Use the same description, so the entry shows in the customer's history. |
-| 11. *Leave* the other fields blank. `[CPJ-10]` | Do not enter financial tags, an invoice number or a bank account. |
+| 11. *Leave* the other fields blank. | Do not enter **Financial tags**, a **Tax Invoice** or a **Bank account**. |
 | 12. *Select* **Ledger** as the **Offset account type**. | Set the offset account type to **Ledger**. |
 | 13. *Select* the Overpayment ledger. | Search for and select the Overpayment ledger, **200060 Customer overpayments**, in the main account field. |
 | 14. *Keep* the dimensions. `[CPJ-11]` | Do not change the financial dimensions that fill in automatically. |
@@ -998,7 +998,7 @@ Complete these steps to validate and post the journal:
 | **Action** | **Description** |
 |---|---|
 | *PROCESS START* (light blue) | Pre-requisites:<br>• The restoration line is complete (see [3.5.1 Create the Restoration Line](#351-create-the-restoration-line)).<br>Responsibility:<br>• Receipting Officer |
-| 1. *Run* **Simulate Posting**. | Check the journal before posting. A blue result means the journal is ready to post. |
+| 1. *Run* **Simulate posting**. | Click **Validate > Simulate posting** to check the journal before posting. A blue result means the journal is ready to post. |
 | 2. *Correct* any errors. | If Simulate Posting shows an error, read it, correct the line it names and run Simulate Posting again. If you cannot resolve the error, log a request through the D365 issue form (see **Additional Resources**) before you post. |
 | 3. *Post* the journal. | Post only when the line is complete and Simulate Posting succeeds. |
 | 4. *Verify* the restoration. | Check that the amount appears with its description on the customer account. |
@@ -1031,10 +1031,10 @@ Complete these steps to write off a bank fee or small residual:
 | *PROCESS START* (light blue) | Pre-requisites:<br>• The residual amount and its cause are known: a bank fee, a foreign exchange difference, or an over or short payment.<br>• You have write-off access. If you cannot create a write-off, contact the BAU Support team to request it; the Group Billing and Credit Manager approves the request.<br>Responsibility:<br>• Receipting Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **Aged balances** page. `[G221-16]` | From the **Navigation Pane**, *select*:<br>**Credit and collections >**<br>**Collections >**<br>**Aged balances** |
+| 3. *Navigate* to the **Aged balances** page. | From the **Navigation Pane**, *select*:<br>**Credit and collections >**<br>**Collections >**<br>**Aged balances** |
 | 4. *Select* the customer. | In the **Customer aging** list, select the customer account. |
 | 5. *Select* the open transaction. | In **Open transactions**, find the invoice or other open transaction with the residual, and click the line to select it. |
-| 6. *Click* **Write off**. `[G221-17]` | On the toolbar, click **Write off**. The write-off window opens. |
+| 6. *Click* **Write off**. | In the **Open transactions** section, click **Write off**. The write-off window opens. |
 | 7. *Select* the **Reason code**. | Select the reason code for the residual:<br>• BANK FEE<br>• FOREX<br>• OVER/SHORT<br>• SHORT PAY<br>• OVER PAY<br>Do not use PENNY DIFF. BADDEBTS is for the Group Billing and Credit Manager only.<br>Write-offs post to 540052 Discounts & write offs. |
 | 8. *Confirm* the **Amount**. | Confirm the amount. For a partial write-off, change it to the amount to write off. |
 | 9. *Click* **OK**. | Click **OK**. D365 creates a write-off journal (WOJL) with the transaction marked for settlement. The transaction settles only when the journal posts; until then, the invoice shows as open. |
@@ -1286,25 +1286,25 @@ This page contains various reports related to the Customer Payments module.
 
 | **Navigation** | **Description** |
 |---|---|
-| • ***Accounts Receivable > Inquiries and Reports > Open Transactions Report.*** |  |
+| • ***Accounts receivable > Enquiries and reports > Open transactions report.*** |  |
 
 ##### Transaction Report
 
 | **Navigation** | **Description** |
 |---|---|
-| • ***Accounts Receivable > Inquiries and Reports > Transactions Report.*** |  |
+| • ***Accounts receivable > Enquiries and reports > Transactions report.*** |  |
 
 ##### Customer to Ledger Reconciliation Report
 
 | **Navigation** | **Description** |
 |---|---|
-| • ***Accounts Receivable > Enquiries and Reports > Customer > Customer to Ledger Reconciliation Report.*** |  |
+| • ***Accounts receivable > Enquiries and reports > Customers > Customer to ledger reconciliation report.*** |  |
 
 ##### Customer Posted Payment Journal Report
 
 | **Navigation** | **Description** |
 |---|---|
-| • ***Accounts Receivable > Enquiries and Reports > Payments > Customer Posted Payment Journal Report.*** |  |
+| • ***Accounts receivable > Enquiries and reports > Payments > Customer posted payment journal report.*** |  |
 
 ##### Customer Base Data Report
 
