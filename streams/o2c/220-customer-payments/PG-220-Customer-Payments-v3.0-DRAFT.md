@@ -281,7 +281,7 @@ When the customer for a payment cannot be identified, the Receipting Officer tag
 | **Simulate before posting** | Run Simulate Posting and resolve every error before you post. |
 | **Record the restoration** | No sign-off is needed. Keep the evidence in CW1 and add a note on the customer's Collections page: the voucher, amount, currency, reason and where the evidence is. |
 
-##### Posting and permissions `[CPJ-16 and CPJ-20]`
+##### Posting and permissions `[CPJ-20]`
 
 | Topic | Status |
 |---|---|
@@ -612,7 +612,7 @@ Complete these steps to settle customer transactions:
 | *PROCESS START* (light blue) | Pre-requisites:<br>• The customer account exists in D365, and the payment and the invoices or credits it pays are open on it.<br>Responsibility:<br>• Receipting Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **All customers** page. `[G221-08]` | From the **Navigation Pane**, *select*:<br>**Accounts receivable >**<br>**Customers >**<br>**All customers** |
+| 3. *Navigate* to the **All customers** page. | From the **Navigation Pane**, *select*:<br>**Accounts receivable >**<br>**Customers >**<br>**All customers** |
 | 4. *Open* the customer account. | Search for the customer and click the customer **Account** to open it. |
 | 5. *Open* the customer's transactions. | On the Main Toolbar, *select*:<br>**Customer >**<br>**Transactions >**<br>**Transactions**<br>The **Customer transactions** page is displayed. |
 | 6. *Show* open transactions. | In the **Show** field, select **Open**. Only open transactions can be settled. |
@@ -812,13 +812,13 @@ Complete these steps to create the journal and enter the source line:
 | *PROCESS START* (light blue) | Pre-requisites:<br>• Access to D365 and to **Customer payment journal**.<br>• The source and destination customer accounts, the amount and the currency of the original payment.<br>• Written evidence of the destination account: the remittance, or a customer email that names the invoices. The destination customer code matches in CW1 and D365, in the same legal entity and currency.<br>• The payment is not settled on the source account. If it is, undo the settlement first ([3.1 Undo a Settlement](#31-undo-a-settlement)).<br>Responsibility:<br>• Receipting Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **Customer payment journal** page. `[CPJ-01]` | From the **Navigation Pane**, *select*:<br>**Credit and collections >**<br>**Customer payment journal** |
-| 4. *Create* a new journal. `[CPJ-01 / CPJ-02]` | Start a new CPJL journal. |
+| 3. *Navigate* to the **Customer payment journal** page. | From the **Navigation Pane**, *select*:<br>**Accounts receivable >**<br>**Payments >**<br>**Customer payment journal** |
+| 4. *Create* a new journal. | Click **+New** to start a new CPJL journal. |
 | 5. *Enter* the journal description. | Describe the transfer clearly and include the customer codes, for example "Transfer funds from customer A to customer B". |
 | 6. *Open* the journal lines. | Open the lines of the new journal. |
 | 7. *Enter* the transaction date. `[CPJ-05]` | The current date is the default. A wrong-account correction may use the original customer payment date when appropriate. |
 | 8. *Select* the source customer account. | Select the customer account the funds are being removed from. The customer name fills in automatically. |
-| 9. *Enter* the amount as a debit. `[CPJ-06]` | Enter the amount being removed from the source customer as a debit, in the currency of the original payment. |
+| 9. *Enter* the amount as a debit. | Enter the amount being removed from the source customer in the **Debit** column, in the currency of the original payment. |
 | 10. *Enter* the line description. | Use the same clear transfer description, so the transaction can be identified in the customer's history. |
 | 11. *Select* **Ledger** as the **Offset account type**. | Set the offset account type to **Ledger**. |
 | 12. *Select* the bank-to-bank transfer clearing account. | Select the clearing account used for transfers between customer accounts: **100949 Bank to bank transfer clearing**. |
@@ -838,7 +838,7 @@ Complete these steps to enter the destination line:
 | 2. *Select* the destination customer account. | Select the customer account receiving the funds. The customer name fills in automatically. |
 | 3. *Enter* the amount as a credit. | Enter the same amount as the source line as a credit, in the same currency. |
 | 4. *Enter* the line description. | Use the same description as the source line, so the transfer can be identified in both customers' histories. |
-| 5. *Select* **Ledger** as the **Offset account type**. `[TF-04]` | Apply the same offset treatment as the source line. |
+| 5. *Select* **Ledger** as the **Offset account type**. | Select **Ledger**, as on the source line. |
 | 6. *Select* the bank-to-bank transfer clearing account. | Select the same clearing account as the source line. |
 | 7. *Complete* the line. | Tab through every field in the line. |
 | *STEP COMPLETE* (light blue) | • The journal has a source debit line and a matching destination credit line.<br>• Continue to [3.3.3 Validate and Post the Journal](#333-validate-and-post-the-journal) |
@@ -852,7 +852,7 @@ Complete these steps to validate and post the journal:
 | **Action** | **Description** |
 |---|---|
 | *PROCESS START* (light blue) | Pre-requisites:<br>• Both lines are complete (see [3.3.2 Enter the Destination Line](#332-enter-the-destination-line)).<br>Responsibility:<br>• Receipting Officer |
-| 1. *Check* the journal balances. `[CPJ-13]` | Confirm that total debits equal total credits, and that the currency and date are correct. |
+| 1. *Check* the journal balances. | Confirm that total debits equal total credits (the **Sum** row, and the **Voucher** and **Journal** balances at the bottom of the page), and that the currency and date are correct. |
 | 2. *Run* **Simulate posting**. `[CPJ-14]` | Click **Validate > Simulate posting** to check the journal before posting. A blue result means the journal is ready to post. |
 | 3. *Correct* any errors. | If Simulate Posting shows an error, read it, correct the line it names and run Simulate Posting again. If you cannot resolve the error, log a request through the D365 issue form (see **Additional Resources**) before you post. |
 | 4. *Post* the journal. | Post only when every line is complete, the journal balances and Simulate Posting succeeds. |
@@ -895,7 +895,7 @@ Complete these steps to create the journal and enter the parent line:
 | *PROCESS START* (light blue) | Pre-requisites:<br>• Access to D365 and to **Customer payment journal**.<br>• The parent-child relationship, worked out from the remittance or from the history of previous paid receipts from the same payer (D365 does not track it).<br>• A confirmed allocation: each child account, its amount, and the total to move.<br>• The currency of the original receipt.<br>Responsibility:<br>• Receipting Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **Customer payment journal** page. | From the **Navigation Pane**, *select*:<br>**Credit and collections >**<br>**Customer payment journal** |
+| 3. *Navigate* to the **Customer payment journal** page. | From the **Navigation Pane**, *select*:<br>**Accounts receivable >**<br>**Payments >**<br>**Customer payment journal** |
 | 4. *Create* a new journal. | Start a new CPJL journal. |
 | 5. *Enter* the journal description. | Describe the transfer clearly, so it identifies the parent and child transfer. |
 | 6. *Open* the journal lines. | Open the lines of the new journal. |
@@ -904,7 +904,7 @@ Complete these steps to create the journal and enter the parent line:
 | 9. *Enter* the amount to move as a debit. | Enter the total being moved off the parent account as a debit, in the currency of the original receipt. In a partial allocation, enter only the confirmed amount. The rest stays on the parent account. |
 | 10. *Enter* the line description. | Use a description that identifies the transfer in the parent account's history. |
 | 11. *Select* **Ledger** as the **Offset account type**. | Set the offset account type to **Ledger**. |
-| 12. *Select* the bank-to-bank transfer clearing account. `[PC-03]` | Select the clearing account, **100949 Bank to bank transfer clearing**, as the offset account. |
+| 12. *Select* the bank-to-bank transfer clearing account. | Select the clearing account, **100949 Bank to bank transfer clearing**, as the offset account. |
 | 13. *Complete* the line. | Tab through every field in the line before you start the next one, so that fields such as the voucher fill in correctly. |
 | *STEP COMPLETE* (light blue) | • The parent line is complete.<br>• Continue to [3.4.2 Enter the Child Lines](#342-enter-the-child-lines) |
 
@@ -978,13 +978,13 @@ Complete these steps to create the restoration line:
 | *PROCESS START* (light blue) | Pre-requisites:<br>• Access to D365 and to **Customer payment journal**.<br>• The customer account, amount and original currency.<br>• The original overpayment voucher, and the reason it is being put back.<br>Responsibility:<br>• Receipting Officer |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **Customer payment journal** page. | From the **Navigation Pane**, *select*:<br>**Credit and collections >**<br>**Customer payment journal** |
+| 3. *Navigate* to the **Customer payment journal** page. | From the **Navigation Pane**, *select*:<br>**Accounts receivable >**<br>**Payments >**<br>**Customer payment journal** |
 | 4. *Create* a new journal. | Start a new CPJL journal. |
 | 5. *Enter* the journal description. | Use a clear description that includes the customer code, for example "Overpayment put back on customer account". |
 | 6. *Open* the journal lines. | Open the lines of the new journal. |
 | 7. *Enter* the transaction date. | Use the current date, unless a valid prior-period date is required and the period is open. |
 | 8. *Select* the customer account. | Select the customer the amount is returned to. The name fills in automatically. |
-| 9. *Enter* the amount as a credit. `[CPJ-06]` | Enter the amount as a credit. The currency fills in from the customer account: check that it matches the original transaction. |
+| 9. *Enter* the amount as a credit. | Enter the amount in the **Credit** column. The currency fills in from the customer account: check that it matches the original transaction. |
 | 10. *Enter* the line description. | Use the same description, so the entry shows in the customer's history. |
 | 11. *Leave* the other fields blank. | Do not enter **Financial tags**, a **Tax Invoice** or a **Bank account**. |
 | 12. *Select* **Ledger** as the **Offset account type**. | Set the offset account type to **Ledger**. |

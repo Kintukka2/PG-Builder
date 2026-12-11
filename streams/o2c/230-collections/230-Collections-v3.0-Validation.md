@@ -7,7 +7,7 @@
 | Markdown preview | [`PG-230-Collections-v3.0-DRAFT.md`](PG-230-Collections-v3.0-DRAFT.md) |
 | Status | Working draft **v3.2** (D-092; versions below). **Maria Pabalan answered round 1 on 19 November** and the answers are applied (D-093), with the legacy 230 write-ins that waited for them; round 2 (one question, section 7) was sent to Maria Pabalan in ADO 16886 on 23 November, and the same review copy went to Christopher Clarke (BPO) and Ken Lee so they can start the sign-off review while Q04 is open; Q04 is marked as a placeholder (D-097). **Maria answered Q04 on 26 November** (Teams; section 7.3) and it is applied in v3.2 (D-107): the officer troubleshoots and fixes a failed delivery, with no set procedure. No question is open, and the two notes to the author are removed (27 November), so v3.2 carries no annotation. **Sent for sign-off on 27 November**: `REVIEW COPY-230-Collections PG v3.2.docx` went to Christopher Clarke and Ken Lee in ADO 16886 (Daniel Moreira). v3.0 (D-052; ADO Task 16886): Shared with the SME for review only (SME review pack of 8 November; D-052 amendment); needs BPO sign-off. Formatting brought in line with D-059 to D-061 on 2026-11-16 (D-063); no content or item changes. Review comments cut to one per open blocking item on 2026-11-17 (D-067, D-075). Round 1 rebuilt as three questions (D-085, section 6). Version 2.3, then 2.4, stays published until 3.0 passes its gates. |
 | Last updated | 2026-11-27 |
-| Items | 13 guide-level items (`G230`): 2 open (1 blocking: `G230-05`; 1 non-blocking: `G230-17`) and 11 closed (`G230-06` to `G230-15`, `G230-16`). **62 Word review comments** (D-067): 3 guide-level and 59 carried from the topic drafts; 43 removed under D-067 (section 4.1), 11 when round 1 was rebuilt (section 6), 20 when it was answered (section 6.3) and 1 when round 2 was answered (section 7.3). No comment carries a question number: round 2 is answered. |
+| Items | 13 guide-level items (`G230`): 2 open (1 blocking: `G230-05`; 1 non-blocking: `G230-17`) and 11 closed (`G230-06` to `G230-15`, `G230-16`). **8 Word review comments** (D-067): 2 guide-level and 6 carried from the topic drafts (53 carried items closed from Maria Pabalan's screenshots on 11 December, section 4.2); 43 removed under D-067 (section 4.1), 11 when round 1 was rebuilt (section 6), 20 when it was answered (section 6.3) and 1 when round 2 was answered (section 7.3). No comment carries a question number: round 2 is answered. |
 
 This file is the guide's **question log** (D-016). It holds the guide-level items, which are scoped to this guide and never renumbered. Review comments carried from the topic drafts keep their ID and draft name, for example *Aged Balances VG-03*, and their source register stays the record for them: an answer recorded there applies here (D-048). Each open item that affects the text is a Word review comment by "Validation register" (VR).
 
@@ -28,6 +28,8 @@ Each version that goes out for review keeps its number; when a round of answers 
 ### What changed in v3.4
 
 Master template 2.2 (PG Admin, 11 December): the version goes up for it (PG Admin). The file was renamed to v3.4 with every link updated, and the version history has a 3.4 row (Maria Pabalan; Daniel Moreira; *Master template 2.2 (draft)*). The changes are the bullet *Master template 2.2* under v3.3 below.
+
+**Label items checked against Maria Pabalan's screenshots (11 December; still v3.4: it had not gone out).** 53 carried items closed and two narrowed (section 4.2): the steps' Descriptions name the screen labels and locations, the 2.2 step 3, 2.4.1 step 3 and 2.6 step 3 paths gain their middle level, and the 6.1.1 and 6.2.1 Statements path becomes a Bullet-nav path; 2.4.2 step 2, 2.6 step 5, 5 step 5 and 5 step 11 take the screen's labels. A person's name blanked in the 2.5 step 7 screenshot (4.1). Review comments 61 → 8. Contents refreshed; pg_check at draft level: 14 pass, 0 fail.
 
 ### What changed in v3.3
 
@@ -119,26 +121,16 @@ From Maria Pabalan's round 1 answers (ADO Task 16886, 19 November 2026; section 
 
 ## 4. Review comments by section
 
-Every review comment in the Word guide, in document order, after D-067 (one comment per item, open blocking items only; D-075), as of 22 November 2026 (64 comments). IDs not starting `G230` are carried from the topic drafts.
+Every review comment in the Word guide (v3.4), in document order: one per open item (D-067). IDs not starting `G230` are carried from the topic drafts. On 11 December 2026, 53 carried items were closed from Maria Pabalan's screenshots and two narrowed (section 4.2); 8 comments remain.
 
 | Section | Items |
 |---|---|
 | Cover and version history | `G230-05` |
-| Part 1 Key concepts | `Favorites VG-01`, `Personalized Views VG-01`, `Overdue Customers VG-09`, `Aged Balances VG-01` |
-| Topic 1.1 Open the Customer Credit and Collections Workspace | `Workspace VG-01`, `Workspace VG-02` |
-| Topic 1.2 Locate Collection Work in the Workspace | `Workspace VG-04`, `Workspace VG-05`, `Workspace VG-06`, `Workspace VG-07` |
-| Topic 2.1 Review Customers Overdue | `Overdue Customers VG-01`, `Overdue Customers VG-02`, `Overdue Customers VG-05`, `Overdue Customers VG-06`, `Overdue Customers VG-04` |
-| Topic 2.2 Review Customer Aged Balances | `Aged Balances VG-02`, `Aged Balances VG-04 / VG-12`, `Aged Balances VG-03 / VG-05`, `Aged Balances VG-06` |
-| Topic 2.3 Filter Aged Balances by Customer or Currency | `Aged Balances VG-07`, `Aged Balances VG-08` |
-| Topic 2.4 Investigate a Customer Account | `Customer Account VG-01 / VG-03`, `Customer Account VG-02`, `Customer Account VG-04`, `Customer Account VG-05`, `Customer Account VG-06`, `Customer Account VG-07`, `Customer Account VG-09`, `Customer Account VG-10`, `Customer Account VG-11`, `Customer Account VG-12` |
-| Topic 2.5 Review Customer Notes | `Notes and Activities VG-01 / VG-02`, `Notes and Activities VG-03`, `Notes and Activities VG-04`, `Notes and Activities VG-06` |
-| Topic 2.6 Review All Customer Activities | `Notes and Activities VG-07`, `Notes and Activities VG-08`, `Notes and Activities VG-09` |
-| Topic 2.7 Update Customer Details | `G230-16` |
-| Topic 4.1 Check an Overdue Balance Before Contact | `Overdue Customers VG-07` |
-| Topic 5 Record a Customer Collection Activity | `Collection Activities VG-04`, `Collection Activities VG-08`, `Collection Activities VG-12`, `Collection Activities VG-13` |
-| Topic 6.1 Preview and Download a Customer Statement | `Statement Preview VG-01`, `Statement Preview VG-02`, `Statement Preview VG-06`, `Statement Preview VG-07`, `Statement Preview VG-09`, `Statement Preview VG-10 / VG-12` |
-| Topic 6.2 Generate and Send a Customer Statement | `Statement Distribution VG-01`, `Statement Distribution VG-02`, `Statement Distribution VG-07` |
-| Topic 7.1 View and Download a Customer Invoice | `Customer Invoices VG-01`, `Customer Invoices VG-02`, `Customer Invoices VG-03`, `Customer Invoices VG-04`, `Customer Invoices VG-05`, `Customer Invoices VG-07`, `Customer Invoices VG-08 / VG-10` |
+| Part 1 Key concepts | `Personalized Views VG-01`, `Overdue Customers VG-09` |
+| Topic 2.2 Review Customer Aged Balances | `Aged Balances VG-12` (narrowed) |
+| Topic 2.5 Review Customer Notes | `Notes and Activities VG-04` (narrowed) |
+| Topic 6.1 Preview and Download a Customer Statement | `Statement Preview VG-10 / VG-12` |
+| Topic 7.1 View and Download a Customer Invoice | `Customer Invoices VG-08 / VG-10` |
 | Topic 7.3 Change Customer Status | `G230-03` |
 
 ### 4.1 Comments removed under D-067 (17 November 2026)
@@ -190,6 +182,27 @@ The items stay open in their registers; only the Word comment is gone. Items com
 | `Customer Invoices VG-06` | Topic 7.1 View and Download a Customer Invoice | Non-blocking: stays open in the [Customer Invoices register](../../../archive/o2c-topic-drafts/registers/PG-AR-Customer-Invoices-Validation.md) |
 | `Customer Invoices VG-09` | Topic 7.1 View and Download a Customer Invoice | Non-blocking: stays open in the [Customer Invoices register](../../../archive/o2c-topic-drafts/registers/PG-AR-Customer-Invoices-Validation.md) |
 | `Customer Invoices VG-21` | Topic 7.1 View and Download a Customer Invoice | Non-blocking: stays open in the [Customer Invoices register](../../../archive/o2c-topic-drafts/registers/PG-AR-Customer-Invoices-Validation.md) |
+
+### 4.2 Closed from Maria Pabalan's screenshots (11 December 2026)
+
+Each item asked for a screen label, location or behavior that Maria Pabalan's step screenshots (December 2026) now show. The step's Description names what the screen shows, where the wording needed it; the comment is removed.
+
+| Item | Where | What the screenshots show |
+|---|---|---|
+| `Favorites VG-01`, `Aged Balances VG-01` | Part 1 Key concepts | The page is **Aged balances**, under **Credit and collections** > **Collections**. Both Key concepts rows now say so. |
+| `Workspace VG-01`, `VG-02` | 1.1 steps 2, 3 | **Workspaces** in the Navigation Pane lists **Customer credit and collections**. |
+| `Workspace VG-04` to `VG-07` | 1.2 steps 1 to 4 | **Customers overdue**, **Notes** and **Open payment journals** are in the workspace's **Collections** section; **Payment journals not posted** is a **Summary** tile. Each Description says where. |
+| `Overdue Customers VG-01`, `VG-02`, `VG-04` to `VG-06` | 2.1 steps 3 to 7 | **Customers overdue** in the **Collections** section; the aging period is **First period** (90+, 90, 60, 30, Current); sort from the **Overdue amount** column header, **Sort largest to smallest**; the email column is **Email address**, added with **Insert columns...** from a column header's right-click menu; columns **Balance due** and **Overdue amount**. |
+| `Aged Balances VG-02`, `VG-04` (location), `VG-03 / VG-05`, `VG-06` | 2.2 steps 3, 4, 7, 11 | Path **Credit and collections** > **Collections** > **Aged balances** (step 3 gains **Collections**); **Insert columns...** from a column header's right-click menu; the balance column is **Amount due balance**, filtered and sorted from its header. `VG-12` (Currency shown by default) stays open. |
+| `Aged Balances VG-07`, `VG-08` | 2.3 steps 1, 2 | The customer column is **Customer account**; **is one of** is in its operator list. |
+| `Customer Account VG-01 / VG-03`, `VG-02`, `VG-04` to `VG-07`, `VG-09` to `VG-12` | 2.4.1 to 2.4.3 | Path **Credit and collections** > **Customers** > **All customers** (step 3 gains **Customers**); find the customer in **Filter** and click the **Account** link; **Customer** tab > **Balance**, with **Ageing periods** for the overdue amount; **Customer** tab > **Transactions**; **Show** > **Open**; **Hide currency revaluations**; columns **Amount in transaction currency**, **Balance**, **Currency**, **Due date**; the row is highlighted, not marked; **View settlements** on the action pane, listing **Voucher**, amounts and **Settlement date**. 2.4.2 step 2 now reads *Select* **Open** in **Show**. |
+| `Notes and Activities VG-01 / VG-02`, `VG-03`, `VG-06` to `VG-09` | 2.5 steps 2, 3, 7; 2.6 steps 3 to 5 | **Notes** in the workspace's **Collections** section; filter from the **Customer account** header; **Created by** shows a user or **Admin** (D365); **All customers** under **Customers**; the **Account** link; the activities open from the ellipsis > **General** > **Activities** > **All activities** (2.6 step 5 is now *Click* **All activities**, not *View all activities*). `VG-04` (a note type column) stays open. |
+| `Overdue Customers VG-07` | 4.1 step 2 | The account opens from its **Customer account** link. |
+| `Collection Activities VG-04`, `VG-08`, `VG-12`, `VG-13` | 5 steps 5, 10 to 12 | A new activity is created from **Action**, **Appointment**, **Event** or **Task** on the **Collections** page (step 5 is now *Create* a new activity, not *Click* **New activity**); the field is **Notes**; **Create action** saves it (step 11 is now *Click* **Create action**); it appears under **All activities**. |
+| `Statement Preview VG-01`, `VG-02`, `VG-06`, `VG-07`, `VG-09`; `Statement Distribution VG-01`, `VG-02`, `VG-07` | 6.1.1, 6.1.2, 6.2.1 | Path **Credit and collections** > **Periodic tasks** > **Customer account statement**, opening the **Statements** dialog (now a Bullet-nav path); **Records to include** > **Filter** > **Criteria** for **Customer account** > **OK**; **Destination** > **Change** > **Screen**; **OK** generates it, or sends it when **Use print management destination** is **Yes**; the **Download** icon on the on-screen statement. |
+| `Customer Invoices VG-01` to `VG-05`, `VG-07` | 7.1.1, 7.1.2 | **Customer** tab > **Transactions**; the row is highlighted; **Original document** on the action pane opens the **Original document** list; select the **Order tax invoice**; **Print preview**; the **Download** icon in the print preview. |
+
+The screenshot for 2.5 step 7 showed a person's name in the **Created by** column; it is blanked in the guide (4.1).
 
 ---
 
@@ -343,3 +356,4 @@ The answer was checked against the roles, prerequisites and reports it touches: 
 | 2026-12-11 | v3.3: Maria Pabalan's 190 step screenshots placed in their steps; 6.2.1 step 6 names the **To date** field; `G230-15` closed. Comments 62 → 61. Contents refreshed. For the joint review by Maria Pabalan and Christopher Clarke on 14 December. |
 | 2026-12-11 | Brought onto master template 2.2 (PG Admin): template styles and lists, Bullet-nav paths, PG Nested Table, PG Off-System Box. Still v3.3. |
 | 2026-12-11 | **v3.4** (PG Admin): the master template 2.2 changes take their own version; file renamed, version history row *Master template 2.2 (draft)*. |
+| 2026-12-11 | v3.4: carried label items checked against Maria Pabalan's screenshots: 53 closed, `Aged Balances VG-12` and `Notes and Activities VG-04` narrowed (section 4.2); Descriptions take the screen labels; a name blanked in the 2.5 step 7 screenshot. Comments 61 → 8. |
