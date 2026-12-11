@@ -2,7 +2,7 @@
 
 > **WORKING DRAFT. Not validated or approved.**
 >
-> This is a Markdown preview of the Word guide [`CLAUDE-260-O2C Getting Started PG v0.3.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v0.3.docx). Since v0.3 the master is the PG owner's 27 November 2026 copy (Daniel Moreira), with the rule items put back (topic numbers in links, Responsibility in each PROCESS START, Part 3) and Maria Pabalan's step screenshots (December 2026) in each step's Description. **The Word file is the editable source**; this preview shows the text only.
+> This is a Markdown preview of the Word guide [`CLAUDE-260-O2C Getting Started PG v0.4.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v0.4.docx). Since v0.3 the master is the PG owner's 27 November 2026 copy (Daniel Moreira), with the rule items put back (topic numbers in links, Responsibility in each PROCESS START, Part 3) and Maria Pabalan's step screenshots (December 2026) in each step's Description. **The Word file is the editable source**; this preview shows the text only.
 >
 > Markers such as `[G260-01]` or `[Legal Entities VG-07]` show the open items that have a review comment in the Word file (D-067). Guide-level items and the index of carried items are in the [validation register](260-O2C-Getting-Started-Validation.md). The markers are not part of the guide text.
 
@@ -14,6 +14,7 @@ The fixed template content is not repeated here: cover, Contents, *About this gu
 |---|---|---|---|---|
 | 0.2 | November 2026 | Maria Pabalan;Daniel Moreira | Christopher Clarke | Updated following Maria Pabalan’s review comments. Pending final approval. |
 | 0.3 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | PG owner revision; SME screenshots (draft) |
+| 0.4 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | Master template 2.2 (draft) |
 
 ## Part 1: What do I need to know? (O2C Getting Started)
 
