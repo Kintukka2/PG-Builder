@@ -810,7 +810,7 @@ Complete the steps below to Add a New Collections Agent.
 
 ### 4. Contact the Customer
 
-**Off-system**: this step is completed outside the D365 system.
+**Off-system**: this step is completed outside D365, by phone or email.
 
 ##### Description
 
@@ -1171,7 +1171,7 @@ Complete the steps below to Create & Send Collection Letter:
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Create Collection Letter** page. | From the **Navigation Pane**, *select*:<br>• **Credit and Collections** ><br>• **Collection Letter** ><br>• **Create Collection Letter.** |
-| 4. *Populate* the **Create Collection Letter** form. | Enter the required fields:<br>***Field***<br>***What to do?***<br>*Collection letter date*<br>*Enter the relevant date.*<br>*Use Posting Profile from*<br>*Ensure this field is set to ‘Account’*<br>*Posting Profile*<br>*Ensure this field is set to ‘DEF’*<br>*Customer account*<br>*Under Records to include, click the Filter (funnel) icon and select a specific Customer/s.* |
+| 4. *Populate* the **Create Collection Letter** form. | Enter the required fields:<br>***Field***<br>***What to do***<br>*Collection letter date*<br>*Enter the relevant date.*<br>*Use Posting Profile from*<br>*Ensure this field is set to ‘Account’*<br>*Posting Profile*<br>*Ensure this field is set to ‘DEF’*<br>*Customer account*<br>*Under Records to include, click the Filter (funnel) icon and select a specific Customer/s.* |
 | 5. *Click* **OK**. | The system will process and generate the collection letter. |
 | 6. *Navigate* to the **Review and Process Collection Letters** page. | From the **Navigation Pane**, *select*:<br>• **Modules** ><br>• **Credit and Collections** ><br>• **Collection Letter** ><br>• **Review and Process Collection Letters.** |
 | 7. *Select* the relevant **Collection Letter/s**. | *Click* the checkbox to the left for one or more collection letters.<br>**7**<br>**7** |
@@ -1267,7 +1267,6 @@ Do not attach documents to the activity record. Supporting documents are kept in
 - This process is initiated **after completing any collection-related action** (e.g., sending a collection letter, confirming payment, changing customer status, or processing a write-off).  
 
 Closing the activity ensures that all actions taken are finalized in **D365 F&O**, maintaining accurate and up-to-date records of customer interactions and collection outcomes.
-**Procedure**: Follow the steps on the next page to execute this task in-system.
 
 ##### Procedure
 

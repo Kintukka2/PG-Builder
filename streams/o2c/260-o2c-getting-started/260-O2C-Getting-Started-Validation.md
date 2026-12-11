@@ -182,6 +182,8 @@ Maria Pabalan sent 56 step screenshots for the guide, with the PG owner's 27 Nov
 
 **From the screenshots (labels, 1.3):** 2 step 3 notes that the selector lists each legal entity's ledger code beside its business name; 4.1 step 3 *Right-click a column header and select* **Insert columns...**; 4.2 step 3 ends *Then click* **Apply**; 4.3 step 2 **Show footer**, headed **Total**; 4.4 step 2 **Save as...** opens **Save view as**, step 5 *Turn on* **Pin as default view**, step 6 *Set* **Legal entity access** *to* **All**; 4.5 step 5 the ellipses then **Manage my views** (`G260-09`); 5 step 6 **Download** in the **Export to Excel** pane. Screenshots are cropped to the part that matters, as for 220 and 230.
 
+**Master template 2.2 (PG Admin, 11 December):** the template's styles and lists (2.2); the guide has no navigation paths, nested tables or off-system topics to convert. Still v0.3.
+
 **Closed by the screenshots:** `G260-06`, `G260-07`, `G260-08`; `Legal Entities VG-01`, `VG-02`, `VG-04`, `VG-05`, `VG-06`; `Favorites VG-07`, `VG-02 / VG-06`, `VG-13` (the list is alphabetical); `Personalized Views VG-01` (the guide stays general; the screenshots use Aged balances), `VG-03`, `VG-04`, `VG-05`, `VG-06`, `VG-07`, `VG-08`, `VG-09`, `VG-10`, `VG-11`, `VG-13`, `VG-14`, `VG-15`, `VG-16`, `VG-17`; `Export to Excel VG-01`, `VG-02`, `VG-03`. Still open: `G260-01`, `G260-03` to `G260-05` (for the review on 14 December), `G260-09` (new), `Legal Entities VG-07`, `Favorites VG-09 / VG-28`, `Personalized Views VG-18 / VG-19`, `Export to Excel VG-06`, `VG-08`.
 
 ---
@@ -201,3 +203,4 @@ Maria Pabalan sent 56 step screenshots for the guide, with the PG owner's 27 Nov
 | 2026-11-22 | Links to other guides (D-096): the three references to 230 Collections now link to its published file on the Training Hub. No content or item changes; the version stays v0.2. |
 | 2026-12-08 | Ken Lee reviewed v0.2 in ADO 16994: "this one is ok, pretty straightforward", and asked Christopher Clarke (BPO) whether he wants to review and sign off before it is published (cc Maria Pabalan). Waiting for Christopher Clarke. No content or item changes. |
 | 2026-12-11 | **v0.3**: the PG owner's 27 November copy becomes the master, with the rule items put back; Maria Pabalan's 56 step screenshots added (cropped); labels from them; `G260-06` to `G260-08` and 23 carried items closed; `G260-09` opened; 10 review comments. Contents refreshed. For the joint review by Maria Pabalan and Christopher Clarke on 14 December (section 6.2). |
+| 2026-12-11 | Brought onto master template 2.2 (PG Admin): template styles and lists. Still v0.3. |
