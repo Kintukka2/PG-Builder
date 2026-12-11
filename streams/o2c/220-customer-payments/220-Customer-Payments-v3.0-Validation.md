@@ -29,6 +29,8 @@ Each version that goes out for review keeps its number; when a round of answers 
 
 Master template 2.2 (PG Admin, 11 December): the version goes up for it (PG Admin). The file was renamed to v3.4 with every link updated, and the version history has a 3.4 row (Maria Pabalan; Daniel Moreira; *Master template 2.2 (draft)*). The changes are the bullet *Master template 2.2* under v3.3 below.
 
+**Label items checked against Maria Pabalan's screenshots (11 December; still v3.4).** `G221-08` (2.3 step 3: **Accounts receivable** > **Customers** > **All customers**), `CPJ-01` (the path to the journal is **Accounts receivable** > **Payments** > **Customer payment journal**: 3.3.1, 3.4.1 and 3.5.1 step 3 said *Credit and collections* > *Customer payment journal* and now follow the screen), `CPJ-01 / CPJ-02` (**+New** in 3.3.1 step 4; the name **CPJL** is chosen in the **Name** column), `CPJ-06` twice (the **Debit** and **Credit** columns, 3.3.1 step 9 and 3.5.1 step 9), `TF-04` (3.3.2 step 5: the destination line takes **Ledger** and the clearing account), `CPJ-13` (3.3.3 step 1: the **Sum** row and the **Voucher** and **Journal** balances at the bottom of the page) and `PC-03` (3.4.1 steps 11 and 12) closed; `CPJ-16` (the **Post** label) closed and its comment narrowed to `CPJ-20` (deleting an unposted journal). The remaining 220 comments are not screen questions. Review comments 20 → 12. Contents refreshed; pg_check at draft level: 14 pass, 0 fail.
+
 **Two-field tables split into steps (rule 3.6; PG owner, 11 December).** Still v3.4: it had not gone out.
 
 - **2.2.1 Create a Customer Payment Journal:** step 5 *Enter Journal Header details* becomes 5 *Select* the **Name** (CPJL, with the journal-name note and Maria's screenshot) and 6 *Enter* the **Description**. Steps 6 to 8 become 7 to 9; the procedure has 9 steps.
@@ -132,20 +134,20 @@ From Maria Pabalan's round 1 answers (ADO Task 16993, 19 November 2026; section 
 
 ## 4. Review comments by section
 
-Every review comment in the Word guide, in document order, after D-067 (one comment per item, open blocking items only; D-074), as of 25 November 2026 (28 comments). IDs not starting `G220` are carried from 221 v0.1 and its topic drafts.
+Every review comment in the Word guide, in document order, after D-067 (one comment per item, open blocking items only; D-074): 12 comments in v3.4 (11 December 2026), after the items Maria Pabalan's screenshots closed. IDs not starting `G220` are carried from 221 v0.1 and its topic drafts.
 
 | Section | Items |
 |---|---|
 | Cover and version history | `G220-01` |
-| Part 1 Key concepts | `CPJ-16 to CPJ-20` |
+| Part 1 Key concepts | `CPJ-20` (`CPJ-16` closed 11 December) |
 | Topic 2.1 Settle Bank Statement Payments | `G220-19` (2.1.3 step 21) |
-| Topic 2.3 Settle Open Customer Transactions | `G221-08`, `G221-10` (`G221-09` closed 11 December) |
+| Topic 2.3 Settle Open Customer Transactions | `G221-10` (`G221-08`, `G221-09` closed 11 December) |
 | Topic 2.4 Paste Payment Lines into a Customer Payment Journal | `G220-22` (step 20) |
-| Topic 3 Correct Customer Payments | `G220-10` |
+| Topic 3 Correct Customer Payments | None (`G220-10` closed 11 December) |
 | Topic 3.1 Undo a Settlement | `G220-15` (`G221-12` closed 11 December) |
-| Topic 3.3 Transfer Funds Between Customer Accounts | `CPJ-01`, `CPJ-01 / CPJ-02`, `CPJ-05`, `CPJ-06`, `TF-04`, `CPJ-13`, `CPJ-14` (`CPJ-03`, `CPJ-08` closed 11 December) |
-| Topic 3.4 Distribute a Parent Account Payment Across Child Accounts | `PC-03` |
-| Topic 3.5 Restore an Overpayment Amount | `CPJ-06`, `CPJ-11` (`CPJ-10` closed 11 December) |
+| Topic 3.3 Transfer Funds Between Customer Accounts | `CPJ-05`, `CPJ-14` (`CPJ-01`, `CPJ-01 / CPJ-02`, `CPJ-03`, `CPJ-06`, `CPJ-08`, `TF-04`, `CPJ-13` closed 11 December) |
+| Topic 3.4 Distribute a Parent Account Payment Across Child Accounts | None (`PC-03` closed 11 December) |
+| Topic 3.5 Restore an Overpayment Amount | `CPJ-11` (`CPJ-06`, `CPJ-10` closed 11 December) |
 | Topic 3.6 Write Off a Bank Fee or Small Residual | `G220-21` (Responsibility), `G221-15` (`G221-16`, `G221-17` closed 11 December) |
 | Topic 5 Process Intercompany Customer Payments | `G220-11` |
 
@@ -393,3 +395,4 @@ The answers were checked against the roles, approvals and reports they touch. Th
 | 2026-12-11 | Brought onto master template 2.2 (PG Admin): template styles and lists, Bullet-nav paths, PG Nested Table, PG Off-System Box, topic 1 ExFlow as a procedure. Still v3.3. |
 | 2026-12-11 | **v3.4** (PG Admin): the master template 2.2 changes take their own version; file renamed, version history row *Master template 2.2 (draft)*. |
 | 2026-12-11 | v3.4: the three two-field Fields tables split into steps (rule 3.6, PG owner): 2.2.1 step 5 into 5 and 6; topic 6 steps 5 and 8 into 5 and 6, and 9 and 10. 2.2.1 has 9 steps, topic 6 has 31. Screenshot register and board updated. |
+| 2026-12-11 | v3.4: label items checked against Maria Pabalan's screenshots: `G221-08`, `CPJ-01`, `CPJ-01 / CPJ-02`, `CPJ-06` (both), `TF-04`, `CPJ-13`, `PC-03` and `CPJ-16` closed, `CPJ-20` narrowed; the journal path in 3.3.1, 3.4.1 and 3.5.1 corrected to Accounts receivable > Payments > Customer payment journal. Comments 20 → 12. |
