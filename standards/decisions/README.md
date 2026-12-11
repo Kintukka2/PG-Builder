@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-126; D-057 never used. The next ID is **D-127**. |
+| IDs | D-001 to D-127; D-057 never used. The next ID is **D-128**. |
 | PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -12,7 +12,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Status | Meaning | Count |
 |---|---|---|
-| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 54 |
+| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 55 |
 | **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 47 |
 | **Superseded** | Replaced by a later decision, named in *Goes to*. | 15 |
 | **Retired** | No longer applies. | 4 |
@@ -151,6 +151,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-124 | 2026-12-07 | Feedback on published guides is collected on shared Word copies, validated by the core team and sent to the PG Builder as one ticket with the reviewed copy; the PG Admin is gatekeeper | Record | — | Trial with the R2R team (Sarah) from 10 December: review copies of 13 R2R guides in the Management Reporting folder; a rule once the PG Admin confirms it after the trial | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 | D-125 | 2026-12-10 | Reports: the "how and when to run it is up to the user" rule covers Part 3 only; a report that drives a process step is a Part 2 procedure | Rule | Part 3 Reports | PG-Rules 2.4 v1.8 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 | D-126 | 2026-12-10 | Off-system topics are written as procedures: the Off-system callout, PROCESS START with Responsibility, numbered steps, the file linked in its step, and a closing row that hands off to the next topic. Master template and authoring guide release 2.2 show it, with the PG Off-System Box style | Rule | Off-system topics; the master template | PG-Rules 2.2 and 3.8 v1.9; `tools/pg_check.py` check; `templates/README.md` release 2.2 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
+| D-127 | 2026-12-11 | Topic Overview rows say what the user does in the subtopic, in order and with the screen labels, then an **Output:** line with what it produces. Master template and authoring guide release 2.3 show it | Rule | Topic Overview; the master template | PG-Rules 2.2 and 3.9 v1.10; `tools/pg_check.py` check; `templates/README.md` release 2.3 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 
