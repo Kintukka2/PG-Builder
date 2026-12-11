@@ -150,6 +150,24 @@ def checks(g, level):
     if off_bad: add('FAIL', 'Off-system topics (3.8)', '%d of %d not written as procedures: %s' % (len(off_bad), off, '; '.join(off_bad[:3])), 'Procedure table: PROCESS START with Responsibility, numbered steps, the file linked in its step, STEP COMPLETE with Continue to.')
     else: add('PASS', 'Off-system topics (3.8)', '%d off-system topic%s, each written as a procedure.' % (off, '' if off == 1 else 's') if off else 'No off-system topics.')
 
+    # Topic Overview (3.9): every row ends with an Output line
+    tov_rows, tov_bad, h5 = 0, [], ''
+    for el in g.body:
+        if el.tag == q('p') and pstyle(el) == 'Heading5': h5 = text(el).strip(); continue
+        if el.tag == q('p') and text(el).strip() and pstyle(el) not in ('PGBodyText',): h5 = h5 if pstyle(el) == '' else ''
+        if el.tag != q('tbl') or h5 != 'Topic Overview': continue
+        rows = el.findall(q('tr'))
+        if not rows or [text(c).strip() for c in rows[0].findall(q('tc'))][:2] != ['Step', 'Description']: continue
+        for r in rows[1:]:
+            cs = r.findall(q('tc'))
+            if len(cs) < 2 or not text(cs[0]).strip(): continue
+            tov_rows += 1
+            if not any(re.match(r'Output\s*:', text(p).strip()) for p in cs[1].iter(q('p'))): tov_bad.append(text(cs[0]).strip()[:40])
+        h5 = ''
+    if not tov_rows: add('PASS', 'Topic Overview (3.9)', 'No Topic Overview tables.')
+    elif tov_bad: add('FAIL' if final else 'WARN', 'Topic Overview (3.9)', '%d of %d rows without an Output line: %s' % (len(tov_bad), tov_rows, '; '.join(tov_bad[:3])), 'Say what the user does in the subtopic, in order, then add a line Output: what it produces.')
+    else: add('PASS', 'Topic Overview (3.9)', '%d rows, each with an Output line.' % tov_rows)
+
     # People's names (4.1)
     names = set()
     for f in ('stakeholders/PG_Stakeholder_Register.json',):

@@ -5,7 +5,7 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | PG Admin | Daniel Moreira. Rules change only with the PG Admin's approval. |
-| Version | 1.9 (10 December 2026): off-system topics are written as procedures, with numbered steps, as master template release 2.2 shows (D-126). 1.8: the reports rule covers Part 3 only; a report that drives a process step is a Part 2 procedure (D-125). 1.7 (9 December 2026): master template release 2.1, with a Cases example (D-121). 1.6: a Cases table allows up to four short actions for each case (D-120). 1.5: a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
+| Version | 1.10 (11 December 2026): each Topic Overview row says what the user does in the subtopic, then an **Output:** line, as master template release 2.3 shows (D-127). 1.9 (10 December 2026): off-system topics are written as procedures, with numbered steps, as master template release 2.2 shows (D-126). 1.8: the reports rule covers Part 3 only; a report that drives a process step is a Part 2 procedure (D-125). 1.7 (9 December 2026): master template release 2.1, with a Cases example (D-121). 1.6: a Cases table allows up to four short actions for each case (D-120). 1.5: a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
 | Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
@@ -33,7 +33,7 @@ Where this file and the authoring guide differ, this file governs.
 
 **2.1 One task, one topic, one guide** (D-045). Each D365 task and its controls is one topic, or a subtopic, in a process-level guide. A task lives in one guide only; other guides link to it. The published version of a guide stays live until its next draft is signed off.
 
-**2.2 The master template** (D-013, D-121, D-126). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.2), completed according to the authoring guide. The template changes only as a numbered release the PG Admin approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
+**2.2 The master template** (D-013, D-121, D-126, D-127). Every guide is a Save As copy of the [master template](../../templates/README.md) (v2.3), completed according to the authoring guide. The template changes only as a numbered release the PG Admin approves, with a change log. The Word file is the editable source; the Markdown preview beside it is updated after the Word file changes. Guide text uses English (United States); UI labels match the D365 screen exactly. Working notes may use UK/AU spelling.
 
 **2.3 Page breaks** (D-022, D-086, D-087, D-115). Part 1, Part 2 and Part 3 each start on a new page, and so does every topic and subtopic in Part 2: Heading 3, Heading 4 and PG Further Subdivision. A heading that directly follows its parent heading stays on that page. Set it while drafting, with **Page break before** on the heading's paragraph or a manual page break just before the heading. Either is fine: use a manual break where Page break before causes layout problems.
 
@@ -94,6 +94,13 @@ Tables copy the concept table (dark blue header row), paragraphs use **PG Body T
 - A single off-system action inside a D365 procedure stays one row, highlighted in light gray as the template shows.
 
 The template's *[Off-system activity]* topic shows the pattern, and the authoring guide's *Document work outside D365* explains it.
+
+**3.9 Topic Overview** (D-127). A topic with subtopics lists them in its Topic Overview table, one row each, with the subtopic's number and title as the link (3.4). Each Description has two parts, as the template shows:
+
+- what the user does in the subtopic, in the order they do it, naming the page and the key controls as the screen shows them, in one or two sentences; *Optional.* comes first when the subtopic can be skipped;
+- a separate line, **Output:** then what the subtopic produces or leaves in place, which is where the next subtopic starts.
+
+The Description sums up the subtopic's own steps, adds nothing they do not say (1.1), and is never a single generic line such as *Review customer balances*.
 
 ## 4. What a guide never says
 
@@ -209,6 +216,7 @@ One or two sentences on what the guide says or lacks. Then the specific decision
 - [ ] Bulleted lists in Bullet 1.2, navigation paths in Bullet-nav, numbered lists in Numbered list 1.1; no CW_Bullet 1 (3.3).
 - [ ] Nested tables in PG Nested Table, of the three kinds only (Fields, Options, Cases), with no steps inside and no vague values (3.6).
 - [ ] Off-system topics written as procedures: numbered steps, no Activity summary or summary section, no separate template box (3.8).
+- [ ] Every Topic Overview row has an **Output:** line (3.9).
 - [ ] Every Part, and every topic and subtopic in Part 2, starts on a new page (Page break before or a manual break); Contents page numbers refreshed (2.3).
 - [ ] No registered person's name in reader-facing text (4.1).
 - [ ] No security role or user group named; the support route goes through the D365 issue form (4.2).
@@ -221,6 +229,6 @@ One or two sentences on what the guide says or lacks. Then the specific decision
 
 - [ ] Nothing invented: every step, label, value, role and approval has a source or an item (1.1).
 - [ ] One action per row; the navigation pattern; no separate Locate steps; what, not how, where the role has its own method (3.1).
-- [ ] Key concepts in the form the content needs (3.2); Part 3 a quick-access summary (2.4); Responsibility names a role (4.2).
+- [ ] Topic Overview rows say what the user does, in order, with the screen labels (3.9). Key concepts in the form the content needs (3.2); Part 3 a quick-access summary (2.4); Responsibility names a role (4.2).
 - [ ] At draft level, one review comment per open item in the register (6.3).
 - [ ] The board card: ticket linked (7.1), BPO and approver filled in (7.2), version and Word link match the file (5.5); open rounds use place references (8.3).
