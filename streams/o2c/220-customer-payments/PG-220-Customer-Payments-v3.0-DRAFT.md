@@ -412,9 +412,9 @@ This topic includes these steps:
 
 | Step | Description |
 |---|---|
-| [2.1.1 Access Customer Settlements](#211-access-customer-settlements) | Open the Process customer settlements page, where imported bank transactions are reviewed and settlement starts. |
-| [2.1.2 Process Customer Settlements – Blue Status](#212-process-customer-settlements--blue-status-customer-identified-on-account) | Review and post payments with a Blue match status: the customer is identified, but the payment is not linked to an invoice. |
-| [2.1.3 Process Customer Settlements – Red Status](#213-process-customer-settlements--red-status-customer-or-invoice-not-identified) | Investigate payments with a Red match status: D365 could not identify the customer or match the payment to an invoice. |
+| [2.1.1 Access Customer Settlements](#211-access-customer-settlements) | Check the legal entity, open Process customer settlements, set the filters and click Apply filter, then review the imported transactions and their Match color.<br>**Output**: the transactions that need action are identified: Blue continues to 2.1.2, Red to 2.1.3. |
+| [2.1.2 Process Customer Settlements – Blue Status](#212-process-customer-settlements--blue-status-customer-identified-on-account) | Select a Blue transaction, click Settle transactions, check the header, the bank narrative and the proposed settlement line, adjust the lines for a combined or multi-invoice payment if needed, and click Post.<br>**Output**: the payment is settled or recorded On account, with a Difference of 0.00 and a voucher. |
+| [2.1.3 Process Customer Settlements – Red Status](#213-process-customer-settlements--red-status-customer-or-invoice-not-identified) | Select a Red transaction with no journal, click Settle transactions and read the bank narrative, then create a settlement line for the customer, found by search, the customer record, Customer eBanking details or the Collections Officer, allocate the Tax invoice and amount, and click Post.<br>**Output**: the payment is posted to the identified customer, settled against the invoice or left On account. |
 
 #### 2.1.1 Access Customer Settlements
 
@@ -541,8 +541,8 @@ This topic includes these steps:
 
 | Step | Description |
 |---|---|
-| [2.2.1 Create a Customer Payment Journal](#221-create-a-customer-payment-journal) | Record the payment in a new customer payment journal. |
-| [2.2.2 Settle the Customer Payment Journal](#222-settle-the-customer-payment-journal) | Settle the journal line against the invoices it pays, then validate and post the journal. |
+| [2.2.1 Create a Customer Payment Journal](#221-create-a-customer-payment-journal) | Check the legal entity, open Customer payment journal, click +New, select the CPJL name and enter a description, then open the lines, enter the customer payment details and validate the journal.<br>**Output**: a validated customer payment journal, ready to settle in 2.2.2. |
+| [2.2.2 Settle the Customer Payment Journal](#222-settle-the-customer-payment-journal) | Select the payment line, open Settle transactions, mark the correct invoices, check that the settlement balance is 0.00 and the currency is right, click OK, then save, validate and post the journal.<br>**Output**: the payment is settled against the correct invoices and the journal is posted. |
 
 #### 2.2.1 Create a Customer Payment Journal
 
@@ -701,12 +701,12 @@ This topic includes these steps:
 
 | Step | Description |
 |---|---|
-| [3.1 Undo a Settlement](#31-undo-a-settlement) | Reverse a settlement made in error or against the wrong invoices. |
-| [3.2 Reverse a Customer Payment Journal](#32-reverse-a-customer-payment-journal) | Reverse a posted customer payment journal and reopen the invoices it settled. |
-| [3.3 Transfer Funds Between Customer Accounts](#33-transfer-funds-between-customer-accounts) | Move a payment to the correct customer account, or between related accounts, with a CPJL. |
-| [3.4 Distribute a Parent Account Payment Across Child Accounts](#34-distribute-a-parent-account-payment-across-child-accounts) | Distribute a payment held on a parent account to confirmed child accounts. |
-| [3.5 Restore an Overpayment Amount](#35-restore-an-overpayment-amount) | Put an overpayment back on a customer account. |
-| [3.6 Write Off a Bank Fee or Small Residual](#36-write-off-a-bank-fee-or-small-residual) | Clear a small residual, such as a bank fee, with a reason code. |
+| [3.1 Undo a Settlement](#31-undo-a-settlement) | Open the customer's transactions from All customers, click the voucher, open Settlement > Undo settlement, mark the lines and click Reverse, then record the reason on the customer's Collections page.<br>**Output**: the payment and the invoices are open again, and the reason is recorded. |
+| [3.2 Reverse a Customer Payment Journal](#32-reverse-a-customer-payment-journal) | Open the posted journal from Customer payment journal, open the voucher, click Reverse transactions, enter the reversal details and reverse, then return to the journal and post.<br>**Output**: the payment is reversed against its original voucher and the invoices it settled are open again. |
+| [3.3 Transfer Funds Between Customer Accounts](#33-transfer-funds-between-customer-accounts) | Create a CPJL with a debit line on the source customer and a matching credit line on the destination customer, both offset to the bank-to-bank transfer clearing account, then validate, post and add a note on both accounts.<br>**Output**: the funds are on the correct customer account. |
+| [3.4 Distribute a Parent Account Payment Across Child Accounts](#34-distribute-a-parent-account-payment-across-child-accounts) | Create a CPJL with a debit on the parent account and a credit line for each confirmed child account, offset to the bank-to-bank transfer clearing account, then validate, post and add a note on each account.<br>**Output**: the parent payment is distributed to the child accounts. |
+| [3.5 Restore an Overpayment Amount](#35-restore-an-overpayment-amount) | Create a CPJL with a credit on the customer account and the Overpayment ledger as the offset, keeping the dimensions, then validate, post and add a note on the account.<br>**Output**: the overpayment amount is back on the customer account. |
+| [3.6 Write Off a Bank Fee or Small Residual](#36-write-off-a-bank-fee-or-small-residual) | In Aged balances, select the customer and the open transaction, click Write off, select the reason code and confirm the amount, then check the write-off journal, mark it ready for approval and notify the approver.<br>**Output**: the write-off journal is with the approver; once approved, it posts and the transaction settles. |
 
 #### 3.1 Undo a Settlement
 
@@ -797,9 +797,9 @@ This topic includes these steps:
 
 | Step | Description |
 |---|---|
-| [3.3.1 Create the Journal and Enter the Source Line](#331-create-the-journal-and-enter-the-source-line) | Create the CPJL and enter the debit line for the customer the funds come from. Output: the source line is complete. |
-| [3.3.2 Enter the Destination Line](#332-enter-the-destination-line) | Enter the matching credit line for the customer receiving the funds. Output: a two-line journal. |
-| [3.3.3 Validate and Post the Journal](#333-validate-and-post-the-journal) | Check the balance, run Simulate Posting, correct errors and post. Output: the transfer is posted. |
+| [3.3.1 Create the Journal and Enter the Source Line](#331-create-the-journal-and-enter-the-source-line) | Check the legal entity, open Customer payment journal and click +New for a CPJL with a description, then enter the date, the source customer, the amount as a Debit, a line description and the Ledger offset to the bank-to-bank transfer clearing account.<br>**Output**: the source line is complete. |
+| [3.3.2 Enter the Destination Line](#332-enter-the-destination-line) | Add a line for the destination customer with the amount as a Credit, a line description and the same Ledger offset to the bank-to-bank transfer clearing account.<br>**Output**: the journal has a source debit line and a matching destination credit line. |
+| [3.3.3 Validate and Post the Journal](#333-validate-and-post-the-journal) | Check that debits equal credits, click Validate > Simulate posting and correct any errors, post the journal, check the transfer and add a note on each account.<br>**Output**: the transfer is posted and noted on both accounts. |
 
 #### 3.3.1 Create the Journal and Enter the Source Line
 
@@ -880,9 +880,9 @@ This topic includes these steps:
 
 | Step | Description |
 |---|---|
-| [3.4.1 Create the Journal and Enter the Parent Line](#341-create-the-journal-and-enter-the-parent-line) | Create the CPJL and enter the debit for the amount being moved off the parent account. Output: the parent line is complete. |
-| [3.4.2 Enter the Child Lines](#342-enter-the-child-lines) | Enter one credit line for each child account. Output: the distribution is entered. |
-| [3.4.3 Validate and Post the Journal](#343-validate-and-post-the-journal) | Check the totals, run Simulate Posting, correct errors, post, and record any residual. Output: the distribution is posted. |
+| [3.4.1 Create the Journal and Enter the Parent Line](#341-create-the-journal-and-enter-the-parent-line) | Check the legal entity, open Customer payment journal and click +New for a CPJL with a description, then enter the date, the parent customer, the amount to move as a Debit, a line description and the Ledger offset to the bank-to-bank transfer clearing account.<br>**Output**: the parent line is complete. |
+| [3.4.2 Enter the Child Lines](#342-enter-the-child-lines) | For each child account, add a line with the child's amount as a Credit, a line description and the same Ledger offset to the bank-to-bank transfer clearing account.<br>**Output**: every child account in the allocation has a credit line. |
+| [3.4.3 Validate and Post the Journal](#343-validate-and-post-the-journal) | Check that the child credits equal the parent debit, click Validate > Simulate posting and correct any errors, post the journal, add a note on each account and check the distribution.<br>**Output**: the distribution is posted and noted on each account. |
 
 #### 3.4.1 Create the Journal and Enter the Parent Line
 
@@ -964,8 +964,8 @@ This topic includes these steps:
 
 | Step | Description |
 |---|---|
-| [3.5.1 Create the Restoration Line](#351-create-the-restoration-line) | Create the CPJL and enter the customer credit with the Overpayment ledger offset. Output: the line is complete. |
-| [3.5.2 Validate and Post the Journal](#352-validate-and-post-the-journal) | Run Simulate Posting, correct errors and post. Output: the amount is back on the customer account. |
+| [3.5.1 Create the Restoration Line](#351-create-the-restoration-line) | Check the legal entity, open Customer payment journal and click +New for a CPJL with a description, then enter the date, the customer and the amount as a Credit, leave the other fields blank, and select the Ledger offset to the Overpayment ledger, keeping the dimensions.<br>**Output**: the restoration line is complete. |
+| [3.5.2 Validate and Post the Journal](#352-validate-and-post-the-journal) | Click Validate > Simulate posting and correct any errors, post the journal, check that the amount is back on the account and add a note.<br>**Output**: the overpayment is back on the customer account and noted. |
 
 #### 3.5.1 Create the Restoration Line
 
@@ -1094,11 +1094,11 @@ This topic includes these steps:
 
 | Step | Description |
 |---|---|
-| [4.1 Maintain Customer Settlement Rules](#41-maintain-customer-settlement-rules) | Updates how D365 applies payments when transactions are allocated incorrectly or placed On Account. Improves settlement accuracy and reduces manual intervention. |
-| [4.2 Maintain Customer Parse Rules](#42-maintain-customer-parse-rules) | Updates how D365 reads the bank narrative when customer or invoice details are not identified. Improved extraction and matching accuracy. |
-| [4.3 Review Remittance Text Analysis Rules](#43-review-remittance-text-analysis-rules) | Analyses how D365 interprets bank narrative to identify why matching failed and determine the correct customer reference. |
-| [4.4 Search for Customer using Alternate name](#44-search-for-customer-using-alternate-name) | Identifies customers using alternate names or references when the standard name is not recognized. |
-| [4.5 Create or Update Customer Alternate Name](#45-create-or-update-customer-alternate-name) | Maintains alternate customer names to improve future matching and reduce repeat investigation. |
+| [4.1 Maintain Customer Settlement Rules](#41-maintain-customer-settlement-rules) | After confirming a matching issue, open the Settlement Rules page, review the existing rules and how they behave, then update a rule or create a new one and save.<br>**Output**: the settlement rules match the expected processing, so fewer transactions need manual allocation. |
+| [4.2 Maintain Customer Parse Rules](#42-maintain-customer-parse-rules) | After confirming a matching issue, copy the bank narrative, open the Parse rules page, review the existing rule and its parsing logic, then update it or create a new one and save.<br>**Output**: D365 reads the bank narrative correctly, so more customers and invoices are identified automatically. |
+| [4.3 Review Remittance Text Analysis Rules](#43-review-remittance-text-analysis-rules) | Copy the bank narrative, open the Remittance text analysis rule page, select the analysis context, paste the narrative and run the analysis, then review the message details and substring matches to identify the customer value.<br>**Output**: you know why matching failed and which next step to take. |
+| [4.4 Search for Customer using Alternate name](#44-search-for-customer-using-alternate-name) | Open Customer eBanking details, search by the alternate name and identify the customer account, then return to Process customer settlements and apply the customer.<br>**Output**: the transaction has the correct customer and can be processed. |
+| [4.5 Create or Update Customer Alternate Name](#45-create-or-update-customer-alternate-name) | Copy the bank narrative, open Customer eBanking details and search by the alternate name; if none exists, create one with the legal entity, customer account and alternate customer name, save, and return to Process customer settlements.<br>**Output**: the alternate name is saved, so later payments with this reference match automatically. |
 
 #### 4.1 Maintain Customer Settlement Rules
 
