@@ -2,6 +2,8 @@
 
 Every guide starts as a Save As copy of the master template and is completed according to the authoring guide (rule 2.2 in [PG-Rules](../standards/rules/PG-Rules.md)). The template changes only as a numbered release the PG Admin approves, recorded below. Where the authoring guide and the rules differ, the rules govern.
 
+Quick reference guides (QRGs) have their own master template, in [`QRG/`](QRG/README.md) (D-128, PG-Rules section 11).
+
 | File | Role |
 |---|---|
 | [`PG_Word_Template-MASTER TEMPLATE.docx`](PG_Word_Template-MASTER%20TEMPLATE.docx) | The master template. Current release: **v2.3**. |

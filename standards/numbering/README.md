@@ -27,6 +27,7 @@ The PG Admin is Daniel Moreira. The Word standards are views of the register: wh
 | 2.3 | 2026-12-08 | **The General family 100-109 is recorded as planned** for high-level D365 guides (D-102). No code is allocated from it until the legacy fixed assets guides at 100 to 102 are retired and released. **Codes are proposed by [`tools/pg_number.py`](../../tools/pg_number.py)** and recorded as *Provisional* until the PG Admin confirms them (D-112). No Word standard changes. |
 | 2.4 | 2026-12-08 | **101 Capital Development and 102 Asset Leasing moved to 901 and 902** on the Training Hub ahead of archiving, and are recorded as historical mappings, so the General family 100-109 has no clash on the Hub (D-116). No Word standard changes. |
 | 2.5 | 2026-12-09 | **431 is renamed Prepaid Expense and Deferrals** (was *Prepaid Expense and Deferral Process*), at the PG Admin's decision (D-122). The R2R Word standard's 431 row changes to match. |
+| 2.6 | 2026-12-12 | **The QRG series** for quick reference guides: Q and four digits, the family's first two digits then a running number (D-128, D-129). The allocation list starts empty; the codes on the QRG mockups are examples. No Word standard changes. |
 
 ## Other series: O-NNNN
 
@@ -40,6 +41,19 @@ Documents that are not procedure guides, such as go-live manuals and cutover run
 | O-number | Document | Allocated | Status |
 |---|---|---|---|
 | O-0001 | CW1 to D365 Migration (allocated as T-0001, renumbered by D-076) | 2026-11-17 | v0.1 working draft ([folder](../../streams/other/o-0001-cw1-to-d365-migration/)) |
+
+## QRG series: QFFNN
+
+Quick reference guides (QRGs) get a Q-code (D-128, D-129, [PG-Rules 11.5](../rules/PG-Rules.md#11-quick-reference-guides)).
+
+- **Q** and four digits: the first two digits are the family of the QRG's main business outcome, the last two a running number within that family from 01. **Q3401** is the first QRG in 340–349 Purchase Requisitions; **Q2201** the first in 220–229 Customer Payments.
+- The code never encodes a related PG and never changes. A QRG links to related guides instead.
+- Claude proposes the next free number in the family and records it in the register's `qrg_series.allocations` as *Provisional*; the PG Admin confirms it. A Q-code is never reused.
+- Working files are named `CLAUDE-QFFNN-Title QRG vX.Y.docx`; the published file is `QFFNN-Title QRG.pdf`.
+
+| Q-code | QRG | Allocated | Status |
+|---|---|---|---|
+| — | None allocated yet | | |
 
 ## Getting a code (D-112)
 

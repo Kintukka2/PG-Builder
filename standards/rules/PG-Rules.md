@@ -5,13 +5,13 @@ The rules for building a D365 procedure guide (PG): how a guide is written, how 
 | Field | Value |
 |---|---|
 | PG Admin | Daniel Moreira. Rules change only with the PG Admin's approval. |
-| Version | 1.10 (11 December 2026): each Topic Overview row says what the user does in the subtopic, then an **Output:** line, as master template release 2.3 shows (D-127). 1.9 (10 December 2026): off-system topics are written as procedures, with numbered steps, as master template release 2.2 shows (D-126). 1.8: the reports rule covers Part 3 only; a report that drives a process step is a Part 2 procedure (D-125). 1.7 (9 December 2026): master template release 2.1, with a Cases example (D-121). 1.6: a Cases table allows up to four short actions for each case (D-120). 1.5: a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
+| Version | 1.11 (12 December 2026): quick reference guides, section 11, with the QRG master template release 1.0 and Q-series codes (D-128, D-129); the support route is *Raise a D365 support ticket* (D-130). 1.10 (11 December 2026): each Topic Overview row says what the user does in the subtopic, then an **Output:** line, as master template release 2.3 shows (D-127). 1.9 (10 December 2026): off-system topics are written as procedures, with numbered steps, as master template release 2.2 shows (D-126). 1.8: the reports rule covers Part 3 only; a report that drives a process step is a Part 2 procedure (D-125). 1.7 (9 December 2026): master template release 2.1, with a Cases example (D-121). 1.6: a Cases table allows up to four short actions for each case (D-120). 1.5: a third kind of nested table, If… \| Then… (D-119). 1.4: the owner of the rules and registers is called the PG Admin (D-117). 1.3: ADO ticket fields, PG owners and taking over, /final-check levels (D-114); manual page breaks allowed (D-115) |
 | Decisions | Each rule cites its decision IDs. The [decision log](../decisions/README.md) lists every ID and what became of it. |
-| Related | [Master template and authoring guide](../../templates/) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
+| Related | [Master template and authoring guide](../../templates/) · [QRG master template](../../templates/QRG/README.md) · [numbering standards](../numbering/README.md) · [stakeholder register](../stakeholders/README.md) · [Training Hub links](../training-hub/README.md) |
 
 Where this file and the authoring guide differ, this file governs.
 
-**Contents:** [1 Evidence](#1-evidence) · [2 Scope and structure](#2-scope-and-structure) · [3 Writing the guide](#3-writing-the-guide) · [4 What a guide never says](#4-what-a-guide-never-says) · [5 Files, names and versions](#5-files-names-and-versions) · [6 Notes, items and comments](#6-notes-items-and-comments) · [7 Starting a guide](#7-starting-a-guide) · [8 Questions to the SME](#8-questions-to-the-sme) · [9 Review, sign-off and publication](#9-review-sign-off-and-publication) · [10 Before a guide is committed or sent](#10-before-a-guide-is-committed-or-sent)
+**Contents:** [1 Evidence](#1-evidence) · [2 Scope and structure](#2-scope-and-structure) · [3 Writing the guide](#3-writing-the-guide) · [4 What a guide never says](#4-what-a-guide-never-says) · [5 Files, names and versions](#5-files-names-and-versions) · [6 Notes, items and comments](#6-notes-items-and-comments) · [7 Starting a guide](#7-starting-a-guide) · [8 Questions to the SME](#8-questions-to-the-sme) · [9 Review, sign-off and publication](#9-review-sign-off-and-publication) · [10 Before a guide is committed or sent](#10-before-a-guide-is-committed-or-sent) · [11 Quick reference guides](#11-quick-reference-guides)
 
 ---
 
@@ -106,7 +106,7 @@ The Description sums up the subtopic's own steps, adds nothing they do not say (
 
 **4.1 People's names** (D-099). A guide names roles, never people: **Group Billing and Credit Manager**, not the person who holds the role. This covers everything the reader sees. The version history, notes to the author, the register and the board may name people. The roles and the people who hold them are in the [stakeholder register](../stakeholders/README.md). When a source names a person whose role is not known, it is an item for the PG owner.
 
-**4.2 Security roles, access and support** (D-018, D-083, D-109). A guide never names a security role and never asks about one. Where it needs to say how a user gets access, it says that their manager requests their D365 profile, which gives them the access they need. For a missing page, module or control, or any other problem, the user raises it with the **BAU Support team** through the **D365 issue form**. No item, comment or question asks for a security role; any that come in from a source are closed under this rule.
+**4.2 Security roles, access and support** (D-018, D-083, D-109, D-130). A guide never names a security role and never asks about one. Where it needs to say how a user gets access, it says that their manager requests their D365 profile, which gives them the access they need. For a missing page, module or control, or any other problem, the user raises a D365 support ticket with the **BAU Support team**: the link text is **Raise a D365 support ticket**, to the support form. Until their next release, the PG master template and authoring guide still call it the *D365 issue form*; it is the same form. No item, comment or question asks for a security role; any that come in from a source are closed under this rule.
 
 **4.3 Favorites reminders** (D-084). The Getting Started guide teaches Favorites. Other guides give the navigation path only and never add "you can also open … from your Favorites". A guide may still list the pages worth adding to Favorites for its work.
 
@@ -219,7 +219,7 @@ One or two sentences on what the guide says or lacks. Then the specific decision
 - [ ] Every Topic Overview row has an **Output:** line (3.9).
 - [ ] Every Part, and every topic and subtopic in Part 2, starts on a new page (Page break before or a manual break); Contents page numbers refreshed (2.3).
 - [ ] No registered person's name in reader-facing text (4.1).
-- [ ] No security role or user group named; the support route goes through the D365 issue form (4.2).
+- [ ] No security role or user group named; the support route is a D365 support ticket to the BAU Support team (4.2).
 - [ ] No Favorites reminders outside the Getting Started guide (4.3).
 - [ ] Notes to the author and review comments: at draft level each note has its comment and item; at final level none are left (6.2, 6.3, 9.1).
 - [ ] No template prompts left at final level (9.1).
@@ -232,3 +232,24 @@ One or two sentences on what the guide says or lacks. Then the specific decision
 - [ ] Topic Overview rows say what the user does, in order, with the screen labels (3.9). Key concepts in the form the content needs (3.2); Part 3 a quick-access summary (2.4); Responsibility names a role (4.2).
 - [ ] At draft level, one review comment per open item in the register (6.3).
 - [ ] The board card: ticket linked (7.1), BPO and approver filled in (7.2), version and Word link match the file (5.5); open rounds use place references (8.3).
+
+## 11. Quick reference guides
+
+A quick reference guide (QRG) is a short, scannable guide to one task: the steps, the key facts and where to get help (D-128). Sections 1 to 10 apply to a QRG as they apply to a PG, except where this section says otherwise.
+
+**11.1 What a QRG covers** (D-128). One user goal per QRG, such as *delegate a work item*. It may hold a few routes to that goal, one numbered section each, but never a whole process. A QRG does not depend on a PG: it may be drawn from an approved guide or written from sources of its own. Where a related guide exists, the QRG links to it (3.5); a task still has one home guide (2.1).
+
+**11.2 The QRG master template** (D-128). Every QRG is a Save As copy of the [QRG master template](../../templates/QRG/README.md) (release 1.0), portrait or landscape, and changes only as a numbered release, as in 2.2. A QRG is as short as the task allows, usually one or two pages; there is no fixed limit.
+
+**11.3 Layout** (D-128).
+
+- **Page 1 sidebar**, in this order: **Who**, **When**, **Where**, a divider, **Need help?**, **Watch out**, and **Links** at the bottom. Every QRG has Need help: *Raise a D365 support ticket* (4.2), plus any contact for the task. Watch out appears only when there is a trap worth flagging. Links always holds *Procedure Guides* and *Raise a D365 support ticket*, then the related guides, templates and pages.
+- **Page 1 main area:** the top line *QUICK REFERENCE GUIDE · Q-code · stream*, the title, the **Description** box (what the task achieves and when, with the key terms in bold), then numbered sections of steps.
+- **Later pages** start with a section break. They have no sidebar: a slim band carries the logo, *QUICK REFERENCE GUIDE · Q-code* and the title, and the content runs full width. A callout that belongs to a later page (Need help, Watch out) sits on that page in a box, so the reader never has to go back to page 1 for it.
+- **Footer on every page:** the code, the version and the page count. The version appears only in the footer.
+
+**11.4 Writing a QRG** (D-128). Steps follow 3.1: one action per step, an *italic* verb, **bold** UI labels and the navigation pattern, in the template's step table. An example value or a note sits in its own box under the step it belongs to (**EXAMPLE**, **NOTE**). Three or more fields go in a Field \| What to do table (3.6). Screenshots are cropped to the controls the steps use, carry a caption, and show no person's name or sensitive data (3.7, 4.1). Sections 1, 3.5, 4 and 6 apply unchanged.
+
+**11.5 Codes and file names** (D-129). A QRG code is **Q** and four digits: the first two are the family of the QRG's main business outcome (5.2), the last two a running number within that family. Q3401 is the first QRG in 340–349 Purchase Requisitions. The code never encodes a related PG and never changes. The QRG list in the [numbering register](../numbering/README.md) is the allocation authority: Claude proposes the next free number there and records it as *Provisional*, and the PG Admin confirms it. Files follow 5.3 with *QRG* in place of *PG*: `CLAUDE-Q3401-<Title> QRG v0.1.docx`, `REVIEW COPY-Q3401-<Title> QRG v0.1.docx`, and the published `Q3401-<Title> QRG.pdf`. Versions follow 5.5; release 1.0 of the template has no version history table, so each version is recorded in the QRG's register and on its card.
+
+**11.6 Review and publication** (D-128). A QRG has a card on the board and follows the lanes of 7.3. When all its content comes from an approved source, such as a published PG, the SME rounds are skipped: Drafting, then the PG owner's `/final-check`, then Ready to publish, which only the PG Admin moves. Otherwise it goes through every lane, SME rounds included (section 8). Sections 9 and 10 apply, except the checks that concern a PG's Parts, Topic Overviews and page breaks.

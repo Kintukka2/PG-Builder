@@ -43,7 +43,7 @@ Read the sources in full, then the authoring guide and rules 1 to 4 and 6.2. The
    - **Part 1**: what the reader needs to know. Key concepts in the form each needs (3.2).
    - **Part 2**: one topic per task. Action and Description rows, one action per row, an *italic* verb and **bold** UI labels, the boundary rows, the navigation pattern (3.1). Nested tables only of the three kinds: Fields, Options and Cases (3.6). A topic done outside D365 is a procedure too: the Off-system callout, PROCESS START with Responsibility, numbered steps, the file linked in the step that opens it, and the hand-off to the next topic (3.8). Every Part, topic and subtopic starts on a new page (2.3).
    - **Part 3**: a quick-access summary of the reports (2.4).
-   - Roles, never people's names (4.1). No security roles; access through the manager's D365 profile request, problems to the BAU Support team through the D365 issue form (4.2). No Favorites reminders (4.3).
+   - Roles, never people's names (4.1). No security roles; access through the manager's D365 profile request, problems raised as a D365 support ticket with the BAU Support team (4.2, D-130). No Favorites reminders (4.3).
    - A reference to another published guide is a link to it, with its code and title (3.5).
    - The version history: one row, `0.1`, the person's name, *Generator draft*.
 3. **Mark every gap.** Where a fact is missing (a label, a value, an approval, a step), write the action without inventing it, and add a note to the author in the **ACTION: REVIEW REQUIREMENT** style with a Word comment saying what is needed (6.2). Keep a numbered list of these open points as you go.
