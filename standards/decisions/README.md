@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-127; D-057 never used. The next ID is **D-128**. |
+| IDs | D-001 to D-130; D-057 never used. The next ID is **D-131**. |
 | PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -12,7 +12,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Status | Meaning | Count |
 |---|---|---|
-| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 55 |
+| **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 58 |
 | **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 47 |
 | **Superseded** | Replaced by a later decision, named in *Goes to*. | 15 |
 | **Retired** | No longer applies. | 4 |
@@ -152,6 +152,9 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-125 | 2026-12-10 | Reports: the "how and when to run it is up to the user" rule covers Part 3 only; a report that drives a process step is a Part 2 procedure | Rule | Part 3 Reports | PG-Rules 2.4 v1.8 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 | D-126 | 2026-12-10 | Off-system topics are written as procedures: the Off-system callout, PROCESS START with Responsibility, numbered steps, the file linked in its step, and a closing row that hands off to the next topic. Master template and authoring guide release 2.2 show it, with the PG Off-System Box style | Rule | Off-system topics; the master template | PG-Rules 2.2 and 3.8 v1.9; `tools/pg_check.py` check; `templates/README.md` release 2.2 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 | D-127 | 2026-12-11 | Topic Overview rows say what the user does in the subtopic, in order and with the screen labels, then an **Output:** line with what it produces. Master template and authoring guide release 2.3 show it | Rule | Topic Overview; the master template | PG-Rules 2.2 and 3.9 v1.10; `tools/pg_check.py` check; `templates/README.md` release 2.3 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-128 | 2026-12-12 | Quick reference guides (QRGs): a short guide to one task, built in the new QRG master template release 1.0 (portrait and landscape). Page 1 has a sidebar (Who, When, Where, Need help, Watch out, Links); later pages have a slim band and full-width content, with their own callouts; the version shows only in the footer. A QRG need not come from a PG; one built only from an approved source skips the SME rounds | Rule | Quick reference guides | PG-Rules section 11 v1.11; `templates/QRG/README.md` release 1.0 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-129 | 2026-12-12 | QRG codes are Q and four digits: the family's first two digits, then a running number within the family (Q3401). The code never encodes a related PG; the QRG list in the numbering register allocates them, and the PG Admin confirms them | Rule | Quick reference guides; codes | PG-Rules 11.5 v1.11; numbering register 2.6 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-130 | 2026-12-12 | The support route is called *Raise a D365 support ticket*, the title of the form's link, in PGs and QRGs alike; it replaces *D365 issue form* | Rule | What a guide never says | PG-Rules 4.2 v1.11; the PG master template and authoring guide follow at their next release; `tools/pg_check.py` accepts both | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 

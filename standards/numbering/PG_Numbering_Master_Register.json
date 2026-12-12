@@ -1,7 +1,7 @@
 {
   "standard": "PG numbering master register",
-  "version": "2.5",
-  "date": "2026-12-09",
+  "version": "2.6",
+  "date": "2026-12-12",
   "owner": "Daniel Moreira",
   "status": "Current numbering baseline. Held in the PG-Builder repository as the single allocation authority (D-070).",
   "evidence": "Daniel confirms numbering changes completed. November 17 screenshot verifies 300, 310, 320, 340, 350 and 361; prior screenshots confirm 398, 399 and 500. Other assignments use the established registers and chat decisions. This is not an independent live-link or content-approval audit.",
@@ -671,6 +671,17 @@
       }
     ]
   },
+  "qrg_series": {
+    "format": "QFFNN",
+    "purpose": "Quick reference guides (QRGs): short guides to one task, built in the QRG master template (D-128).",
+    "rules": [
+      "A QRG code is Q and four digits: FF is the first two digits of the family of the QRG's main business outcome, NN a running number within that family from 01 (D-129). Q3401 is the first QRG in 340-349 Purchase Requisitions.",
+      "The code never encodes a related PG and never changes, even if a related PG is renumbered. A QRG links to related guides instead.",
+      "Claude proposes the next free NN in the family and records it here as Provisional; the PG Admin confirms it. A Q-code is never reused.",
+      "Working files are named CLAUDE-QFFNN-Title QRG vX.Y.docx; the published file is QFFNN-Title QRG.pdf."
+    ],
+    "allocations": []
+  },
   "editions": [
     {
       "version": "2.0",
@@ -701,6 +712,11 @@
       "version": "2.5",
       "date": "2026-12-09",
       "change": "431 renamed Prepaid Expense and Deferrals (was Prepaid Expense and Deferral Process), at the PG Admin's decision (D-122)."
+    },
+    {
+      "version": "2.6",
+      "date": "2026-12-12",
+      "change": "The QRG series (Q and four digits) for quick reference guides, with an empty allocation list (D-128, D-129)."
     }
   ]
 }

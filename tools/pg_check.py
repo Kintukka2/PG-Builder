@@ -180,8 +180,8 @@ def checks(g, level):
     # Security roles and support (4.2)
     sec = sorted({m.group(0) for m in re.finditer(r'(?i)\b(security role|security group|user group)s?\b', body)})
     add('FAIL' if sec else 'PASS', 'Security roles (4.2)', ', '.join(sec) if sec else 'No security role or user group named.', 'Name the role responsible; access: the manager requests the D365 profile.' if sec else '')
-    if re.search(r'(?i)BAU Support', body) and not re.search(r'(?i)issue form', body):
-        add('WARN', 'Support route (4.2)', 'BAU Support team named without the D365 issue form.', 'Say: raise it with the BAU Support team through the D365 issue form.')
+    if re.search(r'(?i)BAU Support', body) and not re.search(r'(?i)issue form|D365 support ticket', body):
+        add('WARN', 'Support route (4.2)', 'BAU Support team named without the support route.', 'Say: raise a D365 support ticket with the BAU Support team (D-130).')
 
     # Favorites (4.3)
     fav = [l.strip()[:80] for l in reader if re.search(r'(?i)(from|in|via) (your )?favou?rites', l)]
@@ -216,8 +216,9 @@ def checks(g, level):
     linked = set()
     for h in g.body.iter(q('hyperlink')):
         if h.get('{%s}id' % R): linked.add(re.sub(r'\s+', ' ', text(h).replace('\xa0', ' ')).strip())
-    need = ['D365 issue form', 'Atlas D365 User Support Hub', 'AVA - Atlas Virtual Assistant', 'Procedure Guides', 'Atlas Training Hub']
-    gone = [k for k in need if not any(k in l for l in linked)]
+    # The support form is 'Raise a D365 support ticket' from D-130; the PG template still says 'D365 issue form' until its next release.
+    need = [('D365 issue form', 'Raise a D365 support ticket'), ('Atlas D365 User Support Hub',), ('AVA - Atlas Virtual Assistant',), ('Procedure Guides',), ('Atlas Training Hub',)]
+    gone = [k[0] for k in need if not any(any(a in l for a in k) for l in linked)]
     add('FAIL' if gone else 'PASS', 'Additional Resources (3.5)', ('Missing links: ' + ', '.join(gone)) if gone else 'All five template links present.', 'Keep the template\'s Additional Resources links.' if gone else '')
     return res
 
