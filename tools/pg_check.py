@@ -216,7 +216,7 @@ def checks(g, level):
     linked = set()
     for h in g.body.iter(q('hyperlink')):
         if h.get('{%s}id' % R): linked.add(re.sub(r'\s+', ' ', text(h).replace('\xa0', ' ')).strip())
-    # The support form is 'Raise a D365 support ticket' from D-130; the PG template still says 'D365 issue form' until its next release.
+    # The support form is 'Raise a D365 support ticket' from template release 2.4 (D-130); guides built earlier say 'D365 issue form'.
     need = [('D365 issue form', 'Raise a D365 support ticket'), ('Atlas D365 User Support Hub',), ('AVA - Atlas Virtual Assistant',), ('Procedure Guides',), ('Atlas Training Hub',)]
     gone = [k[0] for k in need if not any(any(a in l for a in k) for l in linked)]
     add('FAIL' if gone else 'PASS', 'Additional Resources (3.5)', ('Missing links: ' + ', '.join(gone)) if gone else 'All five template links present.', 'Keep the template\'s Additional Resources links.' if gone else '')
