@@ -680,7 +680,19 @@
       "Claude proposes the next free NN in the family and records it here as Provisional; the PG Admin confirms it. A Q-code is never reused.",
       "Working files are named CLAUDE-QFFNN-Title QRG vX.Y.docx; the published file is QFFNN-Title QRG.pdf."
     ],
-    "allocations": []
+    "allocations": [
+      {
+        "code": "Q3401",
+        "title": "Add a Document Reference to a Purchase Order",
+        "family": "340-349 Purchase Requisitions",
+        "area": "Procurement",
+        "source": "Adding Additional Information to a Purchase Order - SOP (V0.1), written and approved by the Procurement BPO",
+        "allocated": "2026-12-12",
+        "owner": "Daniel Moreira",
+        "status": "Provisional",
+        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+      }
+    ]
   },
   "editions": [
     {
