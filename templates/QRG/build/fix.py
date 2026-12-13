@@ -33,6 +33,8 @@ for f in sys.argv[1:]:
         if it.filename.endswith('.xml') and it.filename.startswith('word/'):
             s=data.decode()
             s=re.sub(r'<w:highlightCs [^>]*/>','',s)
+            # A line height with no rule is read as exact by some readers, clipping pictures and wrapped titles: say auto.
+            s=re.sub(r'<w:spacing((?:(?!w:lineRule)[^>])*?w:line="\d+"(?:(?!w:lineRule)[^>])*?)/>',r'<w:spacing\1 w:lineRule="auto"/>',s)
             if it.filename.startswith('word/header') and '<w:tbl>' in s:
                 a=s.index('<w:tbl>'); b=s.index('</w:tbl>',s.rindex('<w:tbl>') if s.count('<w:tbl>')==1 else a)+8
                 # outermost table: find matching end
