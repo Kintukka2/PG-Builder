@@ -9,7 +9,7 @@
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
 | Code | 340 (assigned) |
 | Template | Master template release 2.4, PG Rules 1.13 |
-| Items | 12 (G340-01 to G340-12): 11 open (8 blocking), 1 non-blocking. |
+| Items | 12 open (G340-01 to G340-12): 9 blocking for 340 (G340-01 to G340-08, G340-10), 2 asked for other guides (G340-11 for the PO amendments guide, G340-12 for 310), 1 non-blocking (G340-09). 9 review comments. |
 | Last updated | 2026-12-14 |
 
 This file is the guide's question log (PG-Rules 6.1). Item IDs are stable and never reused, also after a merge. Each open item that still needs an answer has one Word review comment at the place it matters most, starting with its ID, or with its question number once asked (6.3, 8.6).
