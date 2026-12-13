@@ -4,10 +4,10 @@ A quick reference guide (QRG) is a short, scannable guide to one task: the steps
 
 | File | Role |
 |---|---|
-| [`QRG_Word_Template-MASTER TEMPLATE.docx`](QRG_Word_Template-MASTER%20TEMPLATE.docx) | The portrait master. Current release: **1.0**. |
-| [`QRG_Word_Template-MASTER TEMPLATE (Landscape).docx`](QRG_Word_Template-MASTER%20TEMPLATE%20(Landscape).docx) | The landscape master, the same layout and styles on A4 landscape. Current release: **1.0**. |
+| [`QRG_Word_Template-MASTER TEMPLATE.docx`](QRG_Word_Template-MASTER%20TEMPLATE.docx) | The portrait master. Current release: **1.1**. |
+| [`QRG_Word_Template-MASTER TEMPLATE (Landscape).docx`](QRG_Word_Template-MASTER%20TEMPLATE%20(Landscape).docx) | The landscape master, the same layout and styles on A4 landscape. Current release: **1.1**. |
 | [`Preview-TEMPLATE.md`](Preview-TEMPLATE.md) | The Markdown preview a new QRG starts with. |
-| [`build/`](build/) | The source both masters are built from: `build.js` and `fix.py`, with the white logo. Change the masters there, never by hand. |
+| [`build/`](build/) | The source both masters are built from: `build.js` and `fix.py`, with the white logo. Change the masters there, never by hand. `build.js` also exports `qrgDocument()` and the components, so a QRG can be built from the same parts (see Q3401's `build/`). |
 
 The design was settled on the [QRG mockups canvas](https://claude.ai/artifact/CndN7uuV6b5NjsDfBUgGu2): directions C (page 1) and C3 (later pages).
 
@@ -45,3 +45,4 @@ The fonts are DM Sans and DM Mono, as in the PG master template; the colours are
 | Release | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-12 | First release (D-128): portrait and landscape masters, the page 1 sidebar and the later-page band, the styles above, and the Q-series code in the top line and footer (D-129). |
+| 1.1 | 2026-12-13 | Fix, found building the first QRG (Q3401): every style's line height now says *auto*, so a wrapped title and inline screenshots are no longer clipped where a reader takes an unruled line height as exact. Nothing else changes; the build source can now be reused by a QRG's own build. |

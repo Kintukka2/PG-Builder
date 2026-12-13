@@ -95,7 +95,7 @@ function box(width, segs, after = 100) {
   }), new Paragraph({ style: 'QRGSpacer' })];
 }
 
-function descriptionBox(width) {
+function descriptionBox(width, segs = ['[What the task achieves and when the reader uses it, in two or three sentences. Put the key terms in ', 'b:bold', '.]']) {
   return new Table({
     width: { size: width, type: WidthType.DXA }, columnWidths: [width], layout: TableLayoutType.FIXED,
     rows: [new TableRow({ children: [new TableCell({
@@ -105,7 +105,7 @@ function descriptionBox(width) {
       margins: { top: 160, bottom: 160, left: 220, right: 220 },
       children: [
         P('QRGBoxText', ['k:Description'], { spacing: { after: 60 } }),
-        P('QRGBoxText', ['[What the task achieves and when the reader uses it, in two or three sentences. Put the key terms in ', 'b:bold', '.]']),
+        P('QRGBoxText', segs),
       ],
     })] })],
   });
@@ -158,7 +158,14 @@ function screenshot(width, label) {
 }
 
 // ---------- sidebar (page 1) ----------
-function sidebar(pageH, sideW) {
+// c: { who, when, where: segs; help: TextRun/link children; watch: segs or null to leave Watch out out; links: [children] }
+const SIDEBAR_PROMPTS = {
+  who: ['[Role responsible]'], when: ['[Event or condition that starts the task]'], where: ['[Module › Page]'],
+  help: () => [new TextRun('[Task-specific contact, if any.] Something missing in D365? '), link('Raise a D365 support ticket', FORM, 'QRGSidebarLink'), new TextRun('.')],
+  watch: ['[Optional. The one trap the reader must avoid. Delete this section if there is none.]'],
+  links: () => [[runs(['[Other link: guide, template or page]'])[0]]],
+};
+function sidebar(pageH, sideW, c = SIDEBAR_PROMPTS) {
   const linksH = 1900;
   const cell = (kids, extra = {}) => new TableCell({
     width: { size: sideW, type: WidthType.DXA }, children: kids, borders: { top: NONE, bottom: NONE, left: NONE, right: NONE },
@@ -166,20 +173,19 @@ function sidebar(pageH, sideW) {
   });
   const main = [
     new Paragraph({ spacing: { before: 520, after: 120 }, children: [new ImageRun({ type: 'png', data: LOGO_W, transformation: { width: 120, height: 37 }, altText: { title: 'WiseTech Global', description: 'WiseTech Global logo', name: 'Logo' } })] }),
-    P('QRGSidebarLabel', ['Who']), P('QRGSidebarText', ['[Role responsible]']),
-    P('QRGSidebarLabel', ['When']), P('QRGSidebarText', ['[Event or condition that starts the task]']),
-    P('QRGSidebarLabel', ['Where']), P('QRGSidebarText', ['[Module › Page]']),
+    P('QRGSidebarLabel', ['Who']), P('QRGSidebarText', c.who),
+    P('QRGSidebarLabel', ['When']), P('QRGSidebarText', c.when),
+    P('QRGSidebarLabel', ['Where']), P('QRGSidebarText', c.where),
     P('QRGSidebarDivider', ['']),
     P('QRGSidebarLabelHelp', ['Need help?']),
-    new Paragraph({ style: 'QRGSidebarText', children: [new TextRun('[Task-specific contact, if any.] Something missing in D365? '), link('Raise a D365 support ticket', FORM, 'QRGSidebarLink'), new TextRun('.')] }),
-    P('QRGSidebarLabelWatch', ['Watch out']),
-    P('QRGSidebarText', ['[Optional. The one trap the reader must avoid. Delete this section if there is none.]']),
+    new Paragraph({ style: 'QRGSidebarText', children: c.help() }),
+    ...(c.watch ? [P('QRGSidebarLabelWatch', ['Watch out']), P('QRGSidebarText', c.watch)] : []),
   ];
   const links = [
     P('QRGSidebarLabel', ['Links'], { spacing: { before: 0, after: 60 } }),
     new Paragraph({ style: 'QRGSidebarText', children: [link('Procedure Guides', PGLIB, 'QRGSidebarLink')] }),
     new Paragraph({ style: 'QRGSidebarText', children: [link('Raise a D365 support ticket', FORM, 'QRGSidebarLink')] }),
-    P('QRGSidebarText', ['[Other link: guide, template or page]']),
+    ...c.links().map((kids) => new Paragraph({ style: 'QRGSidebarText', children: kids })),
   ];
   return new Table({
     width: { size: sideW, type: WidthType.DXA }, columnWidths: [sideW], layout: TableLayoutType.FIXED, borders: NO_BORDERS,
@@ -191,7 +197,7 @@ function sidebar(pageH, sideW) {
 }
 
 // ---------- page-2 band (header of later pages) ----------
-function band(pageW, margin) {
+function band(pageW, margin, code = 'Q[CODE]', title = '[Task title]') {
   const logoW = 3000, txtW = pageW - logoW;
   const cell = (w, kids, ml) => new TableCell({
     width: { size: w, type: WidthType.DXA }, children: kids, verticalAlign: VerticalAlign.CENTER,
@@ -202,16 +208,16 @@ function band(pageW, margin) {
     width: { size: pageW, type: WidthType.DXA }, columnWidths: [logoW, txtW], layout: TableLayoutType.FIXED, borders: NO_BORDERS,
     rows: [new TableRow({ height: { value: 1000, rule: HeightRule.EXACT }, children: [
       cell(logoW, [new Paragraph({ spacing: { before: 0, after: 0, line: 240, lineRule: 'auto' }, children: [new ImageRun({ type: 'png', data: LOGO_W, transformation: { width: 92, height: 28 }, altText: { title: 'WiseTech Global', description: 'WiseTech Global logo', name: 'Logo' } })] })], margin),
-      cell(txtW, [P('QRGBandLine', ['Quick Reference Guide · Q[CODE]']), P('QRGBandTitle', ['[Task title]'])], 200),
+      cell(txtW, [P('QRGBandLine', ['Quick Reference Guide · ' + code]), P('QRGBandTitle', [title])], 200),
     ] })],
   });
 }
 
-function footer(textW) {
+function footer(textW, code = 'Q[CODE]', version = 'V0.1') {
   return new Footer({ children: [new Paragraph({ style: 'QRGFooter', tabStops: [{ type: 'right', position: textW }], children: [
     new TextRun('For internal use only · © 2026 WiseTech Global'),
     new TextRun({ children: [new Tab()] }),
-    new TextRun({ text: 'Q[CODE] · V0.1 · ', font: MONO }),
+    new TextRun({ text: code + ' · ' + version + ' · ', font: MONO }),
     new TextRun({ children: [PageNumber.CURRENT], font: MONO }),
     new TextRun({ text: ' / ', font: MONO }),
     new TextRun({ children: [PageNumber.TOTAL_PAGES], font: MONO }),
@@ -219,66 +225,82 @@ function footer(textW) {
 }
 
 // ---------- document ----------
-function build(landscape) {
-  const A4W = 11906, A4H = 16838;
+const A4W = 11906, A4H = 16838;
+const LAYOUT = { sideW: 3400, gap: 640, right: 680, top: 640, bottom: 860, m2: 680 };
+// Main text widths (DXA) for page 1 and for later pages.
+function widths(landscape) {
+  const pageW = landscape ? A4H : A4W, L = LAYOUT;
+  return { w1: pageW - L.sideW - L.gap - L.right, w2: pageW - 2 * L.m2 };
+}
+
+// spec: { docTitle, docDescription, code, version, bandTitle, sidebar (see sidebar()), page1: (w1) => [...], page2: (w2) => [...] }
+function qrgDocument(landscape, spec) {
   const pageW = landscape ? A4H : A4W, pageH = landscape ? A4W : A4H;
-  const sideW = 3400, gap = 640, right = 680, top = 640, bottom = 860, m2 = 680;
-  const w1 = pageW - sideW - gap - right; // main width on page 1
-  const w2 = pageW - 2 * m2;              // main width on later pages
-
-  const page1 = [
-    P('QRGTopLine', ['Quick Reference Guide · Q[CODE] · [Stream]']),
-    P('QRGTitle', ['[Task title: verb first, sentence case]']),
-    descriptionBox(w1),
-    heading('01', '[Section title]'),
-    stepTable(w1, [
-      { text: ['v:Check', ' the ', 'b:Entity', ', then ', 'v:click', ' ', 'b:Modules', ' › ', 'b:[Module]', ' › ', 'b:[Menu]', ' › ', 'b:[Page]', '.'] },
-      { text: ['In ', 'b:[Area]', ', ', 'v:click', ' ', 'b:[Control label]', '.'] },
-      { text: ['v:Enter', ' the ', 'b:[Field label]', '.'], extra: (w) => [
-        ...box(w, ['k:Example', '  [Example value or format]']),
-        ...box(w, ['k:Note', '  [Short note that belongs to this step.]']),
-      ] },
-      { text: ['v:Enter', ' the ', 'b:[Group]', ' fields.'], extra: (w) => [
-        fieldTable(w, ['Field', 'What to do'], [['[Field]', ['[Value, or the rule for choosing it]']], ['[Field]', ['v:Leave the default', '.']]]),
-        new Paragraph({ spacing: { after: 80 } }),
-      ] },
-      { text: ['v:Confirm', ' the ', 'b:[action]', '. ', 'a:[Label not in the source: item Q[CODE]-01]'] },
-    ]),
-    new Paragraph({ spacing: { before: 200 } }),
-    screenshot(Math.round(w1 * 0.8), '[Screenshot: crop to the controls the steps use]'),
-    P('QRGCaption', ['[Caption: what the screenshot shows, with the ', 'b:screen labels', '.]']),
-  ];
-
-  const page2 = [
-    heading('02', '[Section title]'),
-    stepTable(w2, [
-      { text: ['v:Open', ' the ', 'b:[Page]', '.'] },
-      { text: ['v:Check', ' the ', 'b:[Result]', '.'] },
-    ]),
-    heading('03', 'Final check'),
-    fieldTable(w2, ['Check', 'Confirm'], [['[Check]', ['[What the reader confirms]']], ['[Check]', ['[What the reader confirms]']]]),
-    new Paragraph({ style: 'QRGSpacer', spacing: { before: 200 } }),
-    ...box(w2, ['k:Need help?', '  [Help that belongs to this page.] Something missing in D365? ', new ExternalHyperlink({ link: FORM, children: [new TextRun({ text: 'Raise a D365 support ticket', style: 'QRGLink' })] }), '.']),
-    ...box(w2, ['k:Watch out', '  [Optional. A trap that belongs to this page.]']),
-  ];
-
+  const { sideW, gap, right, top, bottom, m2 } = LAYOUT;
+  const { w1, w2 } = widths(landscape);
   const size = { width: A4W, height: A4H, orientation: landscape ? PageOrientation.LANDSCAPE : PageOrientation.PORTRAIT };
   return new Document({
-    creator: 'PG Builder', title: 'QRG master template', description: 'Quick Reference Guide master template, release 1.0',
+    creator: 'PG Builder', title: spec.docTitle, description: spec.docDescription,
     styles,
     sections: [
-      { properties: { page: { size, margin: { top, bottom, left: sideW + gap, right, header: 0, footer: 360 } } }, headers: { default: new Header({ children: [sidebar(pageH, sideW), new Paragraph({})] }) }, footers: { default: footer(w1) }, children: page1 },
+      { properties: { page: { size, margin: { top, bottom, left: sideW + gap, right, header: 0, footer: 360 } } }, headers: { default: new Header({ children: [sidebar(pageH, sideW, spec.sidebar), new Paragraph({})] }) }, footers: { default: footer(w1, spec.code, spec.version) }, children: spec.page1(w1) },
       { properties: { type: SectionType.NEXT_PAGE, page: { size, margin: { top: 1000 + 440, bottom, left: m2, right: m2, header: 0, footer: 360 } } },
-        headers: { default: new Header({ children: [band(pageW, m2), new Paragraph({ spacing: { after: 0 } })] }) },
-        footers: { default: footer(w2) }, children: page2 },
+        headers: { default: new Header({ children: [band(pageW, m2, spec.code, spec.bandTitle), new Paragraph({ spacing: { after: 0 } })] }) },
+        footers: { default: footer(w2, spec.code, spec.version) }, children: spec.page2(w2) },
     ],
   });
 }
 
-(async () => {
-  const out = process.argv[2] || __dirname;
-  for (const [land, name] of [[false, 'QRG_Word_Template-MASTER TEMPLATE.docx'], [true, 'QRG_Word_Template-MASTER TEMPLATE (Landscape).docx']]) {
-    fs.writeFileSync(path.join(out, name), await Packer.toBuffer(build(land)));
-    console.log('wrote', name);
-  }
-})();
+// The master template: every value is a prompt in square brackets.
+function build(landscape) {
+  return qrgDocument(landscape, {
+    docTitle: 'QRG master template', docDescription: 'Quick Reference Guide master template, release 1.0',
+    code: 'Q[CODE]', version: 'V0.1', bandTitle: '[Task title]', sidebar: SIDEBAR_PROMPTS,
+    page1: (w1) => [
+        P('QRGTopLine', ['Quick Reference Guide · Q[CODE] · [Stream]']),
+        P('QRGTitle', ['[Task title: verb first, sentence case]']),
+        descriptionBox(w1),
+        heading('01', '[Section title]'),
+        stepTable(w1, [
+          { text: ['v:Check', ' the ', 'b:Entity', ', then ', 'v:click', ' ', 'b:Modules', ' › ', 'b:[Module]', ' › ', 'b:[Menu]', ' › ', 'b:[Page]', '.'] },
+          { text: ['In ', 'b:[Area]', ', ', 'v:click', ' ', 'b:[Control label]', '.'] },
+          { text: ['v:Enter', ' the ', 'b:[Field label]', '.'], extra: (w) => [
+            ...box(w, ['k:Example', '  [Example value or format]']),
+            ...box(w, ['k:Note', '  [Short note that belongs to this step.]']),
+          ] },
+          { text: ['v:Enter', ' the ', 'b:[Group]', ' fields.'], extra: (w) => [
+            fieldTable(w, ['Field', 'What to do'], [['[Field]', ['[Value, or the rule for choosing it]']], ['[Field]', ['v:Leave the default', '.']]]),
+            new Paragraph({ spacing: { after: 80 } }),
+          ] },
+          { text: ['v:Confirm', ' the ', 'b:[action]', '. ', 'a:[Label not in the source: item Q[CODE]-01]'] },
+        ]),
+        new Paragraph({ spacing: { before: 200 } }),
+        screenshot(Math.round(w1 * 0.8), '[Screenshot: crop to the controls the steps use]'),
+        P('QRGCaption', ['[Caption: what the screenshot shows, with the ', 'b:screen labels', '.]']),
+    ],
+    page2: (w2) => [
+        heading('02', '[Section title]'),
+        stepTable(w2, [
+          { text: ['v:Open', ' the ', 'b:[Page]', '.'] },
+          { text: ['v:Check', ' the ', 'b:[Result]', '.'] },
+        ]),
+        heading('03', 'Final check'),
+        fieldTable(w2, ['Check', 'Confirm'], [['[Check]', ['[What the reader confirms]']], ['[Check]', ['[What the reader confirms]']]]),
+        new Paragraph({ style: 'QRGSpacer', spacing: { before: 200 } }),
+        ...box(w2, ['k:Need help?', '  [Help that belongs to this page.] Something missing in D365? ', new ExternalHyperlink({ link: FORM, children: [new TextRun({ text: 'Raise a D365 support ticket', style: 'QRGLink' })] }), '.']),
+        ...box(w2, ['k:Watch out', '  [Optional. A trap that belongs to this page.]']),
+    ],
+  });
+}
+
+module.exports = { qrgDocument, widths, runs, P, link, box, descriptionBox, heading, fieldTable, stepTable, screenshot, FORM, PGLIB, C, Packer, Paragraph, TextRun, ImageRun, ExternalHyperlink, AlignmentType };
+
+if (require.main === module) {
+  (async () => {
+    const out = process.argv[2] || __dirname;
+    for (const [land, name] of [[false, 'QRG_Word_Template-MASTER TEMPLATE.docx'], [true, 'QRG_Word_Template-MASTER TEMPLATE (Landscape).docx']]) {
+      fs.writeFileSync(path.join(out, name), await Packer.toBuffer(build(land)));
+      console.log('wrote', name);
+    }
+  })();
+}

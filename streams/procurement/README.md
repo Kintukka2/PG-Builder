@@ -7,3 +7,4 @@ One folder per guide (D-110). Status lives on the [PG Builder Board](https://cla
 | 340 Procurement (Purchase Requisitions) | [`340-procurement-purchase-requisitions/`](340-procurement-purchase-requisitions/) |
 | 350 Procurement (Purchase Agreements) | [`350-procurement-purchase-agreements/`](350-procurement-purchase-agreements/) |
 | 361 RLPO (Reverse-Logic POs) | [`361-rlpo-reverse-logic-pos/`](361-rlpo-reverse-logic-pos/) |
+| Q3401 Add a Document Reference to a Purchase Order (QRG) | [`q3401-add-a-document-reference-to-a-purchase-order/`](q3401-add-a-document-reference-to-a-purchase-order/) |
