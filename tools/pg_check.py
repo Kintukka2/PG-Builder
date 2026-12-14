@@ -123,6 +123,18 @@ def checks(g, level):
     if missing: add('FAIL', 'Page breaks (2.3)', '%d headings without a page break: %s' % (len(missing), '; '.join(missing[:4])), 'Set Page break before on the heading.')
     else: add('PASS', 'Page breaks (2.3)', 'Every Part, topic and subtopic starts on a new page%s.' % (' (%d through a manual break, which is allowed, D-115)' % len(manual) if manual else ''))
 
+    # Heading spacing (2.2, D-132): the template's empty paragraph before each Heading 4 and Heading 5 that does not start a page
+    def blank(el): return el is not None and el.tag == q('p') and not text(el).strip() and el.find('.//' + q('drawing')) is None
+    tight, prev = [], None
+    for el in g.body:
+        if el.tag == q('p') and pstyle(el) in ('Heading4', 'Heading5') and text(el).strip():
+            starts_page = el.find(q('pPr') + '/' + q('pageBreakBefore')) is not None or pstyle(el) in g.break_styles
+            after_box = prev is not None and prev.tag == q('p') and pstyle(prev) in ('PGOffSystemBox', 'PGOff-SystemBox', 'PGCalloutBox')   # as the template's off-system topic
+            if not starts_page and not after_box and not blank(prev): tight.append(text(el).strip()[:40])
+        prev = el
+    if tight: add('FAIL' if final else 'WARN', 'Heading spacing (2.2)', '%d headings without the empty paragraph before them: %s' % (len(tight), '; '.join(tight[:4])), 'Add an empty paragraph before each Heading 4 and Heading 5, as the master template has.')
+    else: add('PASS', 'Heading spacing (2.2)', 'Every Heading 4 and Heading 5 has the template\'s space before it.')
+
     # Off-system topics (3.8): written as procedures
     sections, cur, part = [], None, 0
     for el in g.body:
