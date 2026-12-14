@@ -349,8 +349,8 @@
       "code": "360",
       "title": "Purchase Order Amendments and Maintenance",
       "area": "Procurement",
-      "numbering_status": "Provisional",
-      "note": "Proposed by tools/pg_number.py on 2026-12-14; the PG Admin confirms it (D-112)."
+      "numbering_status": "Assigned",
+      "note": "Proposed by tools/pg_number.py on 2026-12-14; confirmed by the PG Admin on 2026-12-14 (D-112)."
     },
     {
       "code": "361",
