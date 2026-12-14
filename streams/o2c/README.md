@@ -8,6 +8,8 @@ One folder per guide (D-110). Status lives on the [PG Builder Board](https://cla
 | 230 Collections | [`230-collections/`](230-collections/) |
 | 240 Direct Debit and Credit Card Payments | [`240-direct-debit-and-credit-card-payments/`](240-direct-debit-and-credit-card-payments/) |
 | 260 O2C Getting Started | [`260-o2c-getting-started/`](260-o2c-getting-started/) |
+| Q2201 Clear Open Payment Journals and Unallocated Payments Before Collection Letters (QRG) | [`q2201-clear-open-payment-journals-before-collection-letters/`](q2201-clear-open-payment-journals-before-collection-letters/) |
+| Q2202 Improve Settlement Rules to Automate Receipts (QRG) | [`q2202-improve-settlement-rules-to-automate-receipts/`](q2202-improve-settlement-rules-to-automate-receipts/) |
 
 | Stream file | Role |
 |---|---|

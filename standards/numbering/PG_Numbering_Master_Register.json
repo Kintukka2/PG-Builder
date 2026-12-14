@@ -698,6 +698,28 @@
         "owner": "Daniel Moreira",
         "status": "Provisional",
         "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+      },
+      {
+        "code": "Q2201",
+        "title": "Clear Open Payment Journals and Unallocated Payments Before Collection Letters",
+        "family": "220-229 Customer Payments",
+        "area": "O2C",
+        "source": "220 Customer Payments and 230 Collections (signed off); raised by the O2C SME",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Provisional",
+        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+      },
+      {
+        "code": "Q2202",
+        "title": "Improve Settlement Rules to Automate Receipts",
+        "family": "220-229 Customer Payments",
+        "area": "O2C",
+        "source": "220 Customer Payments, topic 4 (signed off); raised by the O2C SME",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Provisional",
+        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
       }
     ]
   },
