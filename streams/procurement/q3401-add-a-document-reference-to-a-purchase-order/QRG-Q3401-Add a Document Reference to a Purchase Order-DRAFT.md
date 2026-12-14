@@ -8,7 +8,7 @@ QUICK REFERENCE GUIDE · Q3401 · PROCUREMENT
 |---|---|
 | **Who** | Anyone who creates or changes requisition lines, and Procurement Operations reviewers. |
 | **When** | The supplier-facing PO must show a quote, contract, SOW or T&Cs reference. |
-| **Where** | Purchase requisition › Line details › Address |
+| **Where** | Procurement and sourcing › Purchase requisitions › Purchase requisitions prepared by me; then Line details › Address |
 | **Need help?** | PO already created and the reference is missing or wrong? Contact Procurement Operations: they decide whether to amend and reissue it. Something missing in D365? Raise a D365 support ticket. |
 | **Watch out** | Every line needs exactly the same reference: same wording, spacing, punctuation and capitalization. If one line differs, nothing copies to the PO header. |
 | **Links** | Procedure Guides · Raise a D365 support ticket · 340 Procurement (Purchase Requisitions) |
@@ -17,19 +17,20 @@ QUICK REFERENCE GUIDE · Q3401 · PROCUREMENT
 
 ## 01 Enter the reference on every line
 
-1. *Open* the purchase requisition. **[Navigation path not in the source: item Q3401-01]**
-2. In **Purchase requisition lines**, *select* the first line that needs the reference.
-3. In **Line details**, *click* the **Address** tab.
-4. *Enter* the reference in **Attention information**, 250 characters at most.
+1. *Check* the **Entity**.
+2. *Click* **Modules** › **Procurement and sourcing** › **Purchase requisitions** › **Purchase requisitions prepared by me**, and *open* the purchase requisition.
+3. In **Purchase requisition lines**, *select* the first line that needs the reference.
+4. In **Line details**, *click* the **Address** tab.
+5. *Enter* the reference in **Attention information**, 250 characters at most.
    > **EXAMPLE** Quote: Q-12345 | Contract: CON-6789 | SOW: SOW-2026-04
    >
    > **NOTE** References or short notes only, never full clauses, T&Cs or instructions.
 
    ![Line details: the Address tab and the Attention information field](screenshots/fig1-pr-line-address.png)
-5. *Repeat* steps 2 to 4 for each remaining line, entering **exactly the same value**.
+6. *Repeat* steps 3 to 5 for each remaining line, entering **exactly the same value**.
    > **NOTE** Lines that need different references cannot share one PO header value with this method.
-6. *Check* every line: the reference is there, correct, 250 characters or fewer, and the same on each line.
-7. *Submit* the requisition, or *continue* processing it as usual.
+7. *Check* every line: the reference is there, correct, 250 characters or fewer, and the same on each line.
+8. *Submit* the requisition, or *continue* processing it as usual.
 
 ---
 

@@ -731,6 +731,94 @@
         "owner": "Daniel Moreira",
         "status": "Provisional",
         "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+      },
+      {
+        "code": "Q3403",
+        "title": "Create and Submit a Purchase Requisition",
+        "family": "340-349 Purchase Requisitions",
+        "area": "Procurement",
+        "source": "Creating and submitting a Purchase Requisition - SOP, approved by the Procurement BPO and in use in Procurement",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
+      },
+      {
+        "code": "Q3404",
+        "title": "Reassign a PR Approval",
+        "family": "340-349 Purchase Requisitions",
+        "area": "Procurement",
+        "source": "Reassigning PR approvals - SOP, approved by the Procurement BPO and in use in Procurement",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
+      },
+      {
+        "code": "Q3405",
+        "title": "Recall a PR in Review for Another User",
+        "family": "340-349 Purchase Requisitions",
+        "area": "Procurement",
+        "source": "Recalling a PR in review for another user - SOP, approved by the Procurement BPO and in use in Procurement",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
+      },
+      {
+        "code": "Q3406",
+        "title": "Stop D365 Emailing a PO to the Vendor",
+        "family": "340-349 Purchase Requisitions",
+        "area": "Procurement",
+        "source": "Suppressing automatic PO email to a vendor - SOP, approved by the Procurement BPO and in use in Procurement",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
+      },
+      {
+        "code": "Q3601",
+        "title": "Amend Invoice Matching on a PO",
+        "family": "360-369 Purchase Orders",
+        "area": "Procurement",
+        "source": "Amending Invoice Matching on a PO - SOP, approved by the Procurement BPO and in use in Procurement",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
+      },
+      {
+        "code": "Q3602",
+        "title": "Amend the Currency on a PO",
+        "family": "360-369 Purchase Orders",
+        "area": "Procurement",
+        "source": "Amending the Currency on a PO - SOP, approved by the Procurement BPO and in use in Procurement",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
+      },
+      {
+        "code": "Q3603",
+        "title": "Close Out Remaining Value on an RLPO",
+        "family": "360-369 Purchase Orders",
+        "area": "Procurement",
+        "source": "Closing out remaining value on an RLPO - SOP, approved by the Procurement BPO and in use in Procurement",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
+      },
+      {
+        "code": "Q3101",
+        "title": "Set PO-Exempt Vendors to Cost Invoice in the OCR Tool",
+        "family": "310-319 Vendor Invoices",
+        "area": "P2P",
+        "source": "Configuring PO exempted vendors to Cost invoice in the OCR tool - SOP, approved by the Procurement BPO and in use in Procurement",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       }
     ]
   },
