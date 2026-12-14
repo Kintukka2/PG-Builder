@@ -5,7 +5,7 @@
 | Guide (editable source) | [`CLAUDE-340-Procurement (Purchase Requisitions) PG v3.5.docx`](CLAUDE-340-Procurement%20%28Purchase%20Requisitions%29%20PG%20v3.5.docx) |
 | Markdown preview | [`PG-340-Procurement-Purchase-Requisitions-DRAFT.md`](PG-340-Procurement-Purchase-Requisitions-DRAFT.md) |
 | Ticket | ADO [17890](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17890) *PG Update - 340 - Procurement (Purchase Requisitions)*. 361 RLPO (Reverse-Logic POs) is folded in and retired on the same ticket. |
-| Status | **Working draft v3.5** (14 December 2026), with the PG Admin's edits. Round 1 (6 questions) **Ready**, not sent. Topic 5's subtopics 5.1 and 5.2 (PO amendments) moved to 360 on 14 December 2026. The published v2.4 stays live until v3.5 is signed off. |
+| Status | **Working draft v3.5** (14 December 2026), with the PG Admin's edits. Round 1 (6 questions) **sent** to the SME in ADO 17890 on 14 December 2026; waiting for answers. Topic 5's subtopics 5.1 and 5.2 (PO amendments) moved to 360 on 14 December 2026. The published v2.4 stays live until v3.5 is signed off. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
 | Code | 340 (assigned) |
 | Template | Master template release 2.4, PG Rules 1.13 |
@@ -91,7 +91,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 
 Each round is kept on the [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf), opened from the card's questions link (8.1). This section lists each round's questions and the route of every open item not asked (8.6).
 
-### Round 1 (drafted 14 December 2026; Ready, not sent) — to Nicholas Barnes, ADO 17890
+### Round 1 (drafted 14 December 2026; sent 14 December 2026) — to Nicholas Barnes, ADO 17890
 
 The SME asked for every question to name the exact place in the guide and in his SOP. Places are in **v3.5**. The approval-levels question was closed by the approval thresholds list before sending, and the questions renumbered. On 14 December 2026, before sending, the PO change questions (who can request a change, currency, tax invoice matching) moved to the 360 round with 5.1 and 5.2 (decision 21), and the round was renumbered again: old Q06, Q07 and Q09 are now Q04, Q05 and Q06.
 
