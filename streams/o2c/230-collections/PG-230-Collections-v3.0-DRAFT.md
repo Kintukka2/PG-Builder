@@ -4,7 +4,7 @@
 >
 > This is a Markdown preview of the Word guide [`CLAUDE-230-Collections PG v3.4.docx`](CLAUDE-230-Collections%20PG%20v3.4.docx). It was assembled from the topic drafts named in its version history, under D-045 and D-046. **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
 >
-> The guide is approved (14 December 2026) and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
+> The guide is approved (14 December 2026) and published to the Training Hub and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
 
 The fixed template content is not repeated here: cover, Contents, *About this guide* and *Additional Resources*.
 

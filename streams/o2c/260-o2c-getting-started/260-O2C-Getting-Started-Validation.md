@@ -4,7 +4,7 @@
 |---|---|
 | Guide (editable source) | [`CLAUDE-260-O2C Getting Started PG v1.0.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v1.0.docx) |
 | Markdown preview | [`PG-260-O2C-Getting-Started-DRAFT.md`](PG-260-O2C-Getting-Started-DRAFT.md) |
-| Status | **v1.0** (14 December 2026): v0.4 as approved by Maria Pabalan (SME and approver) with Christopher Clarke (BPO) in ADO 16994, released as v1.0 by the PG Admin; version history cleared to the single v1.0 row. Ready to publish. Code 260 is assigned (D-070). The PDF beside the Word file is out of date (D-064). |
+| Status | **Published** to the Training Hub on 14 December 2026 as v1.0 (PG Admin). **v1.0** (14 December 2026): v0.4 as approved by Maria Pabalan (SME and approver) with Christopher Clarke (BPO) in ADO 16994, released as v1.0 by the PG Admin; version history cleared to the single v1.0 row. Ready to publish. Code 260 is assigned (D-070). The PDF beside the Word file is out of date (D-064). |
 | Last updated | 2026-12-11 |
 | Items | 9 guide-level items (`G260`): 5 open (all blocking: `G260-01`, `G260-03`, `G260-04`, `G260-05`, `G260-09`), 4 closed. **10 Word review comments** (D-067): 5 guide-level and 5 carried from the topic drafts (section 4); 26 carried items closed by Maria Pabalan's screenshots on 11 December (section 6.2). |
 
@@ -224,3 +224,4 @@ v0.4 was reviewed and approved in ADO 16994 on 14 December 2026 by Maria Pabalan
 | 2026-12-14 | **Approved** (PG Admin): Maria Pabalan reviewed and approved v0.4 in ADO 16994, with Christopher Clarke (BPO) and Arash Najafi; cc Daniel Moreira, Mark Dunham, Robie Cochon, Ken Lee. `G260-01` closed. The other open items and the review comments are settled before publication. |
 | 2026-12-14 | Publication readiness (PG Admin): open items closed as accepted with the approval, review comments removed; final check passes. Follow-up list for the next version. |
 | 2026-12-14 | **v1.0** (PG Admin): approved v0.4 released as v1.0; file renamed `CLAUDE-…PG v1.0.docx` with every link updated; version history cleared to the single v1.0 row. pg_check at final level: 16 pass, 0 fail; Contents refreshed. |
+| 2026-12-14 | **Published** (PG Admin): v1.0 on the Training Hub as `260-…PG.pdf`; Hub link on the board card, card moved to Published. |
