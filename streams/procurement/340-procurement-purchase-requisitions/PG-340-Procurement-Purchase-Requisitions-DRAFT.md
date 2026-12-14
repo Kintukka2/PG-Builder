@@ -54,20 +54,20 @@ The high-level process is as follows:
 | 6 | Confirm Completed Services or Goods Receipt | Business Requestor; Super User / Shared Services (PO Owner) | When the supplier delivers the goods or services and receipt needs to be recorded in the system. | **D365** |
 | 7 | Reverse PO Receipt | Super User / Shared Services (PO Owner) | When a product receipt was recorded incorrectly, before Accounts Payable applies the vendor invoice. | **D365** |
 
-> **Note:** This high-level process reflects the AU procurement operating model, which includes a hybrid Self-Service and Shared Services approach to procurement request management. Business users submit request details, while Super Users or Procurement Shared Services create and manage Purchase Requisitions and Purchase Orders in D365. This procedure guide focuses on the Purchase Requisition activities within D365 and does not cover all downstream Procure-to-Pay (P2P) operational activities.
+> **Note:** This high-level process reflects the AU procurement operating model, which includes a hybrid Self-Service and Shared Services approach to procurement request management. Business users submit request details, while Super Users or Procurement Shared Services create and manage Purchase Requisitions and Purchase Orders in D365.
 
 ### Roles and responsibilities
 
 ##### Overview
 
-The Super User or Shared Services representative raises Purchase Requisitions on behalf of the business and owns the Purchase Orders they produce. The L1, L2 and L3 Approvers action requisitions and financial PO amendments. P2P Shared Services manages approvals in progress when an approver or preparer cannot. The following table lists the **Procurement (Purchase Requisitions) roles and responsibilities**:
+The Super User or Shared Services representative raises Purchase Requisitions on behalf of the business and owns the Purchase Orders they produce. The L1, L2 and L3 Approvers action requisitions and financial PO amendments. The following table lists the **Procurement (Purchase Requisitions) roles and responsibilities**:
 
 | **Tasks / Business Roles** | **Business Requestor** | **Super User / Shared Services (D365 Requestor)** | **L1 + L2 + L3 Approvers** | **P2P Shared Services** | **Accounts Payable** | **D365 System (automated)** |
 |---|---|---|---|---|---|---|
 | 1. Submit Request for Goods and Services | R | I |  |  |  |  |
-| 2. Raise Purchase Requisition for Goods and Services |  | R |  |  |  |  |
+| 2. Raise PR for Goods and Services |  | R |  |  |  |  |
 | 2.1 Create Purchase Requisition |  | R |  |  |  |  |
-| 2.2 Attach Documentation to a Purchase Requisition |  | R |  |  |  |  |
+| 2.2 Attach Documentation to a PR |  | R |  |  |  |  |
 | 2.3 Submit Purchase Requisition into Approval Workflow | I | R | I |  |  |  |
 | 2.3.1 (OPTIONAL) Recall a Purchase Requisition Before Approval | I | R | I |  |  |  |
 | 2.4 Create a Reverse-Logic Purchase Requisition for a Blanket Purchase Order |  | R |  |  |  |  |
@@ -77,16 +77,14 @@ The Super User or Shared Services representative raises Purchase Requisitions on
 | 3.3 (OPTIONAL) Recall a Purchase Requisition for Another User | I | I |  | R |  |  |
 | 4. Generate Purchase Order (from Purchase Requisition) |  |  |  |  |  | R |
 | 5. Verify Purchase Order is Confirmed | I | R |  |  |  |  |
-| 5.1 (OPTIONAL) Request Purchase Order Amendment | I | R | I |  |  |  |
-| 5.2 Review & Action Purchase Order Amendment |  |  | R |  |  |  |
+| 5.1 (OPTIONAL) Request PO Amendment | I | R | I |  |  |  |
+| 5.2 Review & Action PO Amendment |  |  | R |  |  |  |
 | 6. Confirm Completed Services or Goods Receipt | R | I |  |  |  |  |
 | 6.1 Record Goods Receipt (Product Receipt) | I | R |  |  | I |  |
 | 6.2 Record Goods Receipt for a Reverse-Logic Blanket Purchase Order | I | R |  |  | I |  |
 | 7. Reverse PO Receipt |  | R |  |  | I |  |
 
 *R = Responsible; I = Informed
-
-> **Note:** The business roles shown above are responsible for completing D365 F&O tasks on a day-to-day basis; however, other business roles may also have access to the same functionality to complete these tasks when required.
 
 ### Key concepts
 
@@ -133,7 +131,7 @@ All lines on a single Purchase Requisition or Purchase Order must share the **sa
 
 ##### Buffer Lines
 
-A **buffer line** is an optional additional line on a Reverse-logic PR or Blanket PO that holds an agreed buffer value above the primary commitment, to accommodate routine variation and non-forecast spend in actual invoice amounts without a Purchase Order amendment. The buffer is a business decision for each supplier and agreement, documented in the supplier agreement, PO summary approval or business case attached to the PR. A buffer line uses the **same reverse-logic pattern** as the primary line: **Quantity** holds the buffer dollar value, **Unit price** is **1.00**, and **Unit** is **Ea**. `[[Q08] G340-08]`
+A **buffer line** is an optional additional line on a Reverse-logic PR or Blanket PO that holds an agreed buffer value above the primary commitment, to accommodate routine variation and non-forecast spend in actual invoice amounts without a Purchase Order amendment. The buffer is a business decision for each supplier and agreement, documented in the supplier agreement, PO summary approval or business case attached to the PR. A buffer line uses the **same reverse-logic pattern** as the primary line: **Quantity** holds the buffer dollar value, **Unit price** is **1.00**, and **Unit** is **Ea**. `[[Q07] G340-08]`
 
 | Aspect | Description |
 |---|---|
@@ -157,7 +155,7 @@ A **Purchase Requisition (PR)** is assigned a status when it is created. The sta
 
 ##### Approval Workflow Notification Rules
 
-D365 F&O sends notifications and reminders to ensure timely approval of procurement requests: `[[Q04] G340-04]`
+D365 F&O sends notifications and reminders to ensure timely approval of procurement requests: `[[Q03] G340-04]`
 
 | Scenario | Outcome |
 |---|---|
@@ -177,7 +175,7 @@ D365 F&O generates system notifications and emails during the P2P process. These
 
 ##### P2P Approval Workflow Rules
 
-PRs, PAs and subsequent amendments must be approved through the relevant D365 approval workflows. Approvals follow a sequential, cost center-based approval hierarchy: the **Cost Centre** on the requisition lines decides who approves. `[[Q03] G340-03]`
+PRs, PAs and subsequent amendments must be approved through the relevant D365 approval workflows. Approvals follow a sequential, cost center-based approval hierarchy: the **Cost Centre** on the requisition lines decides who approves. The approvers for each cost center are listed in the D365 Cost Centers, Financial Approvers and approval hierarchy.
 
 | Document Type | Scenario / Value (USD) | Required Approvals |
 |---|---|---|
@@ -241,7 +239,6 @@ This topic includes these steps:
 | 2.1 Create Purchase Requisition | On **Purchase requisitions prepared by me**, click **+ New**, complete the **Name**, dates and **Business justification**, then add each line with its procurement category, product, quantity, price, vendor and **Financial dimensions**, and click **Save**.<br>**Output**: A saved Purchase Requisition in **Draft** status. |
 | 2.2 Attach Documentation to a Purchase Requisition | Select the first line, open **Attachments**, click **+ New**, choose the document type and upload the supporting document at line level.<br>**Output**: The supporting document attached to the requisition lines. |
 | 2.3 Submit Purchase Requisition into Approval Workflow | Click **Workflow** > **Submit**, add a comment and submit; check that the **Status** shows **In review**.<br>**Output**: The PR in the approval workflow; once approved, D365 generates the PO. |
-| 2.3.1 (OPTIONAL) Recall a Purchase Requisition Before Approval | Optional. Click **Workflow** > **Recall** on a PR you submitted, to return it to **Draft** so it can be corrected or deleted.<br>**Output**: The PR back in **Draft**, ready to correct and resubmit. |
 | 2.4 Create a Reverse-Logic Purchase Requisition for a Blanket Purchase Order | For a confirmed variable-invoice vendor, create the PR with the total commitment in **Quantity**, **1.00** in **Unit price**, **Ea** in **Unit** and **Site** = **RLPO** on every line, then continue with 2.2 and 2.3.<br>**Output**: A saved Reverse-logic PR, ready for its documentation and submission. |
 
 #### 2.1 Create Purchase Requisition
@@ -253,7 +250,7 @@ Complete these steps to create a Purchase Requisition on behalf of the Business 
 | **Action** | **Description** |
 |---|---|
 | *PROCESS START* | Pre-requisites:<br>• A Request for Goods and Services has been reviewed and includes enough procurement detail.<br>• The purchase is to be raised as a Purchase Requisition, not a Purchase Agreement.<br>• The vendor (supplier) account already exists in D365.<br>Responsibility:<br>• Super User / Shared Services (D365 Requestor) |
-| 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right): the WiseTech company that buys the goods or services and that the quote or invoice is addressed to. The PR is created in the selected entity.<br>**Important:** Select the correct legal entity before creating any lines. A PR raised in the wrong entity has to be cancelled and recreated in the correct one. |
+| 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right): the WiseTech company that buys the goods or services and that the quote or invoice is addressed to. The PR is created in the selected entity.<br>Important: Select the correct legal entity before creating any lines. A PR raised in the wrong entity has to be cancelled and recreated in the correct one. |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Purchase requisitions prepared by me** page. | From the **Navigation Pane**, *select*:<br>• Procurement and sourcing<br>• Purchase requisitions<br>• Purchase requisitions prepared by me |
 | 4. *Click* **+ New**. | Click **+ New** in the action pane. The **Create purchase requisition** panel opens with the next PR number already assigned. |
@@ -265,10 +262,10 @@ Complete these steps to create a Purchase Requisition on behalf of the Business 
 | 10. *Enter* the **Details**. | Describe the **nature of the purchase**, who it is for, and the **original requester's name**. This helps the approver understand what the PR is for. |
 | 11. *Select* the **View** (optional). | Use the **View** drop-down to select a view that includes the **Item description** field.<br>**Note:** The default view does not include the Item description. Create and save this view the first time you use D365; it is needed only once. |
 | 12. *Click* **+ Add line**. | Click **+ Add line** in **Purchase requisition lines**. The **Requester** defaults to you and the **Buying legal entity** to the entity selected in step 1.<br>**Note:** A PR should only include lines relating to one Cost Centre. |
-| 13. *Enter* the **line details**. | Complete these fields on the line:<br>***Field** │ **What to do***<br>◦ Buying legal entity: *Leave the default, the entity selected in step 1. If it is wrong, delete the line and add a new one in the correct entity (see the Important box below).*<br>◦ Procurement category: *Open the drop-down, expand the category group and select the most specific category for the goods or services. The ***Item description*** and ***Item GST group*** fill in from the category, so choose it carefully.*<br>◦ Product name: *Enter a clear description of the item or service.*; *It appears as the description on the Purchase Order.*<br>◦ Item description: *Copy the product name.*<br>◦ Quantity: *Enter the number of units.*<br>◦ Unit: *Select the unit of measure, typically ***Ea***.*<br>◦ Unit price: *Enter the price per unit excluding GST/VAT, as shown on the supporting document.*<br>◦ Net amount: *Leave the default: it is calculated automatically.*<br>◦ Vendor account: *Search for and select the supplier. The ***Vendor name*** fills in.*; *If the vendor cannot be found, it is not set up in D365: do not use another vendor; request supplier onboarding (**300 Vendor Onboarding and Maintenance**).*<br>◦ Currency: *Selecting the vendor resets it to the vendor's default. Check that it matches the currency on the supporting document.*<br>**Important:** If the Buying legal entity is changed after a line has been created, D365 may keep the tax settings of the original entity: the line can get an invalid GST/VAT code, pass approval and then fail to generate the Purchase Order. To change it, delete the line, add a new line, select the correct Buying legal entity, and enter the procurement category and the other details again. |
-| 14. *Enter* the **Financial dimensions**. | With the line selected, open **Line details** > **Financial dimensions** and complete these dimensions:<br>***Field** │ **What to do***<br>◦ Activity: *Enter the project code. If the spend is not related to a project, enter ***999999*** (Activity not required).*<br>◦ BusinessUnit: *Select the business unit the spend belongs to. For example, for spend related to E2open but billed to WiseTech Global, select E2open.*<br>◦ CostCenter: *Select the cost center of the requesting team, confirmed with the requester. It decides who approves the PR.*<br>◦ MainAccount: *Leave it blank: the procurement category fills it in.*<br>◦ Product, Segment, Trading Partner: *Leave the default.*<br>**Important:** An incorrect Cost Centre sends the PR to the wrong approver, and incorrect Business Unit or Cost Centre coding charges the wrong team's budget. Confirm both with the requester; do not rely on defaults or copy the coding from a previous PR.<br>If you are unsure, check the *D365 Cost Centers, Financial Approvers and approval hierarchy*, ask AVA, or contact P2P Shared Services before submitting. `[G340-10]` |
+| 13. *Enter* the **line details**. | Complete these fields on the line:<br>***Field** │ **What to do***<br>◦ Buying legal entity: *Leave the default, the entity selected in step 1. If it is wrong, delete the line and add a new one in the correct entity (see the Important box below).*<br>◦ Procurement category: *Open the drop-down, expand the category group and select the most specific category for the goods or services. The ***Item description*** and ***Item GST group*** fill in from the category, so choose it carefully.*; *Use the **D365 Procurement Categories** list to find the category, and whether it requires a goods receipt.*<br>◦ Product name: *Enter a clear description of the item or service.*; *It appears as the description on the Purchase Order.*<br>◦ Item description: *Copy the product name.*<br>◦ Quantity: *Enter the number of units.*<br>◦ Unit: *Select the unit of measure, typically ***Ea***.*<br>◦ Unit price: *Enter the price per unit excluding GST/VAT, as shown on the supporting document.*<br>◦ Net amount: *Leave the default: it is calculated automatically.*<br>◦ Vendor account: *Search for and select the supplier. The ***Vendor name*** fills in.*; *If the vendor cannot be found, it is not set up in D365: do not use another vendor; request supplier onboarding (**300 Vendor Onboarding and Maintenance**).*<br>◦ Currency: *Selecting the vendor resets it to the vendor's default. Check that it matches the currency on the supporting document.*<br>Important: If the Buying legal entity is changed after a line has been created, D365 may keep the tax settings of the original entity: the line can get an invalid GST/VAT code, pass approval and then fail to generate the Purchase Order. To change it, delete the line, add a new line, select the correct Buying legal entity, and enter the procurement category and the other details again. |
+| 14. *Enter* the **Financial dimensions**. | With the line selected, open **Line details** > **Financial dimensions** and complete these dimensions:<br>***Field** │ **What to do***<br>◦ Activity: *Enter the project code. If the spend is not related to a project, enter ***999999*** (Activity not required).*<br>◦ BusinessUnit: *Select the business unit the spend belongs to. For example, for spend related to E2open but billed to WiseTech Global, select E2open.*<br>◦ CostCenter: *Select the cost center of the requesting team, confirmed with the requester. It decides who approves the PR.*<br>◦ MainAccount: *Leave it blank: the procurement category fills it in.*<br>◦ Product, Segment, Trading Partner: *Leave the default.*<br>Important: An incorrect Cost Centre sends the PR to the wrong approver, and incorrect Business Unit or Cost Centre coding charges the wrong team's budget. Confirm both with the requester; do not rely on defaults or copy the coding from a previous PR.<br>If you are unsure, check the D365 Cost Centers, Financial Approvers and approval hierarchy, ask AVA, or contact P2P Shared Services before submitting. |
 | 15. *Repeat* steps 12 to 14 for each line. | Each line needs its own category, pricing, vendor and financial dimensions. |
-| 16. *Enter* the **Attention information** (optional). | Where the quote, contract, statement of work or terms and conditions reference must appear on the PO sent to the supplier: select the line, open **Line details** > **Address**, and enter the reference in **Attention information**, for example **Quote: Q-12345**. Use at most 250 characters.<br>**Important:** Enter exactly the same value, including spacing, punctuation and capitalization, on every line. Only then is it copied to the **Attention information** on the PO header and printed on the PO sent to the supplier. |
+| 16. *Enter* the **Attention information** (optional). | Where the quote, contract, statement of work or terms and conditions reference must appear on the PO sent to the supplier: select the line, open **Line details** > **Address**, and enter the reference in **Attention information**, for example **Quote: Q-12345**. Use at most 250 characters.<br>Important: Enter exactly the same value, including spacing, punctuation and capitalization, on every line. Only then is it copied to the Attention information on the PO header and printed on the PO sent to the supplier. |
 | 17. *Click* **Save**. | Click **Save**. Then review the Buying legal entity, Procurement category, Vendor, Quantity, Price and Financial dimension values on every line before submitting the PR into workflow.<br>**Note:** Click **Summary** > **Totals** to review the PR amounts. |
 | *STEP COMPLETE* | • A saved Purchase Requisition in **Draft** status.<br>• Continue to 2.2 Attach Documentation to a Purchase Requisition |
 
@@ -281,8 +278,8 @@ Complete these steps to attach documentation to a Purchase Requisition:
 | **Action** | **Description** |
 |---|---|
 | *PROCESS START* | Pre-requisites:<br>• You have created a Purchase Requisition, and it has not yet been submitted into approval workflow.<br>• The supporting documentation has been received. For a Reverse-logic PR it includes the supplier agreement or contract, or the business case evidencing the total commitment value and, if applicable, the buffer.<br>Responsibility:<br>• Super User / Shared Services (D365 Requestor) |
-| 1. *Select* the first **line** on the PR. | From the PR screen, select the first line of the PR.<br>**Important:** Attachments are uploaded at line level: line-level attachments flow through to the PO and support the review by Accounts Payable. Attachments at header level may affect invoice processing and payment.<br>**Note:** Where several lines relate to the same vendor, attach the document to the first line for that vendor. For a Reverse-logic PR with a buffer line, attach the supplier agreement to the first line; buffer correspondence may go on the buffer line.<br>11**11** |
-| 2. *Click* the **Attachments** icon. | Click the **Attachments** icon in the top-right corner of the screen to open the attachments pane. |
+| 1. *Select* the first **line** on the PR. | From the PR screen, select the first line of the PR.<br>Important: Attachments are uploaded at line level: line-level attachments flow through to the PO and support the review by Accounts Payable. Attachments at header level may affect invoice processing and payment.<br>**Note:** Where several lines relate to the same vendor, attach the document to the first line for that vendor. For a Reverse-logic PR with a buffer line, attach the supplier agreement to the first line; buffer correspondence may go on the buffer line.<br>11**11** |
+| 2. *Click* the **Attachments** icon. | Click the **Attachments** icon in the top-right corner of the screen to open the attachments pane.<br>22**22** |
 | 3. *Click* **+ New**. | Click **+ New** in the attachments pane.<br>**Note:** Multiple documents can be attached to the same PR. |
 | 4. *Select* the **Document type**. | Choose the document type that fits:<br>***Option** │ **Meaning***<br>◦ File: *Upload supporting documents, for example PDF files.*<br>◦ Image: *Upload screenshots or photos.*<br>◦ Note: *Add internal comments or reference information.*<br>◦ URL: *Link to an external site or resource.*<br>◦ ITX Edge: *Do not select this option.* |
 | 5. *Click* **Browse**. | In the upload panel, click **Browse** to select the file on your device. |
@@ -352,10 +349,10 @@ Complete these steps to create a Reverse-logic Purchase Requisition for a Blanke
 | 11. *Click* **+ Add line**. | Click **+ Add line** to enter the line details.<br>**Note:** A PR should only include lines relating to one Cost Centre. |
 | 12. *Enter* the **line details** with reverse logic. | Complete these fields on the line:<br>***Field** │ **What to do***<br>◦ Buying legal entity: *Select the correct Buying legal entity, based on the business request.*<br>◦ Procurement category: *Select the relevant procurement category, and confirm whether it is configured for two-way or three-way matching: all lines on the PR must share the same configuration.*<br>◦ Product name: *Enter a clear description.*; *It appears as the description on the Purchase Order.*<br>◦ Quantity: *Enter the total commitment value, excluding GST/VAT.*; *For example, for a $275,000 commitment, enter 275000.00.*<br>◦ Unit: *Select ***Ea***.*<br>◦ Unit price: *Enter ***1.00***.*<br>◦ Net amount: *Leave the default: it is calculated automatically.*<br>◦ Vendor account: *Select the vendor from the drop-down.*<br>◦ Currency: *Leave the vendor's default, and check that it matches the supporting document.* |
 | 13. *Click* **+ Add line** for a buffer (optional). | If the department has agreed a buffer, add a second line for the buffer value with the same reverse-logic pattern:<br>• **Quantity**: the buffer dollar value<br>• **Unit price**: **1.00**<br>• **Unit**: **Ea**<br>**Note:** The buffer line must share the matching configuration of the primary line. |
-| 14. *Select* **RLPO** in the **Site** field. `[[Q01] G340-01]` | With the line selected, open **Line details** > **Inventory dimensions**, and in **Site** select **RLPO**. Do this for every line, including the buffer line, and for any line added or copied later.<br>**Important:** Every line must have **Site** = **RLPO**. If any line keeps a different or blank Site, the PO email to the vendor may not be suppressed. |
+| 14. *Select* **RLPO** in the **Site** field. `[[Q01] G340-01]` | With the line selected, open **Line details** > **Inventory dimensions**, and in **Site** select **RLPO**. Do this for every line, including the buffer line, and for any line added or copied later.<br>Important: Every line must have Site = RLPO. If any line keeps a different or blank Site, the PO email to the vendor may not be suppressed. |
 | 15. *Enter* the **Financial dimensions**. | For each line, open **Line details** > **Financial dimensions** and complete the dimensions as in 2.1 Create Purchase Requisition, step 14. |
 | 16. *Click* **Save**. | Click **Save** to record the PR.<br>**Note:** Click **Summary** > **Totals**: the total should equal the agreed commitment value, plus the buffer if added. |
-| 17. *Check* the **line values**. | Before continuing, check every line:<br>• **Quantity**: the intended dollar value (the commitment value, or the buffer value for the buffer line)<br>• **Unit price**: **1.00**<br>• **Unit**: **Ea**<br>• **Site**: **RLPO**<br>**Important:** If any of these are incorrect, the resulting Blanket PO will not match against vendor invoices and OCR processing will fail. |
+| 17. *Check* the **line values**. | Before continuing, check every line:<br>• **Quantity**: the intended dollar value (the commitment value, or the buffer value for the buffer line)<br>• **Unit price**: **1.00**<br>• **Unit**: **Ea**<br>• **Site**: **RLPO**<br>Important: If any of these are incorrect, the resulting Blanket PO will not match against vendor invoices and OCR processing will fail. |
 | *STEP COMPLETE* | • A saved Reverse-logic PR in **Draft** status.<br>• Continue to 2.2 Attach Documentation to a Purchase Requisition |
 
 ### 3. Review & Action Purchase Requisition
@@ -377,7 +374,7 @@ The **Review & Action Purchase Requisition** topic covers how designated approve
 
 ##### Responsibility
 - L1, L2 and L3 Approvers: review and action the PRs routed to them by value and Cost Centre (see P2P Approval Workflow Rules).
-- P2P Shared Services: reassigns a pending approval or recalls a PR for another user, when asked.
+- P2P Shared Services: reassigns a pending approval or recalls a PR for another user.
 
 ##### Initiation
 - A **Purchase Requisition is submitted into the approval workflow** (2.3 Submit Purchase Requisition into Approval Workflow).
@@ -413,7 +410,7 @@ Complete these steps to review and action a Purchase Requisition:
 
 #### 3.2 (OPTIONAL) Reassign a Pending Approval
 
-> **Important:** Reassign only moves an approval to the right person. If the PR went to the wrong approver because its Business Unit or Cost Centre is wrong, do not reassign: recall the PR (3.3 (OPTIONAL) Recall a Purchase Requisition for Another User), correct the financial dimensions and resubmit it, so it routes through the right approval hierarchy.
+> Important: Reassign only moves an approval to the right person. If the PR went to the wrong approver because its Business Unit or Cost Centre is wrong, do not reassign: recall the PR (3.3 (OPTIONAL) Recall a Purchase Requisition for Another User), correct the financial dimensions and resubmit it, so it routes through the right approval hierarchy.
 
 ##### Procedure
 
@@ -430,7 +427,7 @@ Complete these steps to reassign a pending Purchase Requisition approval:
 | 6. *Click* **Workflow history**. | Click **Workflow history**. The **Workflow history** page opens for the PR's workflow instance. |
 | 7. *Check* the **workflow instance**. | Under **General**, check that the **Status** is **Pending** and whether it has been **Escalated**. **Tracking details** lists each action so far and which user each work item sits with. |
 | 8. *Select* the **work item**. | In the **Work items** section, select the row of the approver whose work item needs to move.<br>**Note:** A PR can have several pending work items at once. Reassign moves only the one selected, and does not change any approval limit. |
-| 9. *Click* **Reassign**. `[[Q07] G340-07]` | Click **Reassign** above the grid. The **Reassign work item** pane opens.<br>***If…** │ **Then…***<br>◦ **Reassign** is not shown, or is unavailable.: *Raise a D365 support ticket** with the BAU Support team.* |
+| 9. *Click* **Reassign**. `[[Q06] G340-07]` | Click **Reassign** above the grid. The **Reassign work item** pane opens.<br>***If…** │ **Then…***<br>◦ **Reassign** is not shown, or is unavailable.: *Raise a D365 support ticket** with the BAU Support team.* |
 | 10. *Select* the **User**. | In **User**, start typing the new approver's name or user ID and select them from the lookup. Check that **Name** shows the person you expect. Never select the PR's preparer or requester, or yourself. |
 | 11. *Enter* a **Comment**. | Enter why the work item is being reassigned and who confirmed it, for example *Approver on leave until 1/12; reassigned to the delegate confirmed by the requester*. |
 | 12. *Click* **Reassign**. | Click **Reassign** to complete the change, or **Cancel** to close the pane without changing anything. |
@@ -440,7 +437,7 @@ Complete these steps to reassign a pending Purchase Requisition approval:
 
 #### 3.3 (OPTIONAL) Recall a Purchase Requisition for Another User
 
-> **Important:** Recall permanently stops the workflow and cannot be undone. The PR must be submitted again, which starts a new workflow from the first approval step. A preparer recalls their own PR with 2.3.1 (OPTIONAL) Recall a Purchase Requisition Before Approval; use this topic only when the PR was created by another user who cannot recall it, or when its workflow has stopped with an error.
+> Important: Recall permanently stops the workflow and cannot be undone. The PR must be submitted again, which starts a new workflow from the first approval step. A preparer recalls their own PR with 2.3.1 (OPTIONAL) Recall a Purchase Requisition Before Approval; use this topic only when the PR was created by another user who cannot recall it, or when its workflow has stopped with an error.
 
 ##### Procedure
 
@@ -465,7 +462,7 @@ Complete these steps to recall a Purchase Requisition for another user:
 
 ### 4. Generate Purchase Order (from Purchase Requisition)
 
-> **Note:** **Automation:** this step is completed automatically by D365; no user action is required.
+> **Note:** Automation. This step is completed automatically by D365; no user action is required.
 
 ##### Description
 
@@ -534,7 +531,7 @@ The **Request Purchase Order Amendment** process allows authorized users to requ
 
 When a Purchase Order is amended, D365 creates a new version of the PO with a version suffix, for example **-02** or **-03**, to track the amendment history. From the PO, the versions are on **Purchase** > **Journals** > **Purchase order confirmations**.
 
-> **Note:** Changes to **GST / VAT** and to the **FX Rate** can only be made when the vendor invoice is created. See 310 Vendor Invoices. `[[Q06] G340-06]`
+> **Note:** Changes to **GST / VAT** and to the **FX Rate** can only be made when the vendor invoice is created. See 310 Vendor Invoices. `[[Q05] G340-06]`
 
 ##### Responsibility
 - Super User / Shared Services (PO Owner): the representative who created the original request; updates the PO and submits the amendment into approval workflow.
@@ -554,7 +551,7 @@ Complete these steps to request a Purchase Order amendment:
 | 3. *Navigate* to the **All purchase orders** page. | From the **Navigation Pane**, *select*:<br>• Procurement and sourcing<br>• Purchase orders<br>• All purchase orders |
 | 4. *Open* the **Purchase Order**. | Click the **Purchase order** number link of the PO to change.<br>44**44** |
 | 5. *Click* the **Purchase order** tab. | The tab shows the actions available for the order. |
-| 6. *Click* **Request change**. `[[Q05] G340-05]` | Click **Request change**. The PO returns to **Draft** and **Edit** becomes available.<br>**Note:** Only the original PR requester has access to **Request change** on this page. |
+| 6. *Click* **Request change**. `[[Q04] G340-05]` | Click **Request change**. The PO returns to **Draft** and **Edit** becomes available.<br>**Note:** Only the original PR requester has access to **Request change** on this page. |
 | 7. *Click* **Edit**. | Click **Edit** and update the PO, in line with the approved details:<br>• **Purchase order header**: for example delivery address, order date, requested delivery date and purchaser<br>• **Purchase order lines**: for example Product name, Quantity, Unit price, Delivery date and Procurement category<br>• **Line details**: financial dimensions, inventory dimensions, discounts, charges and tax information<br>**Note:** Depending on the PO status, some fields may be locked. Lines cannot be added, because each PO line must be linked to a PR. |
 | 8. *Click* **Save**. | Click **Save** to record the changes. |
 | 9. *Click* **Workflow**. | Click **Workflow** to open the workflow options. |
@@ -659,7 +656,7 @@ Complete these steps to record a goods receipt for a reverse-logic Blanket Purch
 | 5. *Click* the **Receive** tab. | Open the **Receive** tab in the action pane. |
 | 6. *Click* **Product receipt**. | In the **Generate** group, click **Product receipt**. The **Posting product receipt** form opens. |
 | 7. *Enter* the **Product receipt**. | In the **Overview** section, enter the invoice number or other supporting reference in **Product receipt**. |
-| 8. *Enter* the **Quantity** received. | On each line being received, enter the **dollar value** received in this receipt in **Quantity**, not a unit count:<br>***If…** │ **Then…***<br>◦ A portion of the commitment is received (the usual case).: *Enter its dollar value, for example 5000.00 for a $5,000 portion.*<br>◦ The receipt relates to the buffer line.: *Select the buffer line and enter the buffer portion received; the buffer line is independent of the commitment line.*<br>◦ The PO also has standard lines.: *For a standard line, enter the units received, as in **6.1 Record Goods Receipt (Product Receipt)**, step 8.*<br>**Important:** The value in **Quantity** must match the dollar value being invoiced; a mismatch fails the D365 matching step and needs correcting. |
+| 8. *Enter* the **Quantity** received. | On each line being received, enter the **dollar value** received in this receipt in **Quantity**, not a unit count:<br>***If…** │ **Then…***<br>◦ A portion of the commitment is received (the usual case).: *Enter its dollar value, for example 5000.00 for a $5,000 portion.*<br>◦ The receipt relates to the buffer line.: *Select the buffer line and enter the buffer portion received; the buffer line is independent of the commitment line.*<br>◦ The PO also has standard lines.: *For a standard line, enter the units received, as in **6.1 Record Goods Receipt (Product Receipt)**, step 8.*<br>Important: The value in Quantity must match the dollar value being invoiced; a mismatch fails the D365 matching step and needs correcting. |
 | 9. *Click* **OK**. | Click **OK** to post the product receipt against the Blanket PO. |
 | 10. *Check* the **PO status**. | Check the status in the top-right corner of the PO page:<br>***If…** │ **Then…***<br>◦ The product receipts have consumed the full commitment (and buffer, if any).: *The status is ***Received***: the Blanket PO is fully receipted.*<br>◦ The product receipts have consumed part of the commitment.: *The status is ***Open order***: further receipts and invoices are expected.* |
 | *PROCESS COMPLETE* | Outcomes:<br>• The product receipt is recorded against the Blanket PO. Repeat this procedure for each later receipt until the commitment is fully consumed. |

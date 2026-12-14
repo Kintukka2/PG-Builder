@@ -1,6 +1,6 @@
 # Builder for 340 Procurement (Purchase Requisitions) v3.5
 
-The scripts that built `CLAUDE-340-Procurement (Purchase Requisitions) PG v3.5.docx` on master template release 2.4, with 361 RLPO (Reverse-Logic POs) folded in (ADO 17890). Kept so v3.5 can be rebuilt or audited before it goes out; once a version is sent, later versions are edited in the Word file, not rebuilt.
+The scripts that built `CLAUDE-340-Procurement (Purchase Requisitions) PG v3.5.docx` on master template release 2.4, with 361 RLPO (Reverse-Logic POs) folded in (ADO 17890). Kept to audit how v3.5 was first built. **Do not rebuild v3.5 with it:** the PG Admin then edited v3.5 in Word (14 December 2026, register decision 18), so the Word file is the source from here on.
 
 | File | Role |
 |---|---|
