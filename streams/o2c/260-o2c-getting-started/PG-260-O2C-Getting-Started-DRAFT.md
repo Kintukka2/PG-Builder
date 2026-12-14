@@ -4,7 +4,7 @@
 >
 > This is a Markdown preview of the Word guide [`CLAUDE-260-O2C Getting Started PG v0.4.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v0.4.docx). Since v0.3 the master is the PG owner's 27 November 2026 copy (Daniel Moreira), with the rule items put back (topic numbers in links, Responsibility in each PROCESS START, Part 3) and Maria Pabalan's step screenshots (December 2026) in each step's Description. **The Word file is the editable source**; this preview shows the text only.
 >
-> Markers such as `[G260-01]` or `[Legal Entities VG-07]` show the open items that have a review comment in the Word file (D-067). Guide-level items and the index of carried items are in the [validation register](260-O2C-Getting-Started-Validation.md). The markers are not part of the guide text.
+> The guide is approved (14 December 2026) and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
 
 The fixed template content is not repeated here: cover, Contents, *About this guide* and *Additional Resources*.
 
@@ -18,11 +18,11 @@ The fixed template content is not repeated here: cover, Contents, *About this gu
 
 ## Part 1: What do I need to know? (O2C Getting Started)
 
-### High-level process `[G260-05]` `[G260-04]` `[G260-03]`
+### High-level process
 
 ##### Part Description
 
-This guide covers the general D365 tasks that every Order to Cash (O2C) user needs before starting process work: switching to the correct legal entity, adding pages to **Favorites**, creating and updating personalized views, and exporting grid data to Excel. These tasks are not steps in a business process. Each O2C process guide links to them and lists its own pages, columns and views: for AR Collections, see 230 Collections Part 1.
+This guide covers the general D365 tasks that every Order to Cash (O2C) user needs before starting process work: switching to the correct legal entity, adding pages to **Favourites**, creating and updating personalized views, and exporting grid data to Excel. These tasks are not steps in a business process. Each O2C process guide links to them and lists its own pages, columns and views: for AR Collections, see 230 Collections Part 1.
 
 The steps come from the AR Training D365 sessions, where they were demonstrated on AR Collections pages. They apply to any D365 page that has the same controls.
 
@@ -43,7 +43,7 @@ The high-level process is as follows:
 | **#** | **Action** | **Who** | **When** | **Where** |
 |---|---|---|---|---|
 | 1 | 1. Switch Legal Entity with the Selector | O2C user | When work is needed in a legal entity other than the active one | D365 |
-| 2 | 2. Switch Legal Entity Using the Ledger Code | O2C user | When the D365 ledger code is known and switching through the URL is appropriate `[Legal Entities VG-07]` | D365 |
+| 2 | 2. Switch Legal Entity Using the Ledger Code | O2C user | When the D365 ledger code is known and switching through the URL is appropriate | D365 |
 | 3 | 3. Add/Remove Pages to Favorites | O2C user | When setting up D365, or when a page is used often | D365 |
 | 4 | 4. Create a Personalized View | O2C user | When a page does not show the information needed | D365 |
 | 5 | 4.5 Update a Saved View | O2C user | When a saved view needs a further change | D365 |
@@ -81,7 +81,7 @@ Before you start, you need to know the **Navigation Pane** options, how legal en
 | **Option** | **Description** |
 |---|---|
 | **Modules** | Opens the list of D365 modules, such as **Credit and collections** and **Accounts receivable**. Clicking a module opens its module menu. |
-| **Favorites** | Lists the pages you have added as favorites. Click a page in the list to open it. |
+| **Favourites** | Lists the pages you have added as favorites. Click a page in the list to open it. |
 
 ##### Legal entities
 
@@ -136,14 +136,14 @@ Before you start, you need to know the **Navigation Pane** options, how legal en
 |---|---|
 | **Export all rows** | An option on the grid header that exports the grid's rows to an Excel file. |
 | **Configured columns** | The export contains the columns configured on the grid. Add any column you need before you export. |
-| **Export volume** | Limits apply to how much data can be exported. The limits for your environment are pending confirmation. `[Export to Excel VG-06]` |
+| **Export volume** | Limits apply to how much data can be exported. The limits for your environment are pending confirmation. |
 
 ##### Using exported data
 
 | **Rule** | **Description** |
 |---|---|
 | **Internal analysis only** | Use exported data for internal analysis. Customer-facing invoices and account documents use the approved PDF output. Do not send a customer an Excel export. |
-| **Exported customer data** | Exported files can contain customer information. Store and share them according to the approved data handling rules. `[Export to Excel VG-08]` |
+| **Exported customer data** | Exported files can contain customer information. Store and share them according to the approved data handling rules. |
 
 ## Part 2: How do I do it? (O2C Getting Started)
 
@@ -206,7 +206,7 @@ Complete these steps to switch legal entity using the ledger code:
 
 ##### Description
 
-Use this procedure to add a D365 page to your **Favorites**, so that it opens directly from **Favorites** in the **Navigation Pane** instead of through the module menus. You find the page in its module menu, click its favorite star and check that it appears under **Favorites**. Each process guide lists the pages its users add: for AR Collections, see 230 Collections Part 1.
+Use this procedure to add a D365 page to your **Favourites**, so that it opens directly from **Favourites** in the **Navigation Pane** instead of through the module menus. You find the page in its module menu, click its favorite star and check that it appears under **Favourites**. Each process guide lists the pages its users add: for AR Collections, see 230 Collections Part 1.
 
 ##### Responsibility
 
@@ -226,11 +226,11 @@ Complete these steps to add a page to your Favorites:
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). To change it, see 1. Switch Legal Entity with the Selector. |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Click* the module that contains the page. | From the list of modules, click the module, for example **Credit and collections** or **Accounts receivable**. The module menu opens. |
-| 4. *Click* the favorite star for the page. | In the module menu, find the page and click its favorite star. The page is added to your **Favorites**.<br>Note: To add another page, repeat steps 2 to 4. |
-| 5. *Click* **Favorites**. | From the left-hand **Navigation Pane**, click **Favorites**. Your favorites list is displayed. `[Favorites VG-09 / VG-28]` |
-| 6. *Confirm* the page is listed. | Confirm that the page appears in your favorites list. If a module or page is not available to you, log a request through the D365 issue form (see **Additional Resources**). |
+| 4. *Click* the favorite star for the page. | In the module menu, find the page and click its favorite star. The page is added to your **Favourites**.<br>Note: To add another page, repeat steps 2 to 4. |
+| 5. *Click* **Favourites**. | From the left-hand **Navigation Pane**, click **Favourites**. Your favorites list is displayed. |
+| 6. *Confirm* the page is listed. | Confirm that the page appears in your favorites list. If a module or page is not available to you, raise it with the **BAU Support team** through the **D365 issue form** (see **Additional Resources**). |
 | 7. *Click* the page in your favorites list. | The page opens. |
-| *PROCESS COMPLETE* | Outcomes:<br>• The page appears under **Favorites** in the **Navigation Pane**.<br>• The page opens from **Favorites**. |
+| *PROCESS COMPLETE* | Outcomes:<br>• The page appears under **Favourites** in the **Navigation Pane**.<br>• The page opens from **Favourites**. |
 
 ##### 
 
@@ -239,7 +239,7 @@ Complete these steps to add a page to your Favorites:
 | **Action** | **Description** |
 |---|---|
 | *PROCESS START* | Pre-requisites:<br>• The page is already in your Favorites.<br>Responsibility:<br>• O2C user |
-| 1. *Click* **Favorites**. | From the left-hand **Navigation Pane**, click **Favorites**. Your favorites list is displayed. |
+| 1. *Click* **Favourites**. | From the left-hand **Navigation Pane**, click **Favourites**. Your favorites list is displayed. |
 | 2. *Click* the **Favoritepage** to remove it from the list. | Find the page and click its selected star to remove it from Favorites.<br>Note: This will only remove it from your favorites list, it does not remove the page or your access to it. |
 | *PROCESS COMPLETE* | Outcomes:<br>• The page is removed from Favorites. |
 
@@ -283,7 +283,7 @@ Complete these steps to show the columns you need, in the order you need:
 |---|---|
 | *PROCESS START* | Pre-requisites:<br>• Access to D365 and to the page you want to personalize.<br>Responsibility:<br>• O2C user |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
-| 2. *Open* the page you want to personalize. | Open the page whose layout you want to save, for example a page in your **Favorites**. |
+| 2. *Open* the page you want to personalize. | Open the page whose layout you want to save, for example a page in your **Favourites**. |
 | 3. *Click* **Insert columns**. | Right-click a column header and select **Insert columns...** to add columns that the grid does not currently show. The **Insert columns** pane opens. |
 | 4. *Select* the columns to add. | Select each column you need for your work. Each process guide lists the columns recommended for its pages: for AR Collections, see 230 Collections Part 1. |
 | 5. *Click* **Update**. | Once all the relevant columns are selected, click Update to refresh the table with the new columns. |
@@ -343,7 +343,7 @@ Complete these steps to save the layout as a named view and pin it as your defau
 | 6. *Set* **Legal entity access** to **All**. | Under **Legal entity access**, select **All** so the view is the default in every legal entity. |
 | 7. *Click* **Save**. | Save the view with the name you entered. |
 | 8. *Confirm* the **View** is saved and pinned. | Check that your view is listed for this page and is set as the default. |
-| *PROCESS COMPLETE* | Outcomes:<br>• The page has a saved view with the columns, filters and totals you set.<br>• The view is pinned as your default for this page. `[Personalized Views VG-18 / VG-19]` |
+| *PROCESS COMPLETE* | Outcomes:<br>• The page has a saved view with the columns, filters and totals you set.<br>• The view is pinned as your default for this page. |
 
 ### 4.5 Update a Saved View
 
@@ -358,7 +358,7 @@ Complete these steps to update a saved view:
 | 2. *Open* the page that has the saved view. | Open the page whose view you want to change. |
 | 3. *Select* the **Saved View**. | Open the view selector above the grid and select the saved view you want to change. |
 | 4. *Make* the change to the layout. | Change the columns, filters or totals as described in 4. Create a Personalized View. |
-| 5. *Make* high-level changes to the view. | Click the ellipses (**...**) in the bottom-right corner of the view selector, then click **Manage my views**. `[G260-09]` |
+| 5. *Make* high-level changes to the view. | Click the ellipses (**...**) in the bottom-right corner of the view selector, then click **Manage my views** to make high-level changes to your saved views. |
 | 6. *Click* **Save**. | Open the view menu and select Save. An asterisk beside the view name indicates that the current layout has unsaved changes. |
 | 7. *Confirm* the view shows the change. | Check that the selected view now includes the change. |
 | *PROCESS COMPLETE* | Outcomes:<br>• The saved view includes the change. |
@@ -385,7 +385,7 @@ Complete these steps to export all rows from a grid:
 |---|---|
 | *PROCESS START* | Pre-requisites:<br>• Access to D365 and to the page that holds the data.<br>Responsibility:<br>• O2C user |
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
-| 2. *Open* the **Page** that holds the data. | Open the D365 page whose grid holds the data you need, for example **Agedbalances** from your **Favorites**. |
+| 2. *Open* the **Page** that holds the data. | Open the D365 page whose grid holds the data you need, for example **Agedbalances** from your **Favourites**. |
 | 3. *Confirm* the **Grid** shows the columns you need. | The export contains the columns configured on the grid. If a column is missing, add it with **Insert columns** (see 4.1 Arrange the Columns). |
 | 4. *Right-click* the **Grid Header**. | Right-click the header of any column in the grid. |
 | 5. *Select* **Export all rows**. | Select **Export all rows** from the menu. |

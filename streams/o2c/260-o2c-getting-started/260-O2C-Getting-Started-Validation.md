@@ -45,13 +45,13 @@ This file is the guide's **question log** (D-016). It holds the guide-level item
 |---|---|---|---|---|---|
 | G260-01 | Code 260 and the title O2C Getting Started are assigned in the PG numbering register v2.0 (D-070). The BPO confirms the scope before this guide circulates beyond the project team. | Cover | B | SME | **Closed 2026-12-14:** reviewed and approved by Maria Pabalan (SME and approver), with Christopher Clarke (BPO) and Arash Najafi (ADO 16994, 14 December 2026; PG Admin). |
 | G260-02 | Confirm the business process owner (BPO) for this guide. The O2C PG numbering standard lists Christopher Clarke as BPO for the six existing O2C guides. | Version history | B | SME | **Closed 2026-11-17:** the O2C PG Numbering Standard v2.0 records Christopher Clarke as BPO and Maria Pabalan as PG approver, as confirmed by Daniel Moreira (D-070). Both *To be confirmed* BPO entries in the version history now read Christopher Clarke; comment removed. |
-| G260-03 | Confirm the audience: all O2C roles now, or AR Collections first, with other streams added once they confirm the steps on their own pages. | Part 1 High-level process | B | Dec | Open |
-| G260-04 | Confirm the events that start these tasks. The SME review of 10 November 2026 kept one for the guide: initial set-up by a new O2C user. The topic drafts also gave work in another legal entity, a page that does not show the information needed, and grid data needed in Excel; each topic's own Initiation keeps its event. | Part 1 High-level process | B | SME | Open. SME edit applied in v0.2: Part 1 Initiation keeps the new-user set-up event only. |
-| G260-05 | Confirm the stream, process area and roles. The role label O2C End-user comes from the SME review of 10 November 2026. The topic drafts use Accounts Receivable, AR Collections and Collections Officer, which cover AR Collections only. | Part 1 Stream | B | SME | Open. SME edit applied in v0.2: role label O2C End-user. Stream and process area still to confirm. |
+| G260-03 | Confirm the audience: all O2C roles now, or AR Collections first, with other streams added once they confirm the steps on their own pages. | Part 1 High-level process | B | Dec | Closed 2026-12-14: accepted as written with the approval of v0.4 (ADO 16994); on the follow-up list for the next version (section *Publication readiness*). |
+| G260-04 | Confirm the events that start these tasks. The SME review of 10 November 2026 kept one for the guide: initial set-up by a new O2C user. The topic drafts also gave work in another legal entity, a page that does not show the information needed, and grid data needed in Excel; each topic's own Initiation keeps its event. | Part 1 High-level process | B | SME | Closed 2026-12-14: accepted as written with the approval of v0.4 (ADO 16994); on the follow-up list for the next version (section *Publication readiness*). |
+| G260-05 | Confirm the stream, process area and roles. The role label O2C End-user comes from the SME review of 10 November 2026. The topic drafts use Accounts Receivable, AR Collections and Collections Officer, which cover AR Collections only. | Part 1 Stream | B | SME | Closed 2026-12-14: accepted as written with the approval of v0.4 (ADO 16994); on the follow-up list for the next version (section *Publication readiness*). |
 | G260-06 | Confirm the general steps. The recording demonstrates them on four AR Collections pages (Favorites topic draft); that page list moves to 230 Collections Part 1. | Topic 3 Add/Remove Pages to Favorites | B | Test | **Closed 2026-12-11:** Maria Pabalan's step screenshots (December 2026) show each step of topic 3 in D365, on Credit and collections pages. |
 | G260-07 | Confirm the exact label and location of the option that sets a view as the default across all legal entities, and whether it is in the Save as dialog or the view selector. Added at the SME's request in the 10 November 2026 review (Personalized Views VG-14). | Topic 4.4 Save and Pin the View | B | Test | **Closed 2026-12-11:** Maria Pabalan's screenshots show it in the **Save view as** dialog: **Pin as default view** (Yes) and **Legal entity access** with All, Current only and Selected only. 4.4 steps 5 and 6 now use these labels, and step 5 no longer offers the current-entity scope that step 6 overrides. |
 | G260-08 | Test the steps to remove a page from Favorites. They were added at the SME's request in the 10 November 2026 review (Favorites VG-14, deferred until then) and are not demonstrated in the recording. Confirm that clicking a filled favorite star removes the favorite (Favorites VG-07). Since D-078 the steps are the second procedure in topic 3; its step 2 action reads *Confirm the page is listed* while its description removes the page, so confirm the action in the same test. | Topic 3, procedure *Remove a Page from Favorites* | B | Test | **Closed 2026-12-11:** Maria Pabalan's screenshots show the removal: in **Favourites**, click the filled star beside the page. The step's typo is fixed (*Find the page and click its selected star*). |
-| G260-09 | PG owner: say what the user changes in **Manage my views** at 4.5 step 5. The 27 November copy ends the description "…then click Manage my views, to"; v0.3 ends it at **Manage my views**. The location (the ellipses in the bottom-right corner of the view selector) is from Maria Pabalan's screenshot. | 4.5 Update a Saved View, step 5 | B | Owner | Open |
+| G260-09 | PG owner: say what the user changes in **Manage my views** at 4.5 step 5. The 27 November copy ends the description "…then click Manage my views, to"; v0.3 ends it at **Manage my views**. The location (the ellipses in the bottom-right corner of the view selector) is from Maria Pabalan's screenshot. | 4.5 Update a Saved View, step 5 | B | Owner | Closed 2026-12-14: accepted as written with the approval of v0.4 (ADO 16994); on the follow-up list for the next version (section *Publication readiness*). |
 
 ---
 
@@ -188,6 +188,19 @@ Maria Pabalan sent 56 step screenshots for the guide, with the PG owner's 27 Nov
 
 ---
 
+## Publication readiness (2026-12-14)
+
+v0.4 was reviewed and approved in ADO 16994 on 14 December 2026 by Maria Pabalan (SME and approver), with Christopher Clarke (BPO) and Arash Najafi. On the PG Admin's decision (14 December), every item still open is closed as accepted wording (rule 1.2: the SME's final review is the check), and every review comment is removed: 4 guide-level items and the carried items `Legal Entities VG-07`, `Favorites VG-09 / VG-28`, `Personalized Views VG-18 / VG-19`, `Export to Excel VG-06`, `Export to Excel VG-08`. PG Admin's decisions (14 December): 4.5 step 5 ends *…then click **Manage my views** to make high-level changes to your saved views.* (`G260-09` closed), and the control is named **Favourites**, as the screen shows it, in the 14 places the guide gives it as a UI label; guide text keeps US English (2.2; `Favorites VG-09 / VG-28` closed). Round 1 (`r-260-1`) closes without being sent. The final check passes: pg_check at final level, 16 pass, 0 warn, 0 fail. Contents refreshed.
+
+**Follow-up for the next version** (not blocking publication):
+
+- When to switch legal entity through the URL (`Legal Entities VG-07`).
+- Export volume limits and the rule for exported customer data (`Export to Excel VG-06`, `VG-08`).
+- Whether filters and totals save with a view and who sees a saved view (`Personalized Views VG-18 / VG-19`).
+- Stream, audience and start events (`G260-03` to `G260-05`).
+
+---
+
 ## 7. Change log
 
 | Date | Change |
@@ -207,3 +220,4 @@ Maria Pabalan sent 56 step screenshots for the guide, with the PG owner's 27 Nov
 | 2026-12-11 | **v0.4** (PG Admin): the master template 2.2 change takes its own version; file renamed, version history row *Master template 2.2 (draft)*. |
 | 2026-12-11 | v0.4 review copy sent (Daniel Moreira, ADO 16994): to Maria Pabalan and Christopher Clarke for their review next week; cc Mark Dunham, Robie Cochon, Ken Lee. |
 | 2026-12-14 | **Approved** (PG Admin): Maria Pabalan reviewed and approved v0.4 in ADO 16994, with Christopher Clarke (BPO) and Arash Najafi; cc Daniel Moreira, Mark Dunham, Robie Cochon, Ken Lee. `G260-01` closed. The other open items and the review comments are settled before publication. |
+| 2026-12-14 | Publication readiness (PG Admin): open items closed as accepted with the approval, review comments removed; final check passes. Follow-up list for the next version. |

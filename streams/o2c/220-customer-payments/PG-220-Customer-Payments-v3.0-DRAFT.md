@@ -4,7 +4,7 @@
 >
 > This is a Markdown preview of the Word guide [`CLAUDE-220-Customer Payments PG v3.4.docx`](CLAUDE-220-Customer%20Payments%20PG%20v3.4.docx). It consolidates version 2.1 and 221 Customer Payment Corrections v0.1 (D-055). **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
 >
-> Markers such as `[G220-14]` or `[CPJ-14]` show the open items that have a review comment in the Word file: one per open blocking item, at the place it matters most (D-067). The register lists every item, the non-blocking ones included, and where each applies. Guide-level items and the index of carried items are in the [validation register](220-Customer-Payments-v3.0-Validation.md). Notes marked **ACTION: REVIEW REQUIREMENT**, and <mark>highlighted</mark> phrases, are internal notes to the author (yellow in the Word file); they are removed before publication (D-060). The markers are not part of the guide text.
+> The guide is approved (14 December 2026) and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
 
 The fixed template content is not repeated here: cover, Contents, *About this guide* and *Additional Resources*.
 
@@ -40,7 +40,7 @@ In D365, transactions appear in **Process Customer Settlements**, where matching
 - Settle invoices automatically where criteria are met.
 - Place unmatched amounts **On Account**.
 
-This guide covers the work that follows: handling remittance exceptions in ExFlow, settling customer payments by the method that fits the payment, correcting payments and settlements, and maintaining the settlement configuration that drives automatic matching. <mark>Version 3.0 also brings in the payment corrections that were drafted as 221 Customer Payment Corrections.</mark>
+This guide covers the work that follows: handling remittance exceptions in ExFlow, settling customer payments by the method that fits the payment, correcting payments and settlements, and maintaining the settlement configuration that drives automatic matching.
 
 At a high level, the Customer Payments process follows these stages:
 
@@ -281,7 +281,7 @@ When the customer for a payment cannot be identified, the Receipting Officer tag
 | **Simulate before posting** | Run Simulate Posting and resolve every error before you post. |
 | **Record the restoration** | No sign-off is needed. Keep the evidence in CW1 and add a note on the customer's Collections page: the voucher, amount, currency, reason and where the evidence is. |
 
-##### Posting and permissions `[CPJ-20]`
+##### Posting and permissions
 
 | Topic | Status |
 |---|---|
@@ -289,7 +289,7 @@ When the customer for a payment cannot be identified, the Receipting Officer tag
 | **Whether approval is needed** | A CPJL needs no approval or sign-off, including transfers, distributions and restorations. A DD-CPJL is approved before the direct debit file is sent ([6. Process Direct Debit Customer Payments](#6-process-direct-debit-customer-payments)), and a write-off journal before it posts ([3.6 Write Off a Bank Fee or Small Residual](#36-write-off-a-bank-fee-or-small-residual)). |
 | **Checking the result after posting** | Check that the journal balances to zero and that the transaction shows on each customer account involved. [230 Collections](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/230-Collections%20PG.pdf) topic 2.4 Investigate a Customer Account covers reviewing customer transactions. |
 | **Correcting or reversing a posted journal** | Reverse it with [3.2 Reverse a Customer Payment Journal](#32-reverse-a-customer-payment-journal). |
-| **An unposted journal that is no longer needed** | A Receipting Officer can delete it. <mark>The steps are to be confirmed.</mark> |
+| **An unposted journal that is no longer needed** | A Receipting Officer can delete it. |
 | **Access to D365** | Your manager requests your D365 profile, which gives you the access you need. If a page or control you need is missing, contact the BAU Support team. |
 
 ---
@@ -491,7 +491,7 @@ Complete these steps to Process Customer Settlement – Red Status (Customer or 
 | 18. *Open* the **Customer** **Record.** | *Review* the list of customers displayed and *click* the relevant **Customer account number** to open the customer record. |
 | 19. *Expand* the **General FastTab** | *Click* the **General FastTab** to display additional fields. |
 | 20. *Locate* the **Search name** field | Go to the **Search name** (Alternate name) field within the **General FastTab**. |
-| 21. *Ask* the Collections Officer for the customer code. | If no customer can be confidently identified, tag the Collections Officer against the payment in the receipting spreadsheet. The Collections Officer replies with the customer code. `[G220-19]`<br>When you have the customer code, continue from step 31. |
+| 21. *Ask* the Collections Officer for the customer code. | If no customer can be confidently identified, tag the Collections Officer against the payment in the receipting spreadsheet. The Collections Officer replies with the customer code.<br>When you have the customer code, continue from step 31. |
 | 22. *Compare* the **Search name** to the narrative. | Compare the **Search name** (Alternate name) value in the wording used in the bank statement narrative.<br>This field supports automated settlement matching when customers use trading names or abbreviations when making payments. |
 | 23. OPTIONAL:<br>*Update* the **Search name** if required. | If the bank statement consistently uses a variation of the customer name, *click* **Edit** and update the **Search name** (Alternate name) field so the wording aligns with the bank narrative. |
 | 24. *Click* **Save** | *Click* **Save** to apply the updates. This improves automated matching for future customer payments. |
@@ -618,12 +618,12 @@ Complete these steps to settle customer transactions:
 | 6. *Show* open transactions. | In the **Show** field, select **Open**. Only open transactions can be settled. |
 | 7. *Select* the payment. | Click the payment voucher to highlight it. |
 | 8. *Open* **Settle transactions**. | On the Main Toolbar, click **Settlement > Settle transactions**. The page lists the open invoices and credits that can be settled. |
-| 9. *Mark* the invoices to settle. `[G221-10]` | In the **Mark** column, select each invoice or credit the payment pays.<br>**Note:** For a partial settlement, reduce the **Amount to settle** on the line. |
+| 9. *Mark* the invoices to settle. | In the **Mark** column, select each invoice or credit the payment pays.<br>**Note:** For a partial settlement, reduce the **Amount to settle** on the line. |
 | 10. *Confirm* the total settlement amount. | Check that the **Total settlement amount** at the bottom of the page is 0.00. If it is not, review the marked lines and amounts. |
 | 11. *Click* **Post**. | Click **Post**. The marked transactions are settled and no longer show when **Show** is **Open**. |
 | *PROCESS COMPLETE* (light green) | Outcomes:<br>• The payment is settled against the marked invoices or credits.<br>• The customer balance and the transaction status are updated. |
 
-> **Note:** To exclude a transaction from collection letters and direct debit runs, see [230 Collections](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/230-Collections%20PG.pdf) topic 7.3 Change Customer Account Status. <mark>Legacy 230 included it in this procedure as optional steps.</mark>
+> **Note:** To exclude a transaction from collection letters and direct debit runs, see [230 Collections](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/230-Collections%20PG.pdf) topic 7.3 Change Customer Account Status.
 
 #### 2.4 Paste Payment Lines into a Customer Payment Journal
 
@@ -667,7 +667,7 @@ Complete these steps to paste payment lines into a customer payment journal:
 | 17. *Paste* the **payment lines**. | Press Ctrl+V. D365 creates one journal line for each row. |
 | 18. *Check* the **lines**. | Check that:<br>• the number of lines matches the spreadsheet;<br>• the customer names have filled in;<br>• the total **Credit** matches the spreadsheet total;<br>• every line shows the bank **Offset account**. |
 | 19. *Click* **Validate** > **Simulate posting**. | Fix any errors it reports. |
-| 20. *Click* **Post**. `[G220-22]` | Post the journal. |
+| 20. *Click* **Post**. | Post the journal. |
 | *PROCESS COMPLETE* (light green) | Outcomes:<br>• One journal line is created for each payment row in the spreadsheet, with the bank as its offset account.<br>• The journal is posted. |
 
 ### 3. Correct Customer Payments
@@ -740,7 +740,7 @@ Complete these steps to undo a settlement:
 | 9. *Mark* the lines to reverse. | In the **Mark** column, select the lines to unsettle, usually the payment and the invoices it was settled against. |
 | 10. *Click* **Reverse**. | Click **Reverse**. The settlement is removed, and the payment and the invoices return to open. |
 | 11. *Confirm* the transactions are open. | Set **Show** to **Open** and check that the payment and the invoices are listed. Settle them correctly with [2.3 Settle Open Customer Transactions](#23-settle-open-customer-transactions). |
-| 12. *Record* the reason. | On the customer's **Collections** page, add a note that says what was unsettled, why, and what it will be re-settled against. `[G220-15]` |
+| 12. *Record* the reason. | On the customer's **Collections** page, add a note that says what was unsettled, why, and what it will be re-settled against. |
 | *PROCESS COMPLETE* (light green) | Outcomes:<br>• The incorrect settlement is reversed.<br>• The payment and the invoices are open and can be settled again.<br>• The reason is recorded on the customer's Collections page. |
 
 #### 3.2 Reverse a Customer Payment Journal
@@ -816,7 +816,7 @@ Complete these steps to create the journal and enter the source line:
 | 4. *Create* a new journal. | Click **+New** to start a new CPJL journal. |
 | 5. *Enter* the journal description. | Describe the transfer clearly and include the customer codes, for example "Transfer funds from customer A to customer B". |
 | 6. *Open* the journal lines. | Open the lines of the new journal. |
-| 7. *Enter* the transaction date. `[CPJ-05]` | The current date is the default. A wrong-account correction may use the original customer payment date when appropriate. |
+| 7. *Enter* the transaction date. | The current date is the default. A wrong-account correction may use the original customer payment date when appropriate. |
 | 8. *Select* the source customer account. | Select the customer account the funds are being removed from. The customer name fills in automatically. |
 | 9. *Enter* the amount as a debit. | Enter the amount being removed from the source customer in the **Debit** column, in the currency of the original payment. |
 | 10. *Enter* the line description. | Use the same clear transfer description, so the transaction can be identified in the customer's history. |
@@ -853,7 +853,7 @@ Complete these steps to validate and post the journal:
 |---|---|
 | *PROCESS START* (light blue) | Pre-requisites:<br>• Both lines are complete (see [3.3.2 Enter the Destination Line](#332-enter-the-destination-line)).<br>Responsibility:<br>• Receipting Officer |
 | 1. *Check* the journal balances. | Confirm that total debits equal total credits (the **Sum** row, and the **Voucher** and **Journal** balances at the bottom of the page), and that the currency and date are correct. |
-| 2. *Run* **Simulate posting**. `[CPJ-14]` | Click **Validate > Simulate posting** to check the journal before posting. A blue result means the journal is ready to post. |
+| 2. *Run* **Simulate posting**. | Click **Validate > Simulate posting** to check the journal before posting. A blue result means the journal is ready to post. |
 | 3. *Correct* any errors. | If Simulate Posting shows an error, read it, correct the line it names and run Simulate Posting again. If you cannot resolve the error, log a request through the D365 issue form (see **Additional Resources**) before you post. |
 | 4. *Post* the journal. | Post only when every line is complete, the journal balances and Simulate Posting succeeds. |
 | 5. *Verify* the transfer. | Check that the transfer appears with its description on both customer accounts. |
@@ -989,7 +989,7 @@ Complete these steps to create the restoration line:
 | 11. *Leave* the other fields blank. | Do not enter **Financial tags**, a **Tax Invoice** or a **Bank account**. |
 | 12. *Select* **Ledger** as the **Offset account type**. | Set the offset account type to **Ledger**. |
 | 13. *Select* the Overpayment ledger. | Search for and select the Overpayment ledger, **200060 Customer overpayments**, in the main account field. |
-| 14. *Keep* the dimensions. `[CPJ-11]` | Do not change the financial dimensions that fill in automatically. |
+| 14. *Keep* the dimensions. | Do not change the financial dimensions that fill in automatically. |
 | 15. *Complete* the line. | Tab through every field, so fields such as the voucher fill in. |
 | *STEP COMPLETE* (light blue) | • The restoration line is complete.<br>• Continue to [3.5.2 Validate and Post the Journal](#352-validate-and-post-the-journal) |
 
@@ -1015,11 +1015,10 @@ Complete these steps to validate and post the journal:
 
 Use this procedure to write off a small residual balance on a customer transaction, such as a bank fee, a foreign exchange difference or an over or short payment. You start the write-off from Aged balances or the customer's Collections page and select a reason code, and D365 creates a write-off journal (WOJL). You mark the journal ready and notify the approver. The journal posts once it is approved, and the transaction settles then. Writing off an uncollectible debt is a different task, in [230 Collections](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/230-Collections%20PG.pdf).
 
-> **ACTION: REVIEW REQUIREMENT.** Write-off limits are to be added here when CR 16959 is agreed and configured. `[G221-15]`
 
 ##### Responsibility
 
-- Receipting Officer: creates the write-off journal (WOJL), marks it ready for approval and notifies the approver. `[G220-21]`
+- Receipting Officer: creates the write-off journal (WOJL), marks it ready for approval and notifies the approver.
 - Approver (Group Billing and Credit Manager or Collections Manager): approves the write-off journal.
 
 ##### Initiation
@@ -1221,7 +1220,7 @@ Use this topic when a customer pays into the bank account of one legal entity fo
 
 ##### Procedure
 
-> **ACTION: REVIEW REQUIREMENT.** **Being worked on.** The steps come from Maria Pabalan's session with Amy on Friday 6 November 2026. This topic will be updated; until then, ask a Receipting Officer or Maria Pabalan. `[G220-11]`
+The steps for intercompany customer payments will be added in a later version of this guide. Until then, ask a Receipting Officer.
 
 ### 6. Process Direct Debit Customer Payments
 
