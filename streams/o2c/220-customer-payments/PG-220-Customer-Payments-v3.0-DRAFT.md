@@ -4,7 +4,7 @@
 >
 > This is a Markdown preview of the Word guide [`CLAUDE-220-Customer Payments PG v1.0.docx`](CLAUDE-220-Customer%20Payments%20PG%20v1.0.docx). It consolidates version 2.1 and 221 Customer Payment Corrections v0.1 (D-055). **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
 >
-> The guide is approved (14 December 2026) and released as v1.0 and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
+> The guide is approved (14 December 2026) and released as v1.0 and published to the Training Hub and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
 
 The fixed template content is not repeated here: cover, Contents, *About this guide* and *Additional Resources*.
 

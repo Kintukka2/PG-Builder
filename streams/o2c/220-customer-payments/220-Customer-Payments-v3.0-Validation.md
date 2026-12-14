@@ -5,7 +5,7 @@
 | Guide (editable source) | [`CLAUDE-220-Customer Payments PG v1.0.docx`](CLAUDE-220-Customer%20Payments%20PG%20v1.0.docx) |
 | Review PDF | [`CLAUDE-220-Customer Payments PG v3.0.pdf`](CLAUDE-220-Customer%20Payments%20PG%20v3.0.pdf) (out of date since 2026-11-17, D-064) |
 | Markdown preview | [`PG-220-Customer-Payments-v3.0-DRAFT.md`](PG-220-Customer-Payments-v3.0-DRAFT.md) |
-| Status | **v1.0** (14 December 2026): v3.4 as approved by Maria Pabalan (SME and approver) with Christopher Clarke (BPO) in ADO 16993, released as v1.0 by the PG Admin; version history cleared to the single v1.0 row. Ready to publish; it replaces the published v2.1. The history of v3.0 to v3.4 is in *Versions of the guide* and the change log. |
+| Status | **Published** to the Training Hub on 14 December 2026 as v1.0 replacing v2.1 (PG Admin). **v1.0** (14 December 2026): v3.4 as approved by Maria Pabalan (SME and approver) with Christopher Clarke (BPO) in ADO 16993, released as v1.0 by the PG Admin; version history cleared to the single v1.0 row. Ready to publish; it replaces the published v2.1. The history of v3.0 to v3.4 is in *Versions of the guide* and the change log. |
 | Last updated | 2026-12-08 |
 | Items | 22 guide-level items (`G220`): 9 open (6 blocking, 3 non-blocking) and 13 closed (`G220-02` to `G220-09`, `G220-12`, `G220-14`, `G220-16`, `G220-17`, `G220-20`). **28 Word review comments** (D-067): 11 guide-level and 17 carried from 221 v0.1; 70 removed under D-067 (section 4.1), 9 when their items closed before round 1 (sections 6.1 and 7), 21 when round 1 was answered (section 7.3) and 2 when round 2 was answered (section 8.3). Round 2 is answered; the comment for `G220-21` starts with *[Q11]*, its question in round 3 (drafted on the board). |
 
@@ -421,3 +421,4 @@ v3.4 was reviewed and approved in ADO 16993 on 14 December 2026 by Maria Pabalan
 | 2026-12-14 | **Approved** (PG Admin): Maria Pabalan reviewed and approved v3.4 in ADO 16993, with Christopher Clarke (BPO) and Arash Najafi; cc Daniel Moreira, Mark Dunham, Robie Cochon, Ken Lee. `G220-01` closed. The other open items and the review comments are settled before publication. |
 | 2026-12-14 | Publication readiness (PG Admin): open items closed as accepted with the approval, review comments removed, notes to the author resolved; final check passes. Follow-up list for the next version. |
 | 2026-12-14 | **v1.0** (PG Admin): approved v3.4 released as v1.0; file renamed `CLAUDE-…PG v1.0.docx` with every link updated; version history cleared to the single v1.0 row. pg_check at final level: 16 pass, 0 fail; Contents refreshed. |
+| 2026-12-14 | **Published** (PG Admin): v1.0 on the Training Hub as `220-…PG.pdf` replacing v2.1; Hub link on the board card, card moved to Published. |
