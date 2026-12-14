@@ -154,7 +154,7 @@ def qrg_checks(g, final, add):
             lab = text(first).strip()
             if lab.lower() not in [b.lower() for b in QRG_BOXES] and lab.lower() != 'description': bad.append('box label %s' % lab)
             continue
-        ps = [pstyle(p) for p in rows[0].iter(q('p'))]
+        ps = [pstyle(p) for c in cells for p in c.findall(q('p'))]   # the row's own paragraphs, not those of a table nested in it
         if 'QRGTableHeader' in ps:
             n_tab += 1
             h0 = head[0].rstrip('.… ') if head else ''
