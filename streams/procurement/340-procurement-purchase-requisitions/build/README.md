@@ -10,3 +10,5 @@ The scripts that built `CLAUDE-340-Procurement (Purchase Requisitions) PG v3.5.d
 | `to_md.py`, `md_head.md` | Builds the Markdown preview from the Word file. |
 
 After a build, run `tools/pg_links.py "<guide>.docx" --fix` (links to other guides, D-096) and `tools/question_pages.py "<guide>.docx" --contents --write-contents` (Contents page numbers), then `tools/pg_check.py "<guide>.docx" --level draft`.
+
+After the PG Admin's Word edits, 5.1 and 5.2 (PO amendments) were removed from the Word file on 14 December 2026 and linked to 360 (D-133). `content_340.py` still holds them, as the record of what v3.5 was built from.

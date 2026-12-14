@@ -1,6 +1,6 @@
 """Part 1 to Part 3 of 360 Purchase Order Amendments and Maintenance v0.1.
 
-Sources: 340 v3.5 5.1-5.2 and 350 5.1-5.2 (Request and Review & Action PO Amendment), the D365 approval thresholds list,
+Sources: the published 340 5.1-5.2 (removed from 340 v3.5 on 14 December 2026) and 350 5.1-5.2 (Request and Review & Action PO Amendment), the D365 approval thresholds list,
 and the Procurement Operations SOPs in ../sources/ (amending the PO currency, amending tax invoice matching, closing out
 remaining value on an RLPO). Each review comment starts with its register item ID (PG-Rules 6.3).
 """
@@ -29,12 +29,12 @@ ERC = 'ext:rIdERC1'   # set by build.py: the D365 approval thresholds list on th
 
 C = {
  'G360-01': ('G360-01: Who can request a change on a PO. 340 and 350 say only the original requester can use Request change; the SOPs on amending '
-             'the currency and tax invoice matching have the Shared Services team do it. Asked in 340 round 1, Q04 (ADO 17890).'),
+             'the currency and tax invoice matching have the Shared Services team do it..'),
  'G360-02': ('G360-02: Currency and FX. 340 and 350 say GST/VAT and FX rate changes are made only when the vendor invoice is created; the SOP '
-             'Amending the Currency on a PO changes the currency on the PO. Asked in 340 round 1, Q05 (ADO 17890). The SOP also says that if an invoice '
+             'Amending the Currency on a PO changes the currency on the PO. The SOP also says that if an invoice '
              'has already been posted against the PO, it "may" need to be reversed first: confirm when.'),
  'G360-03': ('G360-03: Tax invoice matching values. The SOP Amending Invoice Matching on a PO gives the path (Line details > Setup > Tax invoice '
-             'matching) but no purpose and no values. Asked in 340 round 1, Q08 (ADO 17890).'),
+             'matching) but no purpose and no values..'),
  'G360-04': ('G360-04: Version suffix. 340 says the first amended version is -02; 350 says -01. Confirm the suffix of the first amendment.'),
  'G360-05': ('G360-05: Close-out scope. The SOP covers RLPOs only. Confirm whether the same Deliver remainder > Cancel quantity steps close out '
              'remaining value on a standard PO, so the topic can cover any PO.'),
@@ -43,7 +43,7 @@ C = {
  'G360-07': ('G360-07: New lines on a PO. 340 says lines cannot be added because each PO line must be linked to a PR, and a new line means a new '
              'PR and PO. 350 says nothing for a PO released from a Purchase Agreement. Confirm what applies to a PO released from a PA.'),
 }
-QMAP = {'G360-04': 'Q01', 'G360-05': 'Q02', 'G360-06': 'Q03', 'G360-07': 'Q04'}
+QMAP = {'G360-04': 'Q01', 'G360-05': 'Q02', 'G360-06': 'Q03', 'G360-07': 'Q04', 'G360-01': 'Q05', 'G360-02': 'Q06', 'G360-03': 'Q07'}
 for _k, _q in QMAP.items(): C[_k] = '[%s] %s' % (_q, C[_k])
 
 NAV_PO = ['From the **Navigation Pane**, *select*:', '> Procurement and sourcing', '> Purchase orders', '> All purchase orders']

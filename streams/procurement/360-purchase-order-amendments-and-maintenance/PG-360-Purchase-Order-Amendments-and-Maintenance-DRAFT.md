@@ -1,7 +1,3 @@
-# PG-360 Purchase Order Amendments and Maintenance: Markdown preview
-
-Preview of [`CLAUDE-360-Purchase Order Amendments and Maintenance PG v0.1.docx`](CLAUDE-360-Purchase%20Order%20Amendments%20and%20Maintenance%20PG%20v0.1.docx), built from the Word file by [`build/to_md.py`](build/to_md.py). The Word file is the editable source (PG-Rules 2.2); screenshots, the cover, the Contents and Additional Resources are in the Word file only. Markers such as `[[Q01] G360-04]` show where a review comment sits; the items are in the [validation register](360-Purchase-Order-Amendments-and-Maintenance-Validation.md).
-
 ---
 
 ## Part 1: What do I need to know? (Purchase Order Amendments and Maintenance)
@@ -102,7 +98,7 @@ The **Deliver remainder** of a PO line is the quantity still open on it: the val
 
 Each PO line has a **Tax invoice matching** setting, on **Line details** > **Setup**.
 
-<mark><mark>Values of Tax invoice matching, and when each is used: to be confirmed.</mark> `[G360-03]`</mark>
+<mark><mark>Values of Tax invoice matching, and when each is used: to be confirmed.</mark> `[[Q07] G360-03]`</mark>
 
 ---
 
@@ -117,7 +113,7 @@ The **Request a Purchase Order Amendment** topic covers how the PO Owner changes
 Two amendments have extra steps: changing the currency, because D365 recalculates the prices, and changing tax invoice matching on a line.
 
 ##### Responsibility
-- Super User / Shared Services (PO Owner): the representative who created the original request; updates the PO and submits the amendment into the approval workflow. `[G360-01]`
+- Super User / Shared Services (PO Owner): the representative who created the original request; updates the PO and submits the amendment into the approval workflow. `[[Q05] G360-01]`
 
 ##### Initiation
 - An existing PO needs to change, for example its quantities, pricing, procurement category, financial dimensions, delivery details, currency or tax invoice matching.
@@ -172,7 +168,7 @@ Complete these steps to change the currency on a Purchase Order:
 | 4. *Open* the **Purchase Order**. | Click the **Purchase order** number link of the PO to change. |
 | 5. *Click* **Request change**. | On the **Purchase order** tab of the action pane, click **Request change**. The PO returns to **Draft**. |
 | 6. *Click* **Edit**. | Click **Edit** so the PO can be changed. |
-| 7. *Select* the correct **Currency**. `[G360-02]` | Open the PO header (**Header** view), and on the **Setup** FastTab select the correct currency in **Currency**. |
+| 7. *Select* the correct **Currency**. `[[Q06] G360-02]` | Open the PO header (**Header** view), and on the **Setup** FastTab select the correct currency in **Currency**. |
 | 8. *Click* **OK**. | A message says the prices will be recalculated. Click **OK**: D365 applies the exchange rate and converts the existing prices into the new currency. |
 | 9. *Enter* the **Unit price** of each line. | Return to the PO lines and enter each line's **Unit price**, and any charges, as shown on the supplier quote or invoice in the new currency. |
 | 10. *Check* the **totals**. | Check that each line total and the PO total match the supplier document. |

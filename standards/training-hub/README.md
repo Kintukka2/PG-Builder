@@ -13,6 +13,8 @@ When a guide is published or renamed on the Training Hub, export the library aga
 
 Added since the export: **460 Tangible Fixed Assets** and **461 Intangible Fixed Assets**, both published on 7 December 2026 (links from Daniel Moreira). They replace **100 Fixed Assets**, which Daniel Moreira deleted from the Training Hub on 7 December 2026 and is no longer listed. A reference to 100 in a guide now links to 460 or 461, whichever the topic covers.
 
+Placeholder since the export: **360 Purchase Order Amendments and Maintenance**, a placeholder page put on the Training Hub by Daniel Moreira on 14 December 2026 so other guides can link to 360 before it is published. The link does not change when the guide replaces the placeholder.
+
 Renamed since the export: **101 Capital Development** is now **901 Capital Development** and **102 Asset Leasing** is now **902 Asset Leasing**, moved by Daniel Moreira on 8 December 2026 ahead of archiving, so the General family 100-109 has no clash on the Hub (D-116). The links follow the new file names.
 
 | Code | Published title | Business area | BPO | Link |
@@ -30,6 +32,7 @@ Renamed since the export: **101 Capital Development** is now **901 Capital Devel
 | 320 | Vendor Payments | Procure to Pay (P2P) | Ghada Boulos | [320-Vendor Payments PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/320-Vendor%20Payments%20PG.pdf) |
 | 340 | Procurement (Purchase Requisitions) | Procurement | Wayne Louys; Ghada Boulos | [340-Procurement (Purchase Requisitions) PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/340-Procurement%20(Purchase%20Requisitions)%20PG.pdf) |
 | 350 | Procurement (Purchase Agreements) | Procurement | Wayne Louys; Ghada Boulos | [350-Procurement (Purchase Agreements) PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/350-Procurement%20(Purchase%20Agreements)%20PG.pdf) |
+| 360 | Purchase Order Amendments and Maintenance | Procurement | Wayne Louys | [360-Purchase Order Amendments and Maintenance PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/360-Purchase%20Order%20Amendments%20and%20Maintenance%20PG.pdf) |
 | 361 | RLPO (Reverse-Logic POs) | Procurement | Wayne Louys; Ghada Boulos | [361-RLPO (Reverse-Logic POs) PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/361-RLPO%20(Reverse-Logic%20POs)%20PG.pdf) |
 | 398 | RCTI and RCI | RCTI | Christopher Clarke; Ghada Boulos | [398-RCTI and RCI PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/398-RCTI%20and%20RCI%20PG.pdf) |
 | 399 | Customer and Supplier Netting | RCTI | Christopher Clarke; Ghada Boulos | [399-Customer and Supplier Netting PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/399-Customer%20and%20Supplier%20Netting%20PG.pdf) |
