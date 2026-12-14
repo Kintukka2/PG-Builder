@@ -698,6 +698,17 @@
         "owner": "Daniel Moreira",
         "status": "Provisional",
         "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+      },
+      {
+        "code": "Q3402",
+        "title": "Delegate Purchase Requisition Approvals Before Leave",
+        "family": "340-349 Purchase Requisitions",
+        "area": "Procurement",
+        "source": "Delegating Approvals - SOP (V0.1, 11 December 2026), written and authorised by the Procurement BPO",
+        "allocated": "2026-12-14",
+        "owner": "Daniel Moreira",
+        "status": "Provisional",
+        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
       }
     ]
   },

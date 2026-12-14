@@ -54,6 +54,7 @@ Quick reference guides (QRGs) get a Q-code (D-128, D-129, [PG-Rules 11.5](../rul
 | Q-code | QRG | Allocated | Status |
 |---|---|---|---|
 | Q3401 | Add a Document Reference to a Purchase Order (Procurement, 340–349 Purchase Requisitions) | 2026-12-12 | Provisional |
+| Q3402 | Delegate Purchase Requisition Approvals Before Leave (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Provisional |
 
 ## Getting a code (D-112)
 
