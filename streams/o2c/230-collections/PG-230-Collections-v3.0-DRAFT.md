@@ -4,7 +4,7 @@
 >
 > This is a Markdown preview of the Word guide [`CLAUDE-230-Collections PG v3.4.docx`](CLAUDE-230-Collections%20PG%20v3.4.docx). It was assembled from the topic drafts named in its version history, under D-045 and D-046. **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
 >
-> Markers such as `[G230-05]` or `[Aged Balances VG-03]` show the open items that have a review comment in the Word file: one per open blocking item, at the place it matters most (D-067). The register lists every item, the non-blocking ones included, and where each applies. Guide-level items and the index of carried items are in the [validation register](230-Collections-v3.0-Validation.md). Notes marked **ACTION: REVIEW REQUIREMENT**, and <mark>highlighted</mark> phrases, are internal notes to the author (yellow in the Word file); they are removed before publication (D-060). The markers are not part of the guide text.
+> The guide is approved (14 December 2026) and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
 
 The fixed template content is not repeated here: cover, Contents, *About this guide* and *Additional Resources*.
 
@@ -139,7 +139,7 @@ Add these pages to your Favorites, and add these columns to the views you use fo
 | **Customer payment journal** | Located in the **Credit and collections** module. Identified in AR Collections training as a key page for AR Collections users. |
 | **Open customer invoices** | Located in the **Accounts receivable** module. Used to review open customer invoices. |
 
-**Recommended columns**: Customer account, Customer name, Transaction date, Due date, Description, Amount, Currency, Overdue balance and Email address. `[Personalized Views VG-01]`
+**Recommended columns**: Customer account, Customer name, Transaction date, Due date, Description, Amount, Currency, Overdue balance and Email address.
 
 ##### The Customer credit and collections workspace
 
@@ -280,7 +280,7 @@ This integration is critical to the Collections process, as it ensures:
 
 ##### Before contacting a customer
 
-**Check the balance first**: Investigate an overdue balance before you contact the customer. A low-value balance may represent fees or an overpayment rather than an unpaid invoice. `[Overdue Customers VG-09]`
+**Check the balance first**: Investigate an overdue balance before you contact the customer. A low-value balance may represent fees or an overpayment rather than an unpaid invoice.
 
 ##### The Aged balances page
 
@@ -563,7 +563,7 @@ Complete these steps to prepare the aged balances list:
 | 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
 | 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
 | 3. *Navigate* to the **Aged balances** page. | From the **Navigation Pane**, *select*:<br>• Credit and collections<br>• Collections<br>• Aged balances |
-| 4. *Click* **Insert columns**. `[Aged Balances VG-12]` | Right-click a column header and select **Insert columns...** to add the **Currency** column if the grid does not already show it. |
+| 4. *Click* **Insert columns**. | Right-click a column header and select **Insert columns...** to add the **Currency** column if the grid does not already show it. |
 | 5. *Select* the **Currency** column. | Select **Currency** in the list of columns. |
 | 6. *Confirm* the **Currency** column is displayed. | Check that each account now shows its currency. |
 | 7. *Open* the filter for the balance column. | Click the **Amount due balance** column header to open its filter. |
@@ -709,7 +709,7 @@ Complete these steps to review a customer's notes:
 | 3. *Open* the filter for the customer column. | Click the **Customer account** column header to open its filter. |
 | 4. *Enter* the customer account. | Enter or select the customer account number. |
 | 5. *Apply* the filter. | Apply the filter. Only notes for that customer are listed. |
-| 6. *Filter* by creator, date or note type. `[Notes and Activities VG-04]` | Optional. Filter the **Created by**, **Date** or note type column in the same way. Otherwise, go to step 7. |
+| 6. *Filter* by creator, date or note type. | Optional. Filter the **Created by**, **Date** or note type column in the same way. Otherwise, go to step 7. |
 | 7. *Review* the notes. | Read the **Notes**. **Created by** shows the user who entered a note, or **Admin** for an entry D365 created. |
 | 8. *Confirm* you have the customer's collection history. | Check that the list shows only the customer you selected and covers the period you need. |
 | *PROCESS COMPLETE* | Outcomes:<br>• You have reviewed the customer's collection notes. |
@@ -1022,7 +1022,7 @@ Complete these steps to download the statement as a PDF:
 |---|---|
 | *PROCESS START* | Pre-requisites:<br>• The statement is open on screen (see 6.1.1 Generate the Statement Preview).<br>Responsibility:<br>• Collections Officer |
 | 1. *Download* the statement as a PDF. | On the on-screen statement, click the **Download** icon to download it as a PDF file. |
-| 2. *Enter* a meaningful file name. `[Statement Preview VG-10 / VG-12]` | Name the file so the customer and the statement date can be identified. |
+| 2. *Enter* a meaningful file name. | Name the file so the customer and the statement date can be identified. |
 | 3. *Save* the PDF. | Save the PDF file. |
 | 4. *Confirm* the PDF shows the correct statement. | Open the PDF and check that it shows the statement you reviewed. |
 | *PROCESS COMPLETE* | Outcomes:<br>• The statement is saved as a PDF and has not been sent to the customer. |
@@ -1166,7 +1166,7 @@ Complete these steps to download the invoice as a PDF:
 |---|---|
 | *PROCESS START* | Pre-requisites:<br>• The invoice is open in print preview (see 7.1.1 Open the Invoice Preview).<br>Responsibility:<br>• Collections Officer |
 | 1. *Download* the invoice as a PDF. | In the print preview, click the **Download** icon to download the invoice as a PDF file. |
-| 2. *Enter* a meaningful file name. `[Customer Invoices VG-08 / VG-10]` | Name the file so the customer and the invoice can be identified. |
+| 2. *Enter* a meaningful file name. | Name the file so the customer and the invoice can be identified. |
 | 3. *Save* the PDF. | Save the PDF file. |
 | 4. *Confirm* the PDF shows the correct invoice. | Open the PDF and check that it shows the invoice you selected. |
 | *PROCESS COMPLETE* | Outcomes:<br>• The invoice is saved as a PDF with a file name that identifies the customer and invoice. |
@@ -1249,7 +1249,7 @@ Complete the steps below to Change Customer Status:
 | 17. *Open* the **Credit andcollectionsfasttab***.* | *Scroll* down and *expand* the **Credit and collections** fasttab. |
 | 18. *Enable* **Exclude from Credit Management.** | In the Credit and collections fasttab, *click* the **Exclude from credit management** checkbox. |
 | 19. *Click* **Save***.* | To apply the update to the customer account. |
-| 20. *OPTIONAL* `[G230-03]`<br>• *Exclude* **Transaction from Credit Management.** | If a specific invoice or transactions should not be included in automated collection activities or Direct Debit processing, navigate to the customer transaction page for the customer account being reviewed.<br>From the customer record, on the Main Toolbar, select **Customer > Transactions > Transactions**. |
+| 20. *OPTIONAL*<br>• *Exclude* **Transaction from Credit Management.** | If a specific invoice or transactions should not be included in automated collection activities or Direct Debit processing, navigate to the customer transaction page for the customer account being reviewed.<br>From the customer record, on the Main Toolbar, select **Customer > Transactions > Transactions**. |
 | 21. *Review* the **Customertransactions**. | *Locate* and *review* the **transaction requiring exclusionfromcollections processing**. Confirm the invoice number, outstanding balance and transactions are correct before continuing. |
 | 22. *Enable* **Exclude from Credit management.** | On the transaction line, *locate* the **Exclude from creditmanagement** column and *click* the **checkbox** for the required transaction.<br>This setting excludes the transaction from automated collections letters and automated credit management processing activities. |
 | *PROCESS COMPLETE* |  |

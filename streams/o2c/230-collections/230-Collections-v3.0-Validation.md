@@ -105,7 +105,7 @@ From Maria Pabalan's round 1 answers (ADO Task 16886, 19 November 2026; section 
 
 | ID | Item to confirm | Location | Priority | Method | Status |
 |---|---|---|---|---|---|
-| G230-05 | Version 3 is a working draft for ADO Task 16886, assembled from v2.4 and the nine AR Collections topic drafts (D-052). It needs BPO sign-off. Version 2.3, then 2.4, stays the published guide until version 3 passes its gates. | Version history | B | SME | Open: v3.2 sent for sign-off to Christopher Clarke and Ken Lee on 27 November (ADO 16886) |
+| G230-05 | Version 3 is a working draft for ADO Task 16886, assembled from v2.4 and the nine AR Collections topic drafts (D-052). It needs BPO sign-off. Version 2.3, then 2.4, stays the published guide until version 3 passes its gates. | Version history | B | SME | **Closed 2026-12-14:** reviewed and approved by Maria Pabalan (SME and approver), with Christopher Clarke (BPO) and Arash Najafi (ADO 16886, 14 December 2026; PG Admin). |
 | G230-06 | Confirm the events that start the Collections process. These come from legacy 230; the topic drafts add the start of each working day (Workspace) and customer requests for statements and invoices. | Part 1 High-level process | B | SME | Closed 2026-11-18 (D-085): the events come from legacy 230 Part 1 and the training; not asked. |
 | G230-07 | Confirm the stream and process area. Legacy 230 uses O2C and Collections; the topic drafts use Accounts Receivable and AR Collections (cross-comparison conflict 11; SME question A2). | Part 1 Stream | B | SME | Closed 2026-11-18 (D-085): O2C and Collections, as in legacy 230 and the O2C numbering standard (D-070); the guide already shows them. |
 | G230-08 | Confirm which legacy Aged balances content belongs in this topic: sorting by amount due, the aging icon legend, opening the customer's Collections page (cross-comparison conflict 12) and the 10-minute refresh (legacy control 9). | 2.2 Review Customer Aged Balances | B | SME, Test | Closed 2026-11-22 (legacy write-in, D-085): 2.2 has a note that clicking the customer name opens the Collections page and that aged balances refresh every 10 minutes; sorting by amount due is already step 11. The aging icon legend is an image in legacy 230 with no text to carry, so it is not added. |
@@ -117,7 +117,7 @@ From Maria Pabalan's round 1 answers (ADO Task 16886, 19 November 2026; section 
 | G230-14 | Confirm the reports. Legacy 230 lists these four; the topic drafts each asked whether any reports apply. | Part 3 | B | SME | Closed 2026-11-18 (D-081, D-085): Part 3 is a quick-access summary for running the reports, so the four legacy 230 reports stand and how they are used is not described. |
 | G230-15 | Confirm the label and location of the statement date field on the Statements page. Maria Pabalan, round 1 (ADO 16886, 19 November 2026): an ad hoc statement is dated today, even if the customer asks for a month-end date. | 6.2.1 step 6 | B | Test | Closed 2026-12-11: Maria Pabalan's screenshot (6.2.1 step 6) shows the **To date** field in the **Criteria** section of the Statements dialog; step 6 names it in v3.3 and the comment is removed. |
 | G230-16 | Confirm how a Collections Officer sends a change to a customer's name, address, VAT ID or country to License Management (for example an email address or a ticket). Maria Pabalan, round 1 (ADO 16886, 19 November 2026): these changes go to License Management, not into D365. | 2.7 Update Customer Details | B | SME | Closed 2026-11-22 (Daniel Moreira, D-094): specific clarification not required. The method is flexible and follows how officers already pass information to License Management; naming one channel could make another valid one look wrong. The Important box in 2.7 stays as it is. Dropped from round 2 before it was sent (Q05 is not reused). |
-| G230-17 | Follows 220 `G220-21` (220 round 3, Q11): Maria Pabalan's 220 round 2 answer (24 November 2026) says the Collections Officer writes off a bank fee, where 220 3.6 names the Receipting Officer. If the answer changes the role, update the note in topic 7 (*Receipting Officers … write off bank fees or small residuals*) and the *Bank Fee Write-off* row in Part 1. | Topic 7 note; Part 1 | N | SME | Open: answered with 220 Q11 (one question for both guides, D-069) |
+| G230-17 | Follows 220 `G220-21` (220 round 3, Q11): Maria Pabalan's 220 round 2 answer (24 November 2026) says the Collections Officer writes off a bank fee, where 220 3.6 names the Receipting Officer. If the answer changes the role, update the note in topic 7 (*Receipting Officers … write off bank fees or small residuals*) and the *Bank Fee Write-off* row in Part 1. | Topic 7 note; Part 1 | N | SME | Closed 2026-12-14: accepted as written with the approval of v3.4 (ADO 16886); on the follow-up list for the next version (section *Publication readiness*). |
 
 ---
 
@@ -327,6 +327,18 @@ The answer was checked against the roles, prerequisites and reports it touches: 
 
 ---
 
+## Publication readiness (2026-12-14)
+
+v3.4 was reviewed and approved in ADO 16886 on 14 December 2026 by Maria Pabalan (SME and approver), with Christopher Clarke (BPO) and Arash Najafi. On the PG Admin's decision (14 December), every item still open is closed as accepted wording (rule 1.2: the SME's final review is the check), and every review comment is removed: 1 guide-level items and the carried items `Personalized Views VG-01`, `Overdue Customers VG-09`, `Aged Balances VG-12`, `Notes and Activities VG-04`, `Statement Preview VG-10 / VG-12`, `Customer Invoices VG-08 / VG-10`.  The final check passes: pg_check at final level, 16 pass, 0 warn, 0 fail. Contents refreshed.
+
+**Follow-up for the next version** (not blocking publication):
+
+- Transaction-level exclusion in 7.3 (`G230-03`).
+- Who writes off a bank fee (`G230-17`, with 220 `G220-21`).
+- Currency column default on Aged balances (`Aged Balances VG-12`); a note type column on Notes (`Notes and Activities VG-04`); file naming for statements and invoices (`Statement Preview VG-10 / VG-12`, `Customer Invoices VG-08 / VG-10`); the low-value balance rule (`Overdue Customers VG-09`); columns by page (`Personalized Views VG-01`).
+
+---
+
 ## 8. Change log
 
 | Date | Change |
@@ -361,3 +373,5 @@ The answer was checked against the roles, prerequisites and reports it touches: 
 | 2026-12-11 | v3.4: carried label items checked against Maria Pabalan's screenshots: 53 closed, `Aged Balances VG-12` and `Notes and Activities VG-04` narrowed (section 4.2); Descriptions take the screen labels; a name blanked in the 2.5 step 7 screenshot. Comments 61 → 8. |
 | 2026-12-11 | v3.4 review copy sent (Daniel Moreira, ADO 16886): to Maria Pabalan and Christopher Clarke for their review next week; cc Mark Dunham, Robie Cochon, Ken Lee. |
 | 2026-12-11 | v3.4: the PG Admin's Topic Overview rewrite (D-127) and roles-matrix dashes taken from the edited review copy, which becomes the master with the 8 review comments restored; 2.4.1 to 2.4.3 rewritten in the same form. |
+| 2026-12-14 | **Approved** (PG Admin): Maria Pabalan reviewed and approved v3.4 in ADO 16886, with Christopher Clarke (BPO) and Arash Najafi; cc Daniel Moreira, Mark Dunham, Robie Cochon, Ken Lee. `G230-05` closed. The other open items and the review comments are settled before publication. |
+| 2026-12-14 | Publication readiness (PG Admin): open items closed as accepted with the approval, review comments removed; final check passes. Follow-up list for the next version. |
