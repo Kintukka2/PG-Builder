@@ -5,7 +5,7 @@
 | Guide (editable source) | [`CLAUDE-360-Purchase Order Amendments and Maintenance PG v0.1.docx`](CLAUDE-360-Purchase%20Order%20Amendments%20and%20Maintenance%20PG%20v0.1.docx) |
 | Markdown preview | [`PG-360-Purchase-Order-Amendments-and-Maintenance-DRAFT.md`](PG-360-Purchase-Order-Amendments-and-Maintenance-DRAFT.md) |
 | Ticket | ADO [17891](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17891) *PG Creation - 360 - Purchase Order Amendments and Maintenance*. Related: ADO 13575 *PR/PA - PO Amendment Workflow*, blocked by user story 13560 (L1 approval for OH cost centres). |
-| Status | **Working draft v0.1** (14 December 2026). Round 1 (7 questions) **Ready**, not sent. |
+| Status | **Working draft v0.1** (14 December 2026). Round 1 (7 questions) **sent** to the SME in ADO 17891 on 14 December 2026; waiting for answers. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
 | Code | 360 (confirmed by the PG Admin on 14 December 2026; 360–369 Purchase Orders; D-112) |
 | Template | Master template release 2.4, PG Rules 1.13 |
@@ -67,7 +67,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 
 Each round is kept on the [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf), opened from the card's questions link (8.1). This section lists each round's questions and the route of every open item not asked (8.6).
 
-### Round 1 (drafted 14 December 2026; Ready, not sent) — to Nicholas Barnes, ADO 17891
+### Round 1 (drafted 14 December 2026; sent 14 December 2026) — to Nicholas Barnes, ADO 17891
 
 | Q | Item | Question |
 |---|---|---|
