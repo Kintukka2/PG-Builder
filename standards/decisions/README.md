@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-131; D-057 never used. The next ID is **D-132**. |
+| IDs | D-001 to D-132; D-057 never used. The next ID is **D-133**. |
 | PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -156,6 +156,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-129 | 2026-12-12 | QRG codes are Q and four digits: the family's first two digits, then a running number within the family (Q3401). The code never encodes a related PG; the QRG list in the numbering register allocates them, and the PG Admin confirms them | Rule | Quick reference guides; codes | PG-Rules 11.5 v1.11; numbering register 2.6 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-130 | 2026-12-12 | The support route is called *Raise a D365 support ticket*, the title of the form's link, in PGs and QRGs alike; it replaces *D365 issue form* | Rule | What a guide never says | PG-Rules 4.2 v1.11; master template and authoring guide release 2.4 (PG-Rules 2.2 v1.12); `tools/pg_check.py` accepts both, for guides built before 2.4 | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-131 | 2026-12-12 | PG Generator plugin updates are parked until the PG Builder and the QRG builder are stable and through the early-access pilot; agreed with Ken Lee | Record | — | The published plugin stays as it is; `generator/` keeps its source | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-132 | 2026-12-14 | Headings keep the master template's spacing: an empty paragraph before each Heading 4 and Heading 5 that does not start a page or sit under the Off-system box; `tools/pg_check.py` checks it | Rule | The master template; Before a guide is sent | PG-Rules 2.2 and rule 10 (v1.14); a WARN at draft level, a FAIL at final | [Procurement](../../streams/procurement/Decisions.md#3-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 

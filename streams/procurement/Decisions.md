@@ -49,4 +49,6 @@ This file records the stream's context and the decisions made while building its
 
 ## 3. Decisions log
 
-No stream-level decisions yet.
+| ID | Date | Decision | Source | Status |
+|---|---|---|---|---|
+| D-132 | 2026-12-14 | **Headings keep the master template's spacing, and `tools/pg_check.py` checks it.** The PG Admin found headings sitting tight against the text above them in 360 v0.1, as in other guides ("this keeps happening"). The master template has an empty paragraph before each Heading 4 and Heading 5; the 340 and 360 builders left it out. Each Heading 4 and Heading 5 now needs that empty paragraph unless it starts a page (Page break before) or sits directly under the Off-system box, as the template's off-system topic has it. `pg_check.py` reports a missing one as WARN at draft level and FAIL at final level. PG-Rules 2.2 and rule 10, v1.14. On 14 December 2026, 18 other stored guides had at least one such heading; each is fixed at its next change. | PG Admin ("add the heading spacing check to pg_check") | Rule |
