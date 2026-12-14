@@ -1,0 +1,10 @@
+[
+ [
+  "[Live in Production to be confirmed: item Q3404-01]",
+  "Q3404-01 — Confirm the reassign capability is live in Production: the SOP says it was deployed to UAT for testing on 23/11/2026. The QRG assumes Reassign is available to P2P Shared Services and Procurement Operations in Production. PG owner to confirm, then remove this note; no SME round (approved source, PG-Rules 11.6). The same question is open for 340 as G340-07 (round 1, Q04)."
+ ],
+ [
+  "[Result not yet seen in a recording: item Q3404-02]",
+  "Q3404-02 — Confirm the result of a reassignment. The SOP's step 8 says the recording ends before this step, so steps 1 and 2 of section 03 (refresh Workflow history; Work items shows the new approver and Tracking details shows the reassignment) have not been seen on screen. PG owner to confirm with a screen check the first time a work item is reassigned, then remove this note. The same point is in 340's G340-07 (round 1, Q04)."
+ ]
+]
