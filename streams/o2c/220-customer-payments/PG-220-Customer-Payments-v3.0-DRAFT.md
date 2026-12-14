@@ -2,9 +2,9 @@
 
 > **WORKING DRAFT. Not validated or approved.**
 >
-> This is a Markdown preview of the Word guide [`CLAUDE-220-Customer Payments PG v3.4.docx`](CLAUDE-220-Customer%20Payments%20PG%20v3.4.docx). It consolidates version 2.1 and 221 Customer Payment Corrections v0.1 (D-055). **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
+> This is a Markdown preview of the Word guide [`CLAUDE-220-Customer Payments PG v1.0.docx`](CLAUDE-220-Customer%20Payments%20PG%20v1.0.docx). It consolidates version 2.1 and 221 Customer Payment Corrections v0.1 (D-055). **The Word file is the editable source.** From v3.3 the Word file carries Maria Pabalan's step screenshots (December 2026) in each step's Description; this preview shows the text only.
 >
-> The guide is approved (14 December 2026) and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
+> The guide is approved (14 December 2026) and released as v1.0 and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
 
 The fixed template content is not repeated here: cover, Contents, *About this guide* and *Additional Resources*.
 
@@ -12,14 +12,7 @@ The fixed template content is not repeated here: cover, Contents, *About this gu
 
 | ID | Date | Author/s | BPO | Description of change |
 |---|---|---|---|---|
-| 1.0 | February 2025 | Michael Thurlow |   | First Version (NZ) |
-| 2.0 | November 2025 | Daniel Moreira |   | Version Update (Global) |
-| 2.1 | January 2026 | Suzanne Starr |   | Content Update (Formatting) |
-| 3.0 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | Template rebuild; 221 merged (draft) |
-| 3.1 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME round 1 answers (draft) |
-| 3.2 | November 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME round 2 answers (draft) |
-| 3.3 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | SME screenshots (draft) |
-| 3.4 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | Master template 2.2 (draft) |
+| 1.0 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | Approved by SME and BPO |
 
 ---
 

@@ -2,9 +2,9 @@
 
 > **WORKING DRAFT. Not validated or approved.**
 >
-> This is a Markdown preview of the Word guide [`CLAUDE-260-O2C Getting Started PG v0.4.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v0.4.docx). Since v0.3 the master is the PG owner's 27 November 2026 copy (Daniel Moreira), with the rule items put back (topic numbers in links, Responsibility in each PROCESS START, Part 3) and Maria Pabalan's step screenshots (December 2026) in each step's Description. **The Word file is the editable source**; this preview shows the text only.
+> This is a Markdown preview of the Word guide [`CLAUDE-260-O2C Getting Started PG v1.0.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v1.0.docx). Since v0.3 the master is the PG owner's 27 November 2026 copy (Daniel Moreira), with the rule items put back (topic numbers in links, Responsibility in each PROCESS START, Part 3) and Maria Pabalan's step screenshots (December 2026) in each step's Description. **The Word file is the editable source**; this preview shows the text only.
 >
-> The guide is approved (14 December 2026) and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
+> The guide is approved (14 December 2026) and released as v1.0 and has no open items, notes to the author or review comments; the register's *Publication readiness* section lists the follow-up for the next version.
 
 The fixed template content is not repeated here: cover, Contents, *About this guide* and *Additional Resources*.
 
@@ -12,9 +12,7 @@ The fixed template content is not repeated here: cover, Contents, *About this gu
 
 | **ID** | **Date** | **Author/s** | **BPO** | **Description of change** |
 |---|---|---|---|---|
-| 0.2 | November 2026 | Maria Pabalan;Daniel Moreira | Christopher Clarke | Updated following Maria Pabalan’s review comments. Pending final approval. |
-| 0.3 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | PG owner revision; SME screenshots (draft) |
-| 0.4 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | Master template 2.2 (draft) |
+| 1.0 | December 2026 | Maria Pabalan; Daniel Moreira | Christopher Clarke | Approved by SME and BPO |
 
 ## Part 1: What do I need to know? (O2C Getting Started)
 

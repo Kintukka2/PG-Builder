@@ -2,9 +2,9 @@
 
 | Field | Value |
 |---|---|
-| Guide (editable source) | [`CLAUDE-260-O2C Getting Started PG v0.4.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v0.4.docx) |
+| Guide (editable source) | [`CLAUDE-260-O2C Getting Started PG v1.0.docx`](CLAUDE-260-O2C%20Getting%20Started%20PG%20v1.0.docx) |
 | Markdown preview | [`PG-260-O2C-Getting-Started-DRAFT.md`](PG-260-O2C-Getting-Started-DRAFT.md) |
-| Status | Working draft v0.4 (11 December 2026): v0.3 on master template 2.2. The master is now the PG owner's 27 November 2026 copy of v0.2 (Daniel Moreira), which came back inside Maria Pabalan's screenshot zip; it replaces the 12 November copy (PG owner, 11 December; section 6.2). The repository copy puts back what the PG Rules need: the ten topic bookmarks its links point to (again missing), topic numbers in link text (3.4), Responsibility in each PROCESS START (3.1), the Part 3 stub (2.4), the support route (4.2), a v0.3 draft row in place of *1.0 First published version*, and one review comment per open item (6.3). Maria Pabalan's 56 step screenshots are in each step's Description. Maria Pabalan and Christopher Clarke (BPO) review it together on 14 December. Code 260 is assigned (D-070); the BPO is Christopher Clarke. The PDF beside the Word file is out of date (D-064). |
+| Status | **v1.0** (14 December 2026): v0.4 as approved by Maria Pabalan (SME and approver) with Christopher Clarke (BPO) in ADO 16994, released as v1.0 by the PG Admin; version history cleared to the single v1.0 row. Ready to publish. Code 260 is assigned (D-070). The PDF beside the Word file is out of date (D-064). |
 | Last updated | 2026-12-11 |
 | Items | 9 guide-level items (`G260`): 5 open (all blocking: `G260-01`, `G260-03`, `G260-04`, `G260-05`, `G260-09`), 4 closed. **10 Word review comments** (D-067): 5 guide-level and 5 carried from the topic drafts (section 4); 26 carried items closed by Maria Pabalan's screenshots on 11 December (section 6.2). |
 
@@ -190,6 +190,8 @@ Maria Pabalan sent 56 step screenshots for the guide, with the PG owner's 27 Nov
 
 ## Publication readiness (2026-12-14)
 
+Released as **v1.0** (PG Admin, 14 December): `CLAUDE-260-O2C Getting Started PG v1.0.docx`, version history cleared to the v1.0 row.
+
 v0.4 was reviewed and approved in ADO 16994 on 14 December 2026 by Maria Pabalan (SME and approver), with Christopher Clarke (BPO) and Arash Najafi. On the PG Admin's decision (14 December), every item still open is closed as accepted wording (rule 1.2: the SME's final review is the check), and every review comment is removed: 4 guide-level items and the carried items `Legal Entities VG-07`, `Favorites VG-09 / VG-28`, `Personalized Views VG-18 / VG-19`, `Export to Excel VG-06`, `Export to Excel VG-08`. PG Admin's decisions (14 December): 4.5 step 5 ends *…then click **Manage my views** to make high-level changes to your saved views.* (`G260-09` closed), and the control is named **Favourites**, as the screen shows it, in the 14 places the guide gives it as a UI label; guide text keeps US English (2.2; `Favorites VG-09 / VG-28` closed). Round 1 (`r-260-1`) closes without being sent. The final check passes: pg_check at final level, 16 pass, 0 warn, 0 fail. Contents refreshed.
 
 **Follow-up for the next version** (not blocking publication):
@@ -221,3 +223,4 @@ v0.4 was reviewed and approved in ADO 16994 on 14 December 2026 by Maria Pabalan
 | 2026-12-11 | v0.4 review copy sent (Daniel Moreira, ADO 16994): to Maria Pabalan and Christopher Clarke for their review next week; cc Mark Dunham, Robie Cochon, Ken Lee. |
 | 2026-12-14 | **Approved** (PG Admin): Maria Pabalan reviewed and approved v0.4 in ADO 16994, with Christopher Clarke (BPO) and Arash Najafi; cc Daniel Moreira, Mark Dunham, Robie Cochon, Ken Lee. `G260-01` closed. The other open items and the review comments are settled before publication. |
 | 2026-12-14 | Publication readiness (PG Admin): open items closed as accepted with the approval, review comments removed; final check passes. Follow-up list for the next version. |
+| 2026-12-14 | **v1.0** (PG Admin): approved v0.4 released as v1.0; file renamed `CLAUDE-…PG v1.0.docx` with every link updated; version history cleared to the single v1.0 row. pg_check at final level: 16 pass, 0 fail; Contents refreshed. |
