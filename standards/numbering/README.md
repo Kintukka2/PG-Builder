@@ -57,6 +57,14 @@ Quick reference guides (QRGs) get a Q-code (D-128, D-129, [PG-Rules 11.5](../rul
 | Q2201 | Clear Open Payment Journals and Unallocated Payments Before Collection Letters (O2C, 220–229 Customer Payments) | 2026-12-14 | Assigned (2026-12-14) |
 | Q2202 | Improve Settlement Rules to Automate Receipts (O2C, 220–229 Customer Payments) | 2026-12-14 | Assigned (2026-12-14) |
 | Q3402 | Delegate Purchase Requisition Approvals Before Leave (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Provisional |
+| Q3403 | Create and Submit a Purchase Requisition (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Provisional |
+| Q3404 | Reassign a PR Approval (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Provisional |
+| Q3405 | Recall a PR in Review for Another User (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Provisional |
+| Q3406 | Stop D365 Emailing a PO to the Vendor (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Provisional |
+| Q3601 | Amend Invoice Matching on a PO (Procurement, 360–369 Purchase Orders) | 2026-12-14 | Provisional |
+| Q3602 | Amend the Currency on a PO (Procurement, 360–369 Purchase Orders) | 2026-12-14 | Provisional |
+| Q3603 | Close Out Remaining Value on an RLPO (Procurement, 360–369 Purchase Orders) | 2026-12-14 | Provisional |
+| Q3101 | Set PO-Exempt Vendors to Cost Invoice in the OCR Tool (P2P, 310–319 Vendor Invoices) | 2026-12-14 | Provisional |
 
 ## Getting a code (D-112)
 

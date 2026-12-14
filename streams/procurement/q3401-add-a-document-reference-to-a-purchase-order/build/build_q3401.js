@@ -2,7 +2,6 @@
 //
 //   node streams/procurement/q3401-add-a-document-reference-to-a-purchase-order/build/build_q3401.js
 //   python3 templates/QRG/build/fix.py "<the CLAUDE- file>"
-//   then add the review comment for each open item (docx skill comment.py), anchored to its ACTION note.
 //
 // The content comes from sources/Adding_additional_information_to_a_PO_-_SOP.docx (approved by the Procurement BPO).
 const fs = require('fs');
@@ -28,7 +27,7 @@ const spec = {
   sidebar: {
     who: ['Anyone who creates or changes requisition lines, and Procurement Operations reviewers.'],
     when: ['The supplier-facing PO must show a quote, contract, SOW or T&Cs reference.'],
-    where: ['Purchase requisition › Line details › Address'],
+    where: ['Procurement and sourcing › Purchase requisitions › Purchase requisitions prepared by me; then Line details › Address'],
     help: () => [
       new TextRun('PO already created and the reference is missing or wrong? Contact Procurement Operations: they decide whether to amend and reissue it. Something missing in D365? '),
       link('Raise a D365 support ticket', FORM, 'QRGSidebarLink'), new TextRun('.'),
@@ -43,7 +42,8 @@ const spec = {
       ' reference on each purchase requisition line. When every line holds the same value, D365 copies it to the purchase order (PO) header and prints it on the PO PDF the supplier receives.']),
     heading('01', 'Enter the reference on every line'),
     stepTable(w1, [
-      { text: ['v:Open', ' the purchase requisition. ', 'a:[Navigation path not in the source: item Q3401-01]'] },
+      { text: ['v:Check', ' the ', 'b:Entity', '.'] },
+      { text: ['v:Click', ' ', 'b:Modules', ' › ', 'b:Procurement and sourcing', ' › ', 'b:Purchase requisitions', ' › ', 'b:Purchase requisitions prepared by me', ', and ', 'v:open', ' the purchase requisition.'] },
       { text: ['In ', 'b:Purchase requisition lines', ', ', 'v:select', ' the first line that needs the reference.'] },
       { text: ['In ', 'b:Line details', ', ', 'v:click', ' the ', 'b:Address', ' tab.'] },
       { text: ['v:Enter', ' the reference in ', 'b:Attention information', ', 250 characters at most.'], extra: (w) => [
@@ -52,7 +52,7 @@ const spec = {
         figure('fig1-pr-line-address.png', 400, 136, 'Line details with the Address tab and the Attention information field highlighted'),
         P('QRGCaption', ['Line details: the ', 'b:Address', ' tab and the ', 'b:Attention information', ' field.']),
       ] },
-      { text: ['v:Repeat', ' steps 2 to 4 for each remaining line, entering ', 'b:exactly the same value', '.'], extra: (w) => [
+      { text: ['v:Repeat', ' steps 3 to 5 for each remaining line, entering ', 'b:exactly the same value', '.'], extra: (w) => [
         ...box(w, ['k:Note', '  Lines that need different references cannot share one PO header value with this method.']),
       ] },
       { text: ['v:Check', ' every line: the reference is there, correct, 250 characters or fewer, and the same on each line.'] },

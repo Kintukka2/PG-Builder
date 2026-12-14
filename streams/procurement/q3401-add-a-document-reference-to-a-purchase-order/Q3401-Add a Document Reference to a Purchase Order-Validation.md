@@ -7,10 +7,10 @@
 | Ticket | ADO [17888](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17888) |
 | Status | **Working draft v0.1** (13 December 2026). Approved-source path (PG-Rules 11.6): no SME rounds; next is the PG owner's `/final-check`. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
-| Code | Q3401 (Provisional, 340–349 Purchase Requisitions; D-129) |
+| Code | Q3401 (Assigned 2026-12-14, 340–349 Purchase Requisitions; D-129) |
 | Template | QRG master template release 1.1, portrait |
-| Items | 1 open (Q3401-01), non-blocking for review, blocking for publication. |
-| Last updated | 2026-12-13 |
+| Items | None open. Q3401-01 closed 2026-12-14. |
+| Last updated | 2026-12-14 |
 
 This file is the QRG's question log (PG-Rules 6.1). Item IDs are stable and never reused. Each open item that still needs an answer has one Word review comment at the place it matters most, starting with its ID (6.3).
 
@@ -22,6 +22,7 @@ This file is the QRG's question log (PG-Rules 6.1). Item IDs are stable and neve
 |---|---|
 | [`sources/Adding_additional_information_to_a_PO_-_SOP.docx`](sources/Adding_additional_information_to_a_PO_-_SOP.docx), V0.1, written and approved by Wayne Louys (Procurement BPO) and in use in Procurement | Purpose, who it applies to, the seven process steps, the recommended format, the 250-character limit, the critical control (identical values on every line), the downstream result on the PO header and PO PDF, the exceptions and notes, and the final validation checklist. Its three screenshots, cropped. |
 | [340 Procurement (Purchase Requisitions)](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/340-Procurement%20(Purchase%20Requisitions)%20PG.pdf) | Related guide, linked under Links. It does not cover Attention information, so the QRG duplicates no task (2.1). |
+| [`sources/navigation-path-screenshot.png`](sources/navigation-path-screenshot.png), from the PG owner, 2026-12-14 | Screen evidence (1.3) for the navigation path in section 01, steps 1 and 2: Modules › Procurement and sourcing › Purchase requisitions › Purchase requisitions prepared by me. Closes Q3401-01. |
 
 ## 2. Drafting decisions
 
@@ -45,7 +46,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 
 | ID | Item to confirm | Location | Priority | Route | Status |
 |---|---|---|---|---|---|
-| Q3401-01 | Navigation path to the purchase requisition. The SOP says only *Open the relevant PR*. | Section 01 > step 1 | B | PG owner: from a screen check or 340 Procurement (Purchase Requisitions); or Nicholas Barnes if needed. No SME round (11.6). | Open |
+| Q3401-01 | Navigation path to the purchase requisition. The SOP says only *Open the relevant PR*. | Section 01 > steps 1 and 2 | B | PG owner, with a screenshot of the navigation menu (2026-12-14): *Check* the **Entity**, then **Modules** › **Procurement and sourcing** › **Purchase requisitions** › **Purchase requisitions prepared by me** (3.1). ACTION note and review comment removed; Where updated. | Closed 2026-12-14 |
 
 ---
 
@@ -62,3 +63,4 @@ Release 1.x of the QRG template has no version history table, so versions are re
 | Version | Date | Author/s | What changed |
 |---|---|---|---|
 | 0.1 | 2026-12-13 | Daniel Moreira | First draft, from the approved SOP. |
+| 0.1 | 2026-12-14 | Daniel Moreira | Navigation path added to section 01 (Q3401-01 closed). Version kept: no review round has gone out (5.5). |
