@@ -67,10 +67,12 @@ def action_note(t, comment=None): return p(t, 'ACTIONREVIEWREQUIREMENT', comment
 def tableinfo(t): return p(t, 'Tableinfo')
 def blank(): return '<w:p/>'
 
+SPACE = '<w:p><w:pPr><w:pStyle w:val="PGBodyText"/></w:pPr></w:p>'   # the template's empty paragraph before a Heading 4 or 5
+
 def h5(text, anchor=None):
-    if not anchor: return p(text, 'Heading5')
+    if not anchor: return SPACE + p(text, 'Heading5')
     s, e = D.bmk(anchor); D.anchors[anchor] = text
-    return f'<w:p><w:pPr><w:pStyle w:val="Heading5"/></w:pPr>{s}<w:r><w:t xml:space="preserve">{esc(text)}</w:t></w:r>{e}</w:p>'
+    return SPACE + f'<w:p><w:pPr><w:pStyle w:val="Heading5"/></w:pPr>{s}<w:r><w:t xml:space="preserve">{esc(text)}</w:t></w:r>{e}</w:p>'
 
 def part(title, anchor):
     s, e = D.bmk(anchor); t1, t2 = D.bmk('_Toc360' + anchor)
@@ -82,7 +84,7 @@ def h4plain(title, anchor, pagebreak=True):
     s, e = D.bmk(anchor); t1, t2 = D.bmk('_Toc360' + anchor)
     D.toc.append((4, '_Toc360' + anchor, title)); D.anchors[anchor] = title
     pb = '<w:pageBreakBefore/>' if pagebreak else ''
-    return f'<w:p><w:pPr><w:pStyle w:val="Heading4"/>{pb}</w:pPr>{t1}{s}<w:r><w:t xml:space="preserve">{esc(title)}</w:t></w:r>{e}{t2}</w:p>'
+    return ('' if pagebreak else SPACE) + f'<w:p><w:pPr><w:pStyle w:val="Heading4"/>{pb}</w:pPr>{t1}{s}<w:r><w:t xml:space="preserve">{esc(title)}</w:t></w:r>{e}{t2}</w:p>'
 
 def topic(level, title, anchor, pagebreak=True):
     """Part 2 headings, numbered automatically (numId 71 of the template): level 3 topic, 4 subtopic, 'f' further subdivision.
