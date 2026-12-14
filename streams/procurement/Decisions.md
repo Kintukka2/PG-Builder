@@ -3,8 +3,8 @@
 | Field | Value |
 |---|---|
 | Topic | D365 Procurement: purchase requisitions, purchase agreements and purchase orders |
-| Last updated | 2026-12-09 |
-| Current focus | **Uplift of the published guides**, one at a time, with the Procurement Operations SOPs as new sources. |
+| Last updated | 2026-12-14 |
+| Current focus | **340 Procurement (Purchase Requisitions) v3.5** (ADO 17890): the published 340 rebuilt on template 2.4 with **361 RLPO folded in**, and the Procurement Operations SOPs added; round 1 (10 questions) drafted for the SME. Next: a PO amendments and maintenance guide in the 360 family. |
 
 This file records the stream's context and the decisions made while building its guides. Decision IDs come from the [decision log](../../standards/decisions/README.md). A guide's own drafting choices are in the *Drafting decisions* section of its validation register.
 
@@ -14,9 +14,9 @@ This file records the stream's context and the decisions made while building its
 
 | Guide | Status | Word file |
 |---|---|---|
-| 340 Procurement (Purchase Requisitions) | Published on the Training Hub. Working copy stored 9 December 2026; uplift not started. | [v3.5](340-procurement-purchase-requisitions/CLAUDE-340-Procurement%20%28Purchase%20Requisitions%29%20PG%20v3.5.docx) |
+| 340 Procurement (Purchase Requisitions) | **v3.5 working draft** (14 December 2026, ADO 17890): rebuilt on template 2.4 with 361 folded in; 12 items, round 1 drafted ([register](340-procurement-purchase-requisitions/340-Procurement-Purchase-Requisitions-Validation.md)). Published v2.4 stays live until v3.5 is signed off. | [v3.5](340-procurement-purchase-requisitions/CLAUDE-340-Procurement%20%28Purchase%20Requisitions%29%20PG%20v3.5.docx) |
 | 350 Procurement (Purchase Agreements) | Published on the Training Hub. Working copy stored 9 December 2026; uplift not started. | [v1.0](350-procurement-purchase-agreements/CLAUDE-350-Procurement%20%28Purchase%20Agreements%29%20PG%20v1.0.docx) |
-| 361 RLPO (Reverse-Logic POs) | Published on the Training Hub. Working copy stored 9 December 2026; uplift not started. | [v1.0](361-rlpo-reverse-logic-pos/CLAUDE-361-RLPO%20%28Reverse-Logic%20POs%29%20PG%20v1.0.docx) |
+| 361 RLPO (Reverse-Logic POs) | Published on the Training Hub. **Folded into 340 v3.5** (ADO 17890); retired when 340 v3.5 is published, with 340 as its successor. Not updated on its own. | [v1.0](361-rlpo-reverse-logic-pos/CLAUDE-361-RLPO%20%28Reverse-Logic%20POs%29%20PG%20v1.0.docx) |
 
 ## 2. Context
 
@@ -37,6 +37,10 @@ This file records the stream's context and the decisions made while building its
   | Configuring PO-exempt vendors to Cost invoice in the OCR tool | P2P [310 `sources/`](../p2p/310-vendor-invoices/sources/) | Not covered, and contradicted by 310 ("Cost Invoice – not in scope"; "No PO, No Pay"). |
   | Delegating approvals | General, [Getting Started `sources/procurement-sops/`](../general/d365-fo-getting-started/sources/procurement-sops/) | Covered by D365 F&O Getting Started 11.3; may inform its open company-rules item (Q06). |
 
+- **13 December 2026. 361 is folded into 340** (PG Admin, after the SME agreed in Teams to the review's proposal). Raising a reverse-logic PR is a variant of raising a PR, on the same page and by the same role, so it belongs in one guide (PG-Rules 2.1): 361's key concepts go into 340 Part 1, its Blanket PR procedure becomes 340 2.4 and its receipting 340 6.2. 361 stays live until 340 v3.5 is published; then its Training Hub PDF is removed, its card moves to Withdrawn and its code is recorded as withdrawn in the numbering register, with 340 as successor. Its retirement is on the 340 ticket, ADO 17890.
+- **13 December 2026. The 340 version history restarts at v3.5** (PG Admin): the gap between the stored v3.5 and the published v2.4 came from internal and external updates, and versions stay aligned from now on.
+- **13 December 2026. Order of work:** 340 first (with 361), then a **PO amendments and maintenance guide** in the 360 family for the currency, invoice-matching and close-out SOPs, taking 340 5.1 and 350 5.1 (the same task in two guides) and the blocked *PR/PA - PO Amendment Workflow* card (ADO 13575); then 350's update to link to it. 310 waits for the P2P BPO on PO-exempt vendors.
+- **14 December 2026. 340 v3.5 drafted** with a builder kept in [`340-procurement-purchase-requisitions/build/`](340-procurement-purchase-requisitions/build/README.md). The SME's questions are rewritten with the exact place in v3.5 and in his SOP, as he asked (round 1, 10 questions, in the [register](340-procurement-purchase-requisitions/340-Procurement-Purchase-Requisitions-Validation.md#4-question-rounds)). The proposed question on Activity 999999 is closed by his SOP.
 - **The board's blocked card *PR/PA - PO Amendment Workflow* (ADO 13575)** is an existing update to the PO amendment content, blocked by user story 13560 (L1 approval for OH cost centres). It is taken into account when the home of the PO amendment content is decided.
 
 ## 3. Decisions log
