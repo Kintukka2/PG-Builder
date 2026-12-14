@@ -7,7 +7,7 @@
 | Ticket | ADO ticket to be linked: the PG Admin waived 7.1 for this batch on 2026-12-14, so drafting started before the ticket. |
 | Status | **Working draft v0.1** (14 December 2026). Approved-source path (PG-Rules 11.6): the SOP is approved by the Procurement BPO and in use in Procurement, so there are no SME rounds; next is the PG owner's `/final-check`. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
-| Code | Q3603 (Provisional, 360–369 Purchase Orders; D-129) |
+| Code | Q3603 (Assigned 2026-12-14, 360–369 Purchase Orders; D-129) |
 | Template | QRG master template release 1.1, portrait |
 | Items | 2 open, both non-blocking (Q3603-01, Q3603-02). No review comments, no notes to the author. |
 | Last updated | 2026-12-14 |

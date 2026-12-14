@@ -7,7 +7,7 @@
 | Ticket | ADO ticket to be linked: the PG Admin waived 7.1 for this batch on 2026-12-14, so drafting started before the ticket. |
 | Status | **Working draft v0.1** (14 December 2026). Approved-source path (PG-Rules 11.6): no SME rounds; next is the PG owner's `/final-check`. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
-| Code | Q3405 (Provisional, 340–349 Purchase Requisitions; D-129) |
+| Code | Q3405 (Assigned 2026-12-14, 340–349 Purchase Requisitions; D-129) |
 | Template | QRG master template release 1.1, portrait |
 | Items | 1 open, blocking (Q3405-01), with its note to the author and review comment. |
 | Last updated | 2026-12-14 |

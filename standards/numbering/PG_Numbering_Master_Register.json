@@ -740,8 +740,8 @@
         "source": "Creating and submitting a Purchase Requisition - SOP, approved by the Procurement BPO and in use in Procurement",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q3404",
@@ -751,8 +751,8 @@
         "source": "Reassigning PR approvals - SOP, approved by the Procurement BPO and in use in Procurement",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q3405",
@@ -762,8 +762,8 @@
         "source": "Recalling a PR in review for another user - SOP, approved by the Procurement BPO and in use in Procurement",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q3406",
@@ -773,8 +773,8 @@
         "source": "Suppressing automatic PO email to a vendor - SOP, approved by the Procurement BPO and in use in Procurement",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q3601",
@@ -784,8 +784,8 @@
         "source": "Amending Invoice Matching on a PO - SOP, approved by the Procurement BPO and in use in Procurement",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q3602",
@@ -795,8 +795,8 @@
         "source": "Amending the Currency on a PO - SOP, approved by the Procurement BPO and in use in Procurement",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q3603",
@@ -806,8 +806,8 @@
         "source": "Closing out remaining value on an RLPO - SOP, approved by the Procurement BPO and in use in Procurement",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q3101",
@@ -817,8 +817,8 @@
         "source": "Configuring PO exempted vendors to Cost invoice in the OCR tool - SOP, approved by the Procurement BPO and in use in Procurement",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       }
     ]
   },
