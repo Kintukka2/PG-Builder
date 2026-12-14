@@ -696,8 +696,8 @@
         "source": "Adding Additional Information to a Purchase Order - SOP (V0.1), written and approved by the Procurement BPO",
         "allocated": "2026-12-12",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q2201",
@@ -707,8 +707,8 @@
         "source": "220 Customer Payments and 230 Collections (signed off); raised by the O2C SME",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q2202",
@@ -718,8 +718,8 @@
         "source": "220 Customer Payments, topic 4 (signed off); raised by the O2C SME",
         "allocated": "2026-12-14",
         "owner": "Daniel Moreira",
-        "status": "Provisional",
-        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
       },
       {
         "code": "Q3402",
