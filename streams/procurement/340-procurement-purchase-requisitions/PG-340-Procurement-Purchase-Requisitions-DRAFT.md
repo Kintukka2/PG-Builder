@@ -1,7 +1,3 @@
-# PG-340 Procurement (Purchase Requisitions): Markdown preview
-
-Preview of [`CLAUDE-340-Procurement (Purchase Requisitions) PG v3.5.docx`](CLAUDE-340-Procurement%20%28Purchase%20Requisitions%29%20PG%20v3.5.docx), built from the Word file by [`build/to_md.py`](build/to_md.py). The Word file is the editable source (PG-Rules 2.2); screenshots, the cover, the Contents and Additional Resources are in the Word file only. Markers such as `[[Q01] G340-01]` show where a review comment sits; the items are in the [validation register](340-Procurement-Purchase-Requisitions-Validation.md).
-
 ---
 
 ## Part 1: What do I need to know? (Procurement)
@@ -77,8 +73,6 @@ The Super User or Shared Services representative raises Purchase Requisitions on
 | 3.3 (OPTIONAL) Recall a Purchase Requisition for Another User | I | I |  | R |  |  |
 | 4. Generate Purchase Order (from Purchase Requisition) |  |  |  |  |  | R |
 | 5. Verify Purchase Order is Confirmed | I | R |  |  |  |  |
-| 5.1 (OPTIONAL) Request PO Amendment | I | R | I |  |  |  |
-| 5.2 Review & Action PO Amendment |  |  | R |  |  |  |
 | 6. Confirm Completed Services or Goods Receipt | R | I |  |  |  |  |
 | 6.1 Record Goods Receipt (Product Receipt) | I | R |  |  | I |  |
 | 6.2 Record Goods Receipt for a Reverse-Logic Blanket Purchase Order | I | R |  |  | I |  |
@@ -131,7 +125,7 @@ All lines on a single Purchase Requisition or Purchase Order must share the **sa
 
 ##### Buffer Lines
 
-A **buffer line** is an optional additional line on a Reverse-logic PR or Blanket PO that holds an agreed buffer value above the primary commitment, to accommodate routine variation and non-forecast spend in actual invoice amounts without a Purchase Order amendment. The buffer is a business decision for each supplier and agreement, documented in the supplier agreement, PO summary approval or business case attached to the PR. A buffer line uses the **same reverse-logic pattern** as the primary line: **Quantity** holds the buffer dollar value, **Unit price** is **1.00**, and **Unit** is **Ea**. `[[Q07] G340-08]`
+A **buffer line** is an optional additional line on a Reverse-logic PR or Blanket PO that holds an agreed buffer value above the primary commitment, to accommodate routine variation and non-forecast spend in actual invoice amounts without a Purchase Order amendment. The buffer is a business decision for each supplier and agreement, documented in the supplier agreement, PO summary approval or business case attached to the PR. A buffer line uses the **same reverse-logic pattern** as the primary line: **Quantity** holds the buffer dollar value, **Unit price** is **1.00**, and **Unit** is **Ea**. `[[Q05] G340-08]`
 
 | Aspect | Description |
 |---|---|
@@ -175,19 +169,15 @@ D365 F&O generates system notifications and emails during the P2P process. These
 
 ##### P2P Approval Workflow Rules
 
-PRs, PAs and subsequent amendments must be approved through the relevant D365 approval workflows. Approvals follow a sequential, cost center-based approval hierarchy: the **Cost Centre** on the requisition lines decides who approves. The approvers for each cost center are listed in the D365 Cost Centers, Financial Approvers and approval hierarchy.
+PRs and PAs must be approved through the relevant D365 approval workflows. Approvals follow a sequential, cost center-based approval hierarchy: the **Cost Centre** on the requisition lines decides who approves. The approvers for each cost center are listed in the D365 Cost Centers, Financial Approvers and approval hierarchy.
 
 | Document Type | Scenario / Value (USD) | Required Approvals |
 |---|---|---|
 | **Purchase Requisition** | All PRs | **L1** |
 |  | • $25,000 | **L1 + L2** |
 |  | • $100,000 | **L1 + L2 + L3** |
-| **Purchase Order Amendments** | Non-financial changes | **Auto-approved** (none) |
-|  | Financial changes (≤ $100,000) | **L2** |
-|  | Financial changes (> $100,000) | **L2 + L3** |
 - **Standard PR approvals:** all PR approvals require value-based sequential approval: L1, Cost Centre Owner (all PRs); L2, SLT Approver or Delegate (> $25,000 USD); L3, Chief Financial Officer (> $100,000 USD). Reverse-logic PRs follow the same rules.
-- **Auto-approval exceptions:** non-financial amendments to existing Purchase Orders bypass the approval workflow and are approved automatically.
-- **PO amendment escalation:** unlike PR approvals, financial changes made through a PO amendment go directly to L2 approval. L3 (CFO) approval is only triggered when the amended PO value exceeds $100,000 USD.
+- **PO amendments:** the approval of a change to an existing Purchase Order is in 360 Purchase Order Amendments and Maintenance, Part 1 > Key concepts > PO Amendment Approval.
 
 ---
 
@@ -427,7 +417,7 @@ Complete these steps to reassign a pending Purchase Requisition approval:
 | 6. *Click* **Workflow history**. | Click **Workflow history**. The **Workflow history** page opens for the PR's workflow instance. |
 | 7. *Check* the **workflow instance**. | Under **General**, check that the **Status** is **Pending** and whether it has been **Escalated**. **Tracking details** lists each action so far and which user each work item sits with. |
 | 8. *Select* the **work item**. | In the **Work items** section, select the row of the approver whose work item needs to move.<br>**Note:** A PR can have several pending work items at once. Reassign moves only the one selected, and does not change any approval limit. |
-| 9. *Click* **Reassign**. `[[Q06] G340-07]` | Click **Reassign** above the grid. The **Reassign work item** pane opens.<br>***If…** │ **Then…***<br>◦ **Reassign** is not shown, or is unavailable.: *Raise a D365 support ticket** with the BAU Support team.* |
+| 9. *Click* **Reassign**. `[[Q04] G340-07]` | Click **Reassign** above the grid. The **Reassign work item** pane opens.<br>***If…** │ **Then…***<br>◦ **Reassign** is not shown, or is unavailable.: *Raise a D365 support ticket** with the BAU Support team.* |
 | 10. *Select* the **User**. | In **User**, start typing the new approver's name or user ID and select them from the lookup. Check that **Name** shows the person you expect. Never select the PR's preparer or requester, or yourself. |
 | 11. *Enter* a **Comment**. | Enter why the work item is being reassigned and who confirmed it, for example *Approver on leave until 1/12; reassigned to the delegate confirmed by the requester*. |
 | 12. *Click* **Reassign**. | Click **Reassign** to complete the change, or **Cancel** to close the pane without changing anything. |
@@ -468,7 +458,7 @@ Complete these steps to recall a Purchase Requisition for another user:
 
 The **Generate Purchase Order** process automatically creates a Purchase Order (PO) in D365 F&O once a Purchase Requisition has received all required approvals. The system converts the approved requisition into a Purchase Order using its details: procurement category, lines, quantities, pricing and vendor information. A Reverse-logic PR produces a Blanket PO that keeps the reverse Quantity / Unit price structure.
 - The Purchase Order is generated from the **approved requisition details** only.
-- Any later change to the Purchase Order follows 5.1 (OPTIONAL) Request Purchase Order Amendment.
+- Any later change to the Purchase Order follows 360 Purchase Order Amendments and Maintenance.
 - The vendor receives the PO by system-generated email, unless every line of the requisition has **Site** = **RLPO**.
 
 Once the Purchase Order is generated, the Super User or Shared Services representative verifies it (5. Verify Purchase Order is Confirmed).
@@ -491,15 +481,6 @@ The **Verify Purchase Order is Confirmed** process is a **control step** in whic
 ##### Initiation
 - A **Purchase Order is generated automatically** from an approved Purchase Requisition (4. Generate Purchase Order (from Purchase Requisition)).
 
-##### Topic Overview
-
-This topic includes these steps:
-
-| Step | Description |
-|---|---|
-| 5.1 (OPTIONAL) Request Purchase Order Amendment | Optional. Open the PO, click **Purchase order** > **Request change**, then **Edit**, update the PO, click **Save**, then **Workflow** > **Submit** with a comment.<br>**Output**: The PO amendment submitted; financial changes go to approval, non-financial changes are approved automatically. |
-| 5.2 Review & Action Purchase Order Amendment | Open the PO amendment from **Work items assigned to me**, review it, then click **Workflow** and select the action, with a comment.<br>**Output**: The PO amendment approved, rejected or returned. |
-
 ##### Procedure
 
 Complete these steps to verify that a Purchase Order is confirmed:
@@ -514,80 +495,7 @@ Complete these steps to verify that a Purchase Order is confirmed:
 | 5. *Review* the **Purchase Order header**. | Review the header details, as applicable:<br>• Vendor account and vendor name<br>• Delivery address and delivery date<br>• Order and requested delivery dates |
 | 6. *Review* the **Purchase Order lines**. | Review each line:<br>• Product or service description<br>• Quantity and unit price<br>• Currency<br>• Procurement category<br>• Financial dimensions<br>• Supporting attachments<br>**Note:** Pricing, quantities and financial dimensions must match the approved PR. |
 | 7. *Check* the **PO status**. | Check that the status on the right-hand side of the screen shows **Confirmed**. |
-| *PROCESS COMPLETE* | Outcomes:<br>• The Purchase Order is verified and **Confirmed**. If something needs to change, continue to 5.1 (OPTIONAL) Request Purchase Order Amendment. |
-
-#### 5.1 (OPTIONAL) Request Purchase Order Amendment
-
-##### Description
-
-The **Request Purchase Order Amendment** process allows authorized users to request changes to an existing **Purchase Order (PO)** in D365 F&O, for example when the invoice value does not match the PO, the PO was issued to the vendor but needs correcting, or quantities, pricing, delivery details or other order information change.
-
-| Amendment Type | Description | Approval |
-|---|---|---|
-| **Financial amendments** | Changes that affect the value or accounting of the PO: amount, quantities, prices, procurement category or financial dimensions. | Approval through the **PO Amendment Workflow**. |
-| **Non-financial amendments** | Changes that do not affect the value of the PO: delivery details, requester information, attachments or notes. | Approved automatically. |
-| **Vendor account amendments** | Cancel the Purchase Order and create a new PR-PO. | Not applicable. |
-| **New lines** | Cancel the Purchase Order and create a new PR-PO. | Not applicable. |
-
-When a Purchase Order is amended, D365 creates a new version of the PO with a version suffix, for example **-02** or **-03**, to track the amendment history. From the PO, the versions are on **Purchase** > **Journals** > **Purchase order confirmations**.
-
-> **Note:** Changes to **GST / VAT** and to the **FX Rate** can only be made when the vendor invoice is created. See 310 Vendor Invoices. `[[Q05] G340-06]`
-
-##### Responsibility
-- Super User / Shared Services (PO Owner): the representative who created the original request; updates the PO and submits the amendment into approval workflow.
-
-##### Initiation
-- An existing **Purchase Order** needs to change, for example its quantities, pricing, procurement category, financial dimensions or delivery details.
-
-##### Procedure
-
-Complete these steps to request a Purchase Order amendment:
-
-| **Action** | **Description** |
-|---|---|
-| *PROCESS START* | Pre-requisites:<br>• A Purchase Order has been identified with errors, or needs to change.<br>Responsibility:<br>• Super User / Shared Services (PO Owner) |
-| 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
-| 2. *Click* **Modules**. | From the left-hand **Navigation Pane**, click **Modules**. |
-| 3. *Navigate* to the **All purchase orders** page. | From the **Navigation Pane**, *select*:<br>• Procurement and sourcing<br>• Purchase orders<br>• All purchase orders |
-| 4. *Open* the **Purchase Order**. | Click the **Purchase order** number link of the PO to change.<br>44**44** |
-| 5. *Click* the **Purchase order** tab. | The tab shows the actions available for the order. |
-| 6. *Click* **Request change**. `[[Q04] G340-05]` | Click **Request change**. The PO returns to **Draft** and **Edit** becomes available.<br>**Note:** Only the original PR requester has access to **Request change** on this page. |
-| 7. *Click* **Edit**. | Click **Edit** and update the PO, in line with the approved details:<br>• **Purchase order header**: for example delivery address, order date, requested delivery date and purchaser<br>• **Purchase order lines**: for example Product name, Quantity, Unit price, Delivery date and Procurement category<br>• **Line details**: financial dimensions, inventory dimensions, discounts, charges and tax information<br>**Note:** Depending on the PO status, some fields may be locked. Lines cannot be added, because each PO line must be linked to a PR. |
-| 8. *Click* **Save**. | Click **Save** to record the changes. |
-| 9. *Click* **Workflow**. | Click **Workflow** to open the workflow options. |
-| 10. *Click* **Submit**. | Click **Submit** to open the **Purchase order workflow - Submit** form. |
-| 11. *Enter* a **Comment**. | Explain the reason for the change, to help the approvers. |
-| 12. *Click* **Submit**. | Click **Submit** to send the amendment to the approvers.<br>***If…** │ **Then…***<br>◦ The amendment is non-financial.: *It is approved automatically; no approval is required.*<br>◦ It is financial, up to USD 100,000.: *L2 approval is required.*<br>◦ It is financial, above USD 100,000.: *L2 + L3 approval is required.* |
-| *PROCESS COMPLETE* | Outcomes:<br>• The PO amendment is submitted: approved automatically, or with its approvers (5.2 Review & Action Purchase Order Amendment). |
-
-#### 5.2 Review & Action Purchase Order Amendment
-
-##### Description
-
-The **Review & Action Purchase Order Amendment** process covers how designated approvers review and action a **Purchase Order amendment** submitted into workflow in D365: approve, reject, request a change or delegate. The steps are the same as for a Purchase Requisition (3.1 Review & Action a Purchase Requisition).
-
-> **Note:** Approvers should regularly check their **Home Dashboard** > **Work items assigned to me** for PO amendments awaiting approval.
-
-##### Responsibility
-- L2 and L3 Approvers: review and action financial PO amendments, by value (see P2P Approval Workflow Rules).
-
-##### Initiation
-- A **Purchase Order amendment** is submitted into approval workflow and needs manual approval (5.1 (OPTIONAL) Request Purchase Order Amendment).
-
-##### Procedure
-
-Complete these steps to review and action a Purchase Order amendment:
-
-| **Action** | **Description** |
-|---|---|
-| *PROCESS START* | Pre-requisites:<br>• A financial PO amendment has been submitted into the approval workflow, and you are assigned as its approver.<br>Responsibility:<br>• The relevant Approver (L2 or L3) |
-| 1. *Check* the **Entity**. | Confirm you are signed into the correct **Legal Entity** (top-right). |
-| 2. *Open* **Work items assigned to me**. | On the **Home Dashboard**, select a work item in **Work items assigned to me**. |
-| 3. *Click* the **Work item ID**. | Select the PO amendment's **Work item ID** from the list. |
-| 4. *Review* the **PO amendment**. | Review the changed header, lines and financial dimensions, and the attachments, against the reason given in the comment. |
-| 5. *Click* **Workflow** and select an **action**. | Click **Workflow** and select the action:<br>***Option** │ **Meaning***<br>◦ Approve: *Approve the amendment.*<br>◦ Reject: *Reject the amendment.*<br>◦ Request change: *Return the amendment to the PO Owner for updates.*<br>◦ Delegate: *Assign the approval task to another approver.* |
-| 6. *Enter* a **Comment**. | Enter a comment that explains the decision. |
-| *PROCESS COMPLETE* | Outcomes:<br>• The PO amendment is approved, rejected or returned to the PO Owner. |
+| *PROCESS COMPLETE* | Outcomes:<br>• The Purchase Order is verified and **Confirmed**. If something needs to change, follow 360 Purchase Order Amendments and Maintenance, 1. Request a Purchase Order Amendment. |
 
 ### 6. Confirm Completed Services or Goods Receipt
 
