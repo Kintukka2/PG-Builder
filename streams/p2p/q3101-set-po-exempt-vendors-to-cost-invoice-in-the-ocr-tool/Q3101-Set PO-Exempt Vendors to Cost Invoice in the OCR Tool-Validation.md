@@ -4,13 +4,13 @@
 |---|---|
 | QRG (editable source) | [`CLAUDE-Q3101-Set PO-Exempt Vendors to Cost Invoice in the OCR Tool QRG v0.1.docx`](CLAUDE-Q3101-Set%20PO-Exempt%20Vendors%20to%20Cost%20Invoice%20in%20the%20OCR%20Tool%20QRG%20v0.1.docx) |
 | Markdown preview | [`QRG-Q3101-Set PO-Exempt Vendors to Cost Invoice in the OCR Tool-DRAFT.md`](QRG-Q3101-Set%20PO-Exempt%20Vendors%20to%20Cost%20Invoice%20in%20the%20OCR%20Tool-DRAFT.md) |
-| Ticket | ADO ticket to be linked: the PG Admin waived 7.1 for this batch on 2026-12-14, so drafting started before the ticket. |
+| Ticket | ADO [17928](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17928) (QRG Creation - Q3101), linked 2026-12-16. Drafting started before the ticket at the PG Admin's decision (7.1). |
 | Status | **Working draft v0.1** (14 December 2026). Approved-source path (PG-Rules 11.6): the SOP is approved by the Procurement BPO and in use in Procurement, so there are no SME rounds; next is the PG owner's `/final-check`. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
 | Code | Q3101 (Assigned 2026-12-14, 310–319 Vendor Invoices; D-129) |
 | Template | QRG master template release 1.1, portrait |
-| Items | 4 open: 2 blocking (Q3101-01, Q3101-02), each with an ACTION note and a review comment; 2 non-blocking (Q3101-03, Q3101-04). |
-| Last updated | 2026-12-14 |
+| Items | 3 open: 2 blocking (Q3101-01, Q3101-02), each with an ACTION note and a review comment; 1 non-blocking (Q3101-03). Q3101-04 closed 2026-12-16. |
+| Last updated | 2026-12-16 |
 
 This file is the QRG's question log (PG-Rules 6.1). Item IDs are stable and never reused. Each open item that still needs an answer has one Word review comment at the place it matters most, starting with its ID (6.3); non-blocking items have none.
 
@@ -54,7 +54,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 | Q3101-01 | The link to the **D365_PR-PA-PO_TransExempt** workbook. The SOP says it is on the Procurement SharePoint site but gives no link, and it is not in `standards/training-hub/`. Add the link to section 01 step 1 and to Links. | Section 01 > step 1 (ACTION note and review comment); Sidebar > Where, Links | B | PG owner (3.5). No SME round (11.6). | Open |
 | Q3101-02 | How the user opens the **Invoice capture configuration group assignments** app. The SOP says only *Open the app in Dynamics 365*; no source in `streams/` gives the route (see Sources). | Section 02 > step 1 (ACTION note and review comment) | B | PG owner: from the BPO, or a screen check (1.3). No SME round (11.6). | Open |
 | Q3101-03 | 310 Vendor Invoices (Key concepts, OCR Invoice Types) says **Cost Invoice** is *not in scope for the current OCR process. Ignore this type.* The newer SOP (24 November 2026) sets exempt vendors to Cost invoice so their invoices are captured as cost invoices. The QRG follows the SOP (1.2); 310 needs updating to match, and its approver may want to know. | 310 > Key concepts; Q3101 Description | N | PG owner, at the next 310 update | Open |
-| Q3101-04 | The ADO ticket for this QRG. The PG Admin waived 7.1 for this batch on 2026-12-14. | Card | N | PG owner (7.1) | Open |
+| Q3101-04 | The ADO ticket for this QRG. The PG Admin waived 7.1 for this batch on 2026-12-14. | Card | N | PG owner (7.1) | Closed 2026-12-16: ADO 17928 linked. |
 
 ---
 

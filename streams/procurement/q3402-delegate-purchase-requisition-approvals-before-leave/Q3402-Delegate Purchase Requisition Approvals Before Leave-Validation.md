@@ -4,13 +4,13 @@
 |---|---|
 | QRG (editable source) | [`CLAUDE-Q3402-Delegate Purchase Requisition Approvals Before Leave QRG v0.1.docx`](CLAUDE-Q3402-Delegate%20Purchase%20Requisition%20Approvals%20Before%20Leave%20QRG%20v0.1.docx) |
 | Markdown preview | [`QRG-Q3402-Delegate Purchase Requisition Approvals Before Leave-DRAFT.md`](QRG-Q3402-Delegate%20Purchase%20Requisition%20Approvals%20Before%20Leave-DRAFT.md) |
-| Ticket | None yet: the PG owner creates the ADO ticket and links it to the card (7.1). Drafted the same day at the PG Admin's request, because the BPO needed it for an email the same evening. |
+| Ticket | ADO [17920](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17920) (QRG Creation - Q3402), linked 2026-12-16. Drafting started before the ticket at the PG Admin's decision (7.1). |
 | Status | **Working draft v0.1** (14 December 2026). Approved-source path (PG-Rules 11.6): no SME rounds; next is the PG owner's `/final-check`. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
 | Code | Q3402 (Assigned 2026-12-16, 340–349 Purchase Requisitions; D-129) |
 | Template | QRG master template release 1.1, portrait |
-| Items | 2 open, both non-blocking (Q3402-01, Q3402-02). No review comments, no notes to the author. |
-| Last updated | 2026-12-14 |
+| Items | 1 open, non-blocking (Q3402-01). Q3402-02 closed 2026-12-16. No review comments, no notes to the author. |
+| Last updated | 2026-12-16 |
 
 This file is the QRG's question log (PG-Rules 6.1). Item IDs are stable and never reused. Each open item that still needs an answer has one Word review comment at the place it matters most, starting with its ID (6.3); non-blocking items have none.
 
@@ -47,7 +47,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 | ID | Item to confirm | Location | Priority | Route | Status |
 |---|---|---|---|---|---|
 | Q3402-01 | Workflow delegation is also covered by **D365 F&O Getting Started** 11.3 (340 v3.5, decision 17). That guide is not on the Training Hub yet, so the QRG cannot link to it (3.5). Link it once it is published, and check the two say the same. | Sidebar > Links | N | PG owner, when D365 F&O Getting Started is published | Open |
-| Q3402-02 | The ADO ticket for this QRG. | Card | N | PG owner (7.1) | Open |
+| Q3402-02 | The ADO ticket for this QRG. | Card | N | PG owner (7.1) | Closed 2026-12-16: ADO 17920 linked. |
 
 ---
 

@@ -4,13 +4,13 @@
 |---|---|
 | QRG (editable source) | [`CLAUDE-Q3404-Reassign a PR Approval QRG v0.1.docx`](CLAUDE-Q3404-Reassign%20a%20PR%20Approval%20QRG%20v0.1.docx) |
 | Markdown preview | [`QRG-Q3404-Reassign a PR Approval-DRAFT.md`](QRG-Q3404-Reassign%20a%20PR%20Approval-DRAFT.md) |
-| Ticket | ADO ticket to be linked: the PG Admin waived 7.1 for this batch on 2026-12-14, so drafting started before the ticket. |
+| Ticket | ADO [17922](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17922) (QRG Creation - Q3404), linked 2026-12-16. Drafting started before the ticket at the PG Admin's decision (7.1). |
 | Status | **Working draft v0.1** (14 December 2026). Approved-source path (PG-Rules 11.6): no SME rounds; next is the PG owner's `/final-check`. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
 | Code | Q3404 (Assigned 2026-12-14, 340–349 Purchase Requisitions; D-129) |
 | Template | QRG master template release 1.1, portrait |
 | Items | 2 open, both blocking (Q3404-01, Q3404-02), each with its note to the author and review comment. |
-| Last updated | 2026-12-14 |
+| Last updated | 2026-12-16 |
 
 This file is the QRG's question log (PG-Rules 6.1). Item IDs are stable and never reused. Each open item that still needs an answer has one Word review comment at the place it matters most, starting with its ID (6.3).
 

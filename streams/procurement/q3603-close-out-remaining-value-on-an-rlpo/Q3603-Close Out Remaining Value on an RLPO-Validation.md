@@ -4,13 +4,13 @@
 |---|---|
 | QRG (editable source) | [`CLAUDE-Q3603-Close Out Remaining Value on an RLPO QRG v0.1.docx`](CLAUDE-Q3603-Close%20Out%20Remaining%20Value%20on%20an%20RLPO%20QRG%20v0.1.docx) |
 | Markdown preview | [`QRG-Q3603-Close Out Remaining Value on an RLPO-DRAFT.md`](QRG-Q3603-Close%20Out%20Remaining%20Value%20on%20an%20RLPO-DRAFT.md) |
-| Ticket | ADO ticket to be linked: the PG Admin waived 7.1 for this batch on 2026-12-14, so drafting started before the ticket. |
+| Ticket | ADO [17927](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17927) (QRG Creation - Q3603), linked 2026-12-16. Drafting started before the ticket at the PG Admin's decision (7.1). |
 | Status | **Working draft v0.1** (14 December 2026). Approved-source path (PG-Rules 11.6): the SOP is approved by the Procurement BPO and in use in Procurement, so there are no SME rounds; next is the PG owner's `/final-check`. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
 | Code | Q3603 (Assigned 2026-12-14, 360–369 Purchase Orders; D-129) |
 | Template | QRG master template release 1.1, portrait |
-| Items | 2 open, both non-blocking (Q3603-01, Q3603-02). No review comments, no notes to the author. |
-| Last updated | 2026-12-14 |
+| Items | 1 open, non-blocking (Q3603-02). Q3603-01 closed 2026-12-16. No review comments, no notes to the author. |
+| Last updated | 2026-12-16 |
 
 This file is the QRG's question log (PG-Rules 6.1). Item IDs are stable and never reused. Each open item that still needs an answer has one Word review comment at the place it matters most, starting with its ID (6.3); non-blocking items have none.
 
@@ -49,7 +49,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 
 | ID | Item to confirm | Location | Priority | Route | Status |
 |---|---|---|---|---|---|
-| Q3603-01 | The ADO ticket for this QRG. The PG Admin waived 7.1 for this batch on 2026-12-14. | Card | N | PG owner (7.1) | Open |
+| Q3603-01 | The ADO ticket for this QRG. The PG Admin waived 7.1 for this batch on 2026-12-14. | Card | N | PG owner (7.1) | Closed 2026-12-16: ADO 17927 linked. |
 | Q3603-02 | The same task is topic 3 of **360 Purchase Order Amendments and Maintenance** (v0.1 draft, from the same SOP), its home guide (2.1). 360 has two open SME questions on it: G360-05 (Q02, whether the steps apply to any PO or only an RLPO) and G360-06 (Q03, whether the resubmission goes to approval or is approved automatically). When they are answered, check the QRG still says the same: its title and Description (RLPO), and section 03. | Title; section 03 | N | PG owner, when 360 round 1 is applied | Open |
 
 ---
