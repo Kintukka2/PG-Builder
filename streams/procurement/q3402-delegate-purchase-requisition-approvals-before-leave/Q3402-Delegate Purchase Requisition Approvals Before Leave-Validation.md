@@ -7,7 +7,7 @@
 | Ticket | None yet: the PG owner creates the ADO ticket and links it to the card (7.1). Drafted the same day at the PG Admin's request, because the BPO needed it for an email the same evening. |
 | Status | **Working draft v0.1** (14 December 2026). Approved-source path (PG-Rules 11.6): no SME rounds; next is the PG owner's `/final-check`. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
-| Code | Q3402 (Provisional, 340–349 Purchase Requisitions; D-129) |
+| Code | Q3402 (Assigned 2026-12-16, 340–349 Purchase Requisitions; D-129) |
 | Template | QRG master template release 1.1, portrait |
 | Items | 2 open, both non-blocking (Q3402-01, Q3402-02). No review comments, no notes to the author. |
 | Last updated | 2026-12-14 |

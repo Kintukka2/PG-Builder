@@ -56,7 +56,7 @@ Quick reference guides (QRGs) get a Q-code (D-128, D-129, [PG-Rules 11.5](../rul
 | Q3401 | Add a Document Reference to a Purchase Order (Procurement, 340–349 Purchase Requisitions) | 2026-12-12 | Assigned (2026-12-14) |
 | Q2201 | Clear Open Payment Journals and Unallocated Payments Before Collection Letters (O2C, 220–229 Customer Payments) | 2026-12-14 | Assigned (2026-12-14) |
 | Q2202 | Improve Settlement Rules to Automate Receipts (O2C, 220–229 Customer Payments) | 2026-12-14 | Assigned (2026-12-14) |
-| Q3402 | Delegate Purchase Requisition Approvals Before Leave (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Provisional |
+| Q3402 | Delegate Purchase Requisition Approvals Before Leave (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Assigned (2026-12-16) |
 | Q3403 | Create and Submit a Purchase Requisition (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Assigned (2026-12-14) |
 | Q3404 | Reassign a PR Approval (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Assigned (2026-12-14) |
 | Q3405 | Recall a PR in Review for Another User (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Assigned (2026-12-14) |
