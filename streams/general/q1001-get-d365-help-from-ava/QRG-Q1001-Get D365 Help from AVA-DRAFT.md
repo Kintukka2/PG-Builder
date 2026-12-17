@@ -7,10 +7,10 @@ QUICK REFERENCE GUIDE · Q1001 · GENERAL
 | Sidebar | |
 |---|---|
 | **Who** | Every D365 user. |
-| **When** | You need a procedure guide or its steps, Financial Dimensions, a procurement mapping, a D365 template, or the status of an existing ADO work item. |
+| **When** | You need a procedure guide or its steps, Financial Dimensions, a procurement mapping, a D365 template, or the status of a ticket already logged. |
 | **Where** | Microsoft 365 Copilot or Microsoft Teams. |
 | **Need help?** | A new issue, or an error AVA cannot solve? Raise a D365 support ticket with the BAU Support team. |
-| **Watch out** | AVA does not create or update ADO work items, and does not post, submit or approve anything in D365. |
+| **Watch out** | AVA cannot log or change a ticket, and does not post, submit or approve anything in D365. |
 | **Links** | Procedure Guides · Raise a D365 support ticket · AVA in Microsoft Teams |
 
 **Description.** Ask **AVA (Atlas Virtual Assistant)** a D365 Finance question and get an answer from **approved guidance**: the procedure guide, topic and page, and the documented steps. AVA passes specialist questions to its **specialist agents** (FIN, MAP, TAM and WIA), and sends **new issues** to the support route. It never invents steps or answers outside approved sources.
@@ -23,7 +23,7 @@ QUICK REFERENCE GUIDE · Q1001 · GENERAL
 
 ## 02 Ask your question
 
-1. *Type* your question, or *select* a suggested prompt: **What is AVA?**, **Get Started**, **Find a guide**, **Financial Dimensions**, **Mapping**, **Templates** or **Work items**.
+1. *Type* your question, or *select* one of the suggested prompts AVA shows.
 
    > **EXAMPLE** Provide me with a link to where the Procedure Guides are located.
 2. *Answer* AVA's question if it asks one: it asks one question when your request is unclear or spans two areas.
@@ -47,7 +47,7 @@ You ask AVA every question. AVA decides who answers it from what the question is
 | Financial Dimensions or PR coding | **FIN** takes you through the approved sequence: **Buying Legal Entity**, **Business Unit**, **Cost Centre** and **Cost Centre Code**, then **Activity** where required. Where a value cannot be safely identified, it sends you to Finance. |
 | Procurement category, main account, GL mapping or Item VAT Group | **MAP** looks up the approved mapping and flags exclusions and caveats. Where judgement is needed, Finance, Procurement or Tax confirm it. |
 | An approved D365 template | **TAM** finds the template in the Atlas Training Hub, gives you the link and flags restrictions such as DO NOT USE or deprecated. |
-| An existing ADO work item | **WIA** reads and summarizes its comments, status, attachments or next action. It cannot change it. Example: Summarize Atlas D365 work item 12345. |
+| A ticket already logged | **WIA** reads and summarizes its comments, status, attachments or next action. It cannot change it. Example: Summarize Atlas D365 work item 12345. |
 
 ## 04 When AVA hands you on
 
@@ -60,4 +60,4 @@ AVA gives safe first-line help where it can, then points you to the right place.
 | Business judgement, policy, ownership or approval | Ask Finance, Procurement, Tax or the relevant Business Process Owner. |
 | Outside D365 and Finance support | Ask your People Leader. |
 
-> **WATCH OUT** A new issue and an existing work item are separate: raise a D365 support ticket for a new issue, and ask AVA (WIA) about one already logged. AVA cannot log a ticket for you.
+> **WATCH OUT** A new issue and a ticket already logged are separate: raise a D365 support ticket for a new issue, and ask AVA (WIA) about one already logged. AVA cannot log a ticket for you.
