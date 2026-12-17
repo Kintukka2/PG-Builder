@@ -819,6 +819,17 @@
         "owner": "Daniel Moreira",
         "status": "Assigned",
         "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-14 (D-129)."
+      },
+      {
+        "code": "Q5101",
+        "title": "Run the EU Sales List",
+        "family": "510-519 Indirect Tax",
+        "area": "Tax",
+        "source": "Walkthrough presented by the Tax SME (April Pei) on 17 December 2026, approved by the PG Admin as the source",
+        "allocated": "2026-12-17",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Code and title set by the PG Admin on 2026-12-17 (D-129); first QRG in 510-519 Indirect Tax."
       }
     ]
   },

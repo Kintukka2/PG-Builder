@@ -18,7 +18,8 @@ Each D365 task and its controls is **one topic** inside a process-level PG (D-04
 | **Record to Report (R2R)** | [`streams/r2r/`](streams/r2r/README.md) | Sources stored (9 December 2026). The Word files of the 13 published R2R guides (402, 406, 410, 420, 421, 422, 430, 431, 432, 433, 434, 460, 461), stored unchanged for an update one guide at a time; 433 and 434 arrived under their former codes 401 and 403 ([Decisions.md](streams/r2r/Decisions.md)). 410 Bank Reconciliation v1.2 is the published file; the v1.1 draft with Ken Lee's review comments is in its `sources/`. 400, 440 and 450 are published but older, not reviewed in the recent cycle, and not stored. |
 | **PTRS Reporting (P2P)** | [`streams/p2p/`](streams/p2p/README.md) | Active. **330 PTRS (Payment Times Reporting Scheme) v1.1** (9 December 2026): the v1.0 draft the BPO reviewed, converted to the master template with her five changes applied ([Word](streams/p2p/330-ptrs-payment-times-reporting-scheme/CLAUDE-330-PTRS%20%28Payment%20Times%20Reporting%20Scheme%29%20PG%20v1.1.docx) · [Preview](streams/p2p/330-ptrs-payment-times-reporting-scheme/PG-330-PTRS-Payment-Times-Reporting-Scheme-DRAFT.md) · [Validation](streams/p2p/330-ptrs-payment-times-reporting-scheme/330-PTRS-Payment-Times-Reporting-Scheme-Validation.md)): 11 open items, round 1 (4 questions) drafted on the board; topics 3 and 4 wait for the report testing and config changes. ADO 13416. |
 | **Procurement** | [`streams/procurement/`](streams/procurement/README.md) | **340 Procurement (Purchase Requisitions) v3.5** (14 December 2026, ADO 17890): rebuilt on template 2.4 with **361 RLPO folded in** (361 retires when v3.5 is published) and the Procurement Operations SOPs added; round 1 (10 questions) drafted for the SME. Sources stored (9 December 2026). The Word files of the published **340 Procurement (Purchase Requisitions)**, **350 Procurement (Purchase Agreements)** and **361 RLPO (Reverse-Logic POs)**, and of **310 Vendor Invoices** and **320 Vendor Payments** in [`streams/p2p/`](streams/p2p/README.md), stored unchanged for an uplift one guide at a time, with the Procurement Operations SOPs as sources. |
-| *Further streams* | *A stream folder is created when its first guide arrives (Tax)* | Planned |
+| **Tax** | [`streams/tax/`](streams/tax/README.md) | Active. **Q5101 Run the EU Sales List v0.1** (QRG, 17 December 2026, ADO 17871): first draft from the walkthrough with April Pei for the Finland legal entity, on the approved-source path (no SME rounds) ([Word](streams/tax/q5101-run-the-eu-sales-list/CLAUDE-Q5101-Run%20the%20EU%20Sales%20List%20QRG%20v0.1.docx) · [Preview](streams/tax/q5101-run-the-eu-sales-list/QRG-Q5101-Run%20the%20EU%20Sales%20List-DRAFT.md) · [Validation](streams/tax/q5101-run-the-eu-sales-list/Q5101-Run%20the%20EU%20Sales%20List-Validation.md)): 2 blocking items for the PG owner. |
+| *Further streams* | *A stream folder is created when its first guide arrives* | Planned |
 
 ## Rules, template and standards
 
@@ -51,7 +52,7 @@ Guides live in one folder per guide, grouped by stream (D-110):
 
 ```
 streams/
-  <stream>/                  o2c, p2p, procurement, r2r, general (high-level D365 guides), other (O-series); more as guides arrive
+  <stream>/                  o2c, p2p, procurement, r2r, tax, general (high-level D365 guides), other (O-series); more as guides arrive
     Decisions.md             the stream's decision log (history; status of every ID in standards/decisions/)
     <code>-<title>/          one folder per guide, or <title> until it has a code
       CLAUDE-<code>-<Title> PG v<x.y>.docx   the Word guide (editable source)

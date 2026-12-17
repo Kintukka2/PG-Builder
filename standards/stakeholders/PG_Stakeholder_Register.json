@@ -1,7 +1,7 @@
 {
  "register": "PG stakeholder register",
- "version": "0.4",
- "date": "2026-12-02",
+ "version": "0.5",
+ "date": "2026-12-17",
  "owner": "Daniel Moreira",
  "decision": "D-108",
  "status": "Current baseline. Held in the PG-Builder repository; the register owner maintains it.",
@@ -494,6 +494,15 @@
    "stream": "Tax",
    "series": "500-549",
    "person": "ryan-zhang",
+   "types": [
+    "SME"
+   ],
+   "scope": "PG"
+  },
+  {
+   "stream": "Tax",
+   "series": "500-549",
+   "person": "april-pei",
    "types": [
     "SME"
    ],

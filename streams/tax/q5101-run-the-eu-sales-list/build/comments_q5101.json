@@ -1,0 +1,10 @@
+[
+ [
+  "[File naming convention to be confirmed by the Tax team: item Q5101-01]",
+  "Q5101-01 — File naming convention. The walkthrough named the file and report November-file; the SME said the convention is for the Tax team to set. PG owner to confirm the convention with the Tax team (BPO Eric Yuen), then replace this note; no SME round (approved source, PG-Rules 11.6)."
+ ],
+ [
+  "[What to do with that line to be confirmed: item Q5101-02]",
+  "Q5101-02 — Lines for a country outside the EU. In the recording, a NOR (Norway) transaction was transferred with List code EU trade, D365 warned that Country/Region NOR is not established as an EU member state, and line 3 of the file has a blank Country/region code. The walkthrough says only countries classified as EU appear, and does not say what the user does with such a line (for example exclude it from the list before reporting, or leave it for the Tax team). PG owner to confirm with the SME or the Tax team, then replace this note."
+ ]
+]
