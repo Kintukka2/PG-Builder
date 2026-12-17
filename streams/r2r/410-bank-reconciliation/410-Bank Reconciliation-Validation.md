@@ -4,8 +4,8 @@
 |---|---|
 | Guide (editable source) | [`CLAUDE-410-Bank Reconciliation PG v1.4.docx`](CLAUDE-410-Bank%20Reconciliation%20PG%20v1.4.docx) |
 | Markdown preview | [`PG-410-Bank Reconciliation-DRAFT.md`](PG-410-Bank%20Reconciliation-DRAFT.md) |
-| Ticket | ADO 10383 (In Progress) |
-| Status | **v1.4, ready to publish** (17 December 2026): v1.3 as approved by Ken Lee for the R2R BPOs in ADO 10383, converted to master template 2.4 on the PG Admin's decision and named v1.4 (decision 14). No item open, no review comments. Passes /final-check at final level (16 pass). Ready to publish (PG Admin). |
+| Ticket | ADO 10383 (Done, 17 December 2026) |
+| Status | **v1.4, published** on the Training Hub as `410-Bank Reconciliation PG.pdf` (17 December 2026, PG Admin; ADO 10383 closed). It replaces the published v1.0. v1.4 is v1.3 as approved by Ken Lee for the R2R BPOs, on master template 2.4 (decision 14). No item open. |
 | People | PG owner Daniel Moreira; BPO Sarah Ge; Joe Turner; approver Ken Lee, the BPOs' nominee (stakeholder register; Maria Ruiz, on the card before, is on maternity leave); SME Robie Cochon |
 | Code | 410 |
 | Items | 1 item (`G410`), closed. No item is open and the guide has no review comments. |
@@ -106,13 +106,13 @@ Q01 was answered by the PG owner before the round went out (G410-01), so the rou
 | 1.1 | November 2026 | Review draft: Ken Lee's review comments and Robie Cochon's replies (stored in `sources/`). |
 | 1.2 | November 2026 | PG owner updates (Daniel Moreira, 25 November): about 24 of Ken's comments done, replies to the rest. |
 | 1.3 | 2026-12-10 | Ken's remaining comments and Robie's 30 November answers applied (section 2); rebuilt on master template 2.1; Contents refreshed. Register, preview and screenshot register started. Round 1 (Q01) drafted. PG owner edits (Off-System box in 2.1), and 2.1 and 3.1 written as numbered steps (decision 11); 5.2 steps 6 to 9 from the PG owner's screen check, Q01 narrowed (decision 12). Off-system boxes in 2.1 and 3.1 in the template 2.2 wording and style (D-126). PG owner's decision: step 8 replaces the 5.2 accounting-currency step, which is removed with the [Q01] comment; G410-01 closed, round 1 closed without being sent; no review comments left. Final-check fixes (decision 13); Contents refreshed. Approved by Ken Lee (ADO 10383, 16 December). |
-| 1.4 | 2026-12-17 | v1.3 as approved by Ken Lee (ADO 10383, 16 December) for the R2R BPOs. The PG owner's sent copy, converted to master template 2.4 (decision 14): Topic Overview Output lines (D-127), *Raise a D365 support ticket* (D-130), heading spacing (D-132); Contents refreshed (52 pages). Version history row *Approved; template 2.4 (final)*. Ready to publish. |
+| 1.4 | 2026-12-17 | v1.3 as approved by Ken Lee (ADO 10383, 16 December) for the R2R BPOs. The PG owner's sent copy, converted to master template 2.4 (decision 14): Topic Overview Output lines (D-127), *Raise a D365 support ticket* (D-130), heading spacing (D-132); Contents refreshed (52 pages). Version history row *Approved; template 2.4 (final)*. Ready to publish. Published on the Training Hub, 17 December. |
 
 ---
 
 ## Publication readiness (2026-12-17)
 
-v1.3 was sent for sign-off in ADO 10383 on 10 December 2026 and approved by Ken Lee on 16 December (*this version is good to be published*), as the nominee of the R2R BPOs, Sarah Ge and Joe Turner (stakeholder register). Maria Ruiz, named as approver on the card before, is on maternity leave (PG Admin, 17 December). On the PG Admin's decision (17 December), the approved copy is converted to master template 2.4 before publication: Topic Overview Output lines, the *Raise a D365 support ticket* route and the heading spacing (decision 14). The conversion adds no step, value or role: each Topic Overview row sums up its subtopic's own steps and outcome row. No item is open and the guide has no review comments. The final check passes: pg_check at final level, 16 pass, 0 warn, 0 fail. Contents refreshed (52 pages). The converted copy is named v1.4 (PG Admin). The PG Admin moved the card to Ready to publish (17 December); the publisher makes the PDF and removes the `CLAUDE-` prefix (9.2).
+v1.3 was sent for sign-off in ADO 10383 on 10 December 2026 and approved by Ken Lee on 16 December (*this version is good to be published*), as the nominee of the R2R BPOs, Sarah Ge and Joe Turner (stakeholder register). Maria Ruiz, named as approver on the card before, is on maternity leave (PG Admin, 17 December). On the PG Admin's decision (17 December), the approved copy is converted to master template 2.4 before publication: Topic Overview Output lines, the *Raise a D365 support ticket* route and the heading spacing (decision 14). The conversion adds no step, value or role: each Topic Overview row sums up its subtopic's own steps and outcome row. No item is open and the guide has no review comments. The final check passes: pg_check at final level, 16 pass, 0 warn, 0 fail. Contents refreshed (52 pages). The converted copy is named v1.4 (PG Admin). The PG Admin moved the card to Ready to publish (17 December). **Published** the same day on the Training Hub as `410-Bank Reconciliation PG.pdf`, replacing v1.0, and ADO 10383 closed (PG Admin, 17 December).
 
 **Follow-up for the next version** (not blocking publication): none.
 
