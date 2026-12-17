@@ -5,7 +5,7 @@
 | QRG (editable source) | [`CLAUDE-Q1001-Get D365 Help from AVA QRG v0.1.docx`](CLAUDE-Q1001-Get%20D365%20Help%20from%20AVA%20QRG%20v0.1.docx) |
 | Markdown preview | [`QRG-Q1001-Get D365 Help from AVA-DRAFT.md`](QRG-Q1001-Get%20D365%20Help%20from%20AVA-DRAFT.md) |
 | Ticket | [ADO 17934](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17934), *QRG Creation - Q1001 - Get D365 Help from AVA* |
-| Status | **Ready to publish, v0.1** (17 December 2026), moved by the PG Admin. Approved-source path (PG-Rules 11.6): no SME rounds; `/final-check` at final level: 16 pass, 0 warn, 0 fail. Next: the publisher makes the PDF and publishes it to the Training Hub. |
+| Status | **Published** (17 December 2026) on the Training Hub: [QRG - Get D365 Help from AVA.pdf](https://wisetechglobal.sharepoint.com/:b:/r/sites/Atlas/Training/D365%20Quick%20Reference%20Guides/QRG%20-%20Get%20D365%20Help%20from%20AVA.pdf?d=wd5196ec99a7843f0a6bf2517912fe580&csf=1&web=1&e=kkDESU), in D365 Quick Reference Guides. Approved-source path (PG-Rules 11.6); `/final-check` at final level: 16 pass, 0 warn, 0 fail. |
 | People | PG owner, SME and approver Daniel Moreira (PG Admin; SME and approver for AVA content, D-135); BPO Ken Lee (the General stream default, D-106) |
 | Code | Q1001 (Assigned 2026-12-17 by the PG Admin, 100–109 High-level and general D365 guides, opened for QRGs by D-135; D-129) |
 | Template | QRG master template release 1.1, portrait. Two pages. |
@@ -68,4 +68,4 @@ Release 1.x of the QRG template has no version history table, so versions are re
 
 | Version | Date | What changed |
 |---|---|---|
-| 0.1 | 2026-12-17 | First draft, from the QRC v2.0. Two pages. Before it went out (the version keeps its number, 5.5): Q1001-01 closed, with the Teams link and the Open note in section 01; the Training Hub *Install AVA* step removed, as the Teams link installs AVA, and the sidebar link becomes *AVA in Microsoft Teams*; the suggested prompts are not listed, and *ADO* is not named (drafting decisions 11 and 12) (PG Admin). |
+| 0.1 | 2026-12-17 | Published 17 December 2026. First draft, from the QRC v2.0. Two pages. Before it went out (the version keeps its number, 5.5): Q1001-01 closed, with the Teams link and the Open note in section 01; the Training Hub *Install AVA* step removed, as the Teams link installs AVA, and the sidebar link becomes *AVA in Microsoft Teams*; the suggested prompts are not listed, and *ADO* is not named (drafting decisions 11 and 12) (PG Admin). |
