@@ -1,8 +1,8 @@
 # Bank Reconciliation Procedure Guide
 
-> **v1.3: approved for publication by Ken Lee for the R2R BPOs (ADO 10383), on master template 2.4.**
+> **v1.4: v1.3 as approved by Ken Lee for the R2R BPOs (ADO 10383), on master template 2.4. Ready to publish.**
 >
-> Markdown preview of the Word guide [`CLAUDE-410-Bank Reconciliation PG v1.3.docx`](CLAUDE-410-Bank%20Reconciliation%20PG%20v1.3.docx), generated from it. The Word file is the editable source (PG-Rules 2.2); this preview is updated after the Word file changes. Open items are in the [validation register](410-Bank%20Reconciliation-Validation.md).
+> Markdown preview of the Word guide [`CLAUDE-410-Bank Reconciliation PG v1.4.docx`](CLAUDE-410-Bank%20Reconciliation%20PG%20v1.4.docx), generated from it. The Word file is the editable source (PG-Rules 2.2); this preview is updated after the Word file changes. Open items are in the [validation register](410-Bank%20Reconciliation-Validation.md).
 >
 > The fixed template content (cover, Contents, *About this guide*, *Additional Resources*) is not repeated here. Screenshots are in the Word file only. Nested tables show as one line per row, and navigation paths with ›.
 
@@ -14,6 +14,7 @@
 | 1.1 | November 2026 | Robie Cochon; Daniel Moreira | Sarah Ge; Joe Turner | Review draft |
 | 1.2 | November 2026 | Robie Cochon; Daniel Moreira | Sarah Ge; Joe Turner | PG owner updates (draft) |
 | 1.3 | December 2026 | Robie Cochon; Daniel Moreira | Sarah Ge; Joe Turner | Review comments and SME answers (draft) |
+| 1.4 | December 2026 | Ken Lee; Daniel Moreira | Sarah Ge; Joe Turner | Approved; template 2.4 (final) |
 
 ---
 
