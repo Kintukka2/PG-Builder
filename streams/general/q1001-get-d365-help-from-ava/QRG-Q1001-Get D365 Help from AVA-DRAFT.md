@@ -11,16 +11,15 @@ QUICK REFERENCE GUIDE · Q1001 · GENERAL
 | **Where** | Microsoft 365 Copilot or Microsoft Teams. |
 | **Need help?** | A new issue, or an error AVA cannot solve? Raise a D365 support ticket with the BAU Support team. |
 | **Watch out** | AVA does not create or update ADO work items, and does not post, submit or approve anything in D365. |
-| **Links** | Procedure Guides · Raise a D365 support ticket · Install AVA |
+| **Links** | Procedure Guides · Raise a D365 support ticket · AVA in Microsoft Teams |
 
 **Description.** Ask **AVA (Atlas Virtual Assistant)** a D365 Finance question and get an answer from **approved guidance**: the procedure guide, topic and page, and the documented steps. AVA passes specialist questions to its **specialist agents** (FIN, MAP, TAM and WIA), and sends **new issues** to the support route. It never invents steps or answers outside approved sources.
 
 ## 01 Open AVA
 
-1. *Click* [Install AVA](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/0.%20CLICK%20HERE%20to%20install%20AVA%20(Atlas%20Virtual%20Assistant).url) on the Training Hub, the first time only.
-2. *Open* AVA in **Microsoft 365 Copilot** or [**Microsoft Teams**](https://teams.microsoft.com/l/app/10c91140-0196-466e-9b01-02f1e824d747?source=bot-header-share-entrypoint).
+1. *Open* AVA in **Microsoft 365 Copilot** or [**Microsoft Teams**](https://teams.microsoft.com/l/app/10c91140-0196-466e-9b01-02f1e824d747?source=bot-header-share-entrypoint).
 
-   > **NOTE** The **Microsoft Teams** link opens AVA's page in Teams: *click* **Open** to start a chat with AVA.
+   > **NOTE** The **Microsoft Teams** link installs AVA in Teams and opens its page: *click* **Open** to start a chat with AVA.
 
 ## 02 Ask your question
 
