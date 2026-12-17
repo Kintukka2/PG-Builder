@@ -5,7 +5,7 @@
 | QRG (editable source) | [`CLAUDE-Q1001-Get D365 Help from AVA QRG v0.1.docx`](CLAUDE-Q1001-Get%20D365%20Help%20from%20AVA%20QRG%20v0.1.docx) |
 | Markdown preview | [`QRG-Q1001-Get D365 Help from AVA-DRAFT.md`](QRG-Q1001-Get%20D365%20Help%20from%20AVA-DRAFT.md) |
 | Ticket | [ADO 17934](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17934), *QRG Creation - Q1001 - Get D365 Help from AVA* |
-| Status | **Working draft v0.1** (17 December 2026). Approved-source path (PG-Rules 11.6): no SME rounds; next is the PG owner's `/final-check`. |
+| Status | **Ready to publish, v0.1** (17 December 2026), moved by the PG Admin. Approved-source path (PG-Rules 11.6): no SME rounds; `/final-check` at final level: 16 pass, 0 warn, 0 fail. Next: the publisher makes the PDF and publishes it to the Training Hub. |
 | People | PG owner, SME and approver Daniel Moreira (PG Admin; SME and approver for AVA content, D-135); BPO Ken Lee (the General stream default, D-106) |
 | Code | Q1001 (Assigned 2026-12-17 by the PG Admin, 100–109 High-level and general D365 guides, opened for QRGs by D-135; D-129) |
 | Template | QRG master template release 1.1, portrait. Two pages. |
