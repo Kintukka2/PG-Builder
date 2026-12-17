@@ -1,6 +1,6 @@
 # Bank Reconciliation Procedure Guide
 
-> **v1.4: v1.3 as approved by Ken Lee for the R2R BPOs (ADO 10383), on master template 2.4. Ready to publish.**
+> **v1.4: v1.3 as approved by Ken Lee for the R2R BPOs (ADO 10383), on master template 2.4. Published on the Training Hub, 17 December 2026.**
 >
 > Markdown preview of the Word guide [`CLAUDE-410-Bank Reconciliation PG v1.4.docx`](CLAUDE-410-Bank%20Reconciliation%20PG%20v1.4.docx), generated from it. The Word file is the editable source (PG-Rules 2.2); this preview is updated after the Word file changes. Open items are in the [validation register](410-Bank%20Reconciliation-Validation.md).
 >
