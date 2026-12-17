@@ -1,0 +1,54 @@
+Section,Step,Action,Description,Validation
+Bank statement review,1,Open Modules,Navigate from D365 home.,Verify screen and exact control in D365
+Bank statement review,2,Open Treasury Automation Suite,Expand module.,Verify screen and exact control in D365
+Bank statement review,3,Select Import bank statements,Do not confuse with imported transactions.,Verify screen and exact control in D365
+Bank statement review,4,Set view to All,Show imported statements.,Verify screen and exact control in D365
+Bank statement review,5,Select bank account,Use ledger-specific account.,Verify screen and exact control in D365
+Bank statement review,6,Set statement date filter,Choose business day(s) under review.,Verify screen and exact control in D365
+Bank statement review,7,Identify statement number,Skip opening balance record.,Verify screen and exact control in D365
+Bank statement review,8,Open statement,Inspect statement transactions.,Verify screen and exact control in D365
+Bank statement review,9,Locate Amount column,Scroll horizontally if needed.,Verify screen and exact control in D365
+Bank statement review,10,Apply Amount < 0 filter,Show negative debit transactions.,Verify screen and exact control in D365
+Bank statement review,11,Read transaction note,Identify bounce-back/refund/fees/intercompany.,Verify screen and exact control in D365
+Bank statement review,12,Check journal/customer reference,Compare against known payment or outstanding transactions.,Verify screen and exact control in D365
+Bank statement review,13,Determine whether already processed,Avoid duplicate posting.,Verify screen and exact control in D365
+Bank statement review,14,Escalate ambiguous item,Ask lead or collections; do not assume.,Verify screen and exact control in D365
+Bank statement review,15,Manually action unrouted relevant transaction,Exact posting sequence requires demonstration.,Verify screen and exact control in D365
+Direct debit status review,1,Open Create and Send,TAS direct debit file screen.,Verify screen and exact control in D365
+Direct debit status review,2,Identify correct file,"Use entity, journal, format ID and date.",Verify screen and exact control in D365
+Direct debit status review,3,Select file row,Avoid checkbox/grey region if opening details.,Verify screen and exact control in D365
+Direct debit status review,4,Open Line details,Not Select and view.,Verify screen and exact control in D365
+Direct debit status review,5,Locate Last inbound status,Bank response per line.,Verify screen and exact control in D365
+Direct debit status review,6,Filter status to Rejected,Identify rejected lines.,Verify screen and exact control in D365
+Direct debit status review,7,Record rejected customers,Capture reference and amounts.,Verify screen and exact control in D365
+Direct debit status review,8,Check missing/blank status,Escalate when response due.,Verify screen and exact control in D365
+Direct debit status review,9,Repeat daily for three business days,US may require five days.,Verify screen and exact control in D365
+Direct debit status review,10,Open Create a customer payment journal,Locate originating journal.,Verify screen and exact control in D365
+Direct debit status review,11,Select originating journal,Use exact journal number.,Verify screen and exact control in D365
+Direct debit status review,12,Open Lines,Review retained rejected lines.,Verify screen and exact control in D365
+Direct debit status review,13,Open Review,Inspect journal lines.,Verify screen and exact control in D365
+Direct debit status review,14,Open All customers,Validate accepted postings.,Verify screen and exact control in D365
+Direct debit status review,15,Select customer account,Match each accepted payment.,Verify screen and exact control in D365
+Direct debit status review,16,Confirm posting,Document evidence; do not assume from status.,Verify screen and exact control in D365
+Rejection and resubmission,1,Export rejected lines,Filter Last inbound status first.,Verify screen and exact control in D365
+Rejection and resubmission,2,Notify collections officer,"Provide customers, journal, amount, rejection status.",Verify screen and exact control in D365
+Rejection and resubmission,3,Request customer reprocessing authority,Wait for written permission/mandate.,Verify screen and exact control in D365
+Rejection and resubmission,4,Record instruction,Reprocess or cancel/EFT.,Verify screen and exact control in D365
+Rejection and resubmission,5,Regenerate file when required,Validate actual TAS command.,Verify screen and exact control in D365
+Rejection and resubmission,6,Submit for approval,Chris and Arash were named.,Verify screen and exact control in D365
+Rejection and resubmission,7,Notify DD approval chat,Include journal and entity.,Verify screen and exact control in D365
+Rejection and resubmission,8,Check approval status,Identify outstanding approver.,Verify screen and exact control in D365
+Rejection and resubmission,9,Follow up pending approval,Do not assume approval.,Verify screen and exact control in D365
+Rejection and resubmission,10,Submit/post approved file,Exact controls to verify.,Verify screen and exact control in D365
+Rejection and resubmission,11,Monitor inbound response,Restart monitoring window as applicable.,Verify screen and exact control in D365
+Rejection and resubmission,12,Verify customer account posting,Confirm actual posting.,Verify screen and exact control in D365
+Missing inbound file defect,1,Open Create and Send,Show affected file.,Verify screen and exact control in D365
+Missing inbound file defect,2,Locate blank Last inbound status,Confirm processing date elapsed.,Verify screen and exact control in D365
+Missing inbound file defect,3,Capture screenshot,"Include entity, journal number and status.",Verify screen and exact control in D365
+Missing inbound file defect,4,Search existing ADO issue,Use NZ DD 17617 or HKDD where relevant.,Verify screen and exact control in D365
+Missing inbound file defect,5,Open existing issue,Avoid duplicate ticket.,Verify screen and exact control in D365
+Missing inbound file defect,6,Add comment,Describe file and missing response.,Verify screen and exact control in D365
+Missing inbound file defect,7,Attach screenshot,Preserve evidence.,Verify screen and exact control in D365
+Missing inbound file defect,8,Tag triage and DD lead,"Shabnam, Brandon, relevant lead.",Verify screen and exact control in D365
+Missing inbound file defect,9,Monitor resolution,Track until file posts.,Verify screen and exact control in D365
+Missing inbound file defect,10,Verify journal posting,Confirm end-to-end completion.,Verify screen and exact control in D365
