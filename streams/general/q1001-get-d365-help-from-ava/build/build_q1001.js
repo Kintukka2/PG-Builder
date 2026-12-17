@@ -5,7 +5,7 @@
 //
 // The content comes from sources/QRC - Introduction to AVA Atlas Virtual Assistant.pdf (v2.0, 21 August 2026, written and
 // approved by the PG Admin, the SME and approver for AVA content, D-135). The chat example (fig1) is a placeholder until a
-// capture of AVA replaces it (PG Admin, item Q1001-02). The Teams link opens AVA in Teams (PG Admin, Q1001-01).
+// capture of AVA replaces it (PG Admin, item Q1001-02). The Teams link installs and opens AVA in Teams (PG Admin, Q1001-01).
 const fs = require('fs');
 const path = require('path');
 const Q = require('../../../../templates/QRG/build/build.js');
@@ -13,7 +13,6 @@ const { P, box, descriptionBox, heading, fieldTable, stepTable, link, FORM, Para
 
 const DIR = path.join(__dirname, '..');
 const FILE = 'CLAUDE-Q1001-Get D365 Help from AVA QRG v0.1.docx';
-const AVA = 'https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/0.%20CLICK%20HERE%20to%20install%20AVA%20(Atlas%20Virtual%20Assistant).url';
 const TEAMS = 'https://teams.microsoft.com/l/app/10c91140-0196-466e-9b01-02f1e824d747?source=bot-header-share-entrypoint';
 const shot = (name) => fs.readFileSync(path.join(DIR, 'screenshots', name));
 
@@ -21,7 +20,6 @@ function figure(name, w, h, alt) {
   return new Paragraph({ spacing: { before: 120, after: 0 }, children: [new ImageRun({ type: 'png', data: shot(name), transformation: { width: w, height: h }, altText: { title: alt, description: alt, name } })] });
 }
 const ticket = (style) => new ExternalHyperlink({ link: FORM, children: [new TextRun({ text: 'Raise a D365 support ticket', style })] });
-const install = (style) => new ExternalHyperlink({ link: AVA, children: [new TextRun({ text: 'Install AVA', style })] });
 const gap = () => new Paragraph({ spacing: { after: 80 } });
 
 const spec = {
@@ -37,7 +35,7 @@ const spec = {
       link('Raise a D365 support ticket', FORM, 'QRGSidebarLink'), new TextRun(' with the BAU Support team.'),
     ],
     watch: ['AVA does not create or update ADO work items, and does not post, submit or approve anything in D365.'],
-    links: () => [[link('Install AVA', AVA, 'QRGSidebarLink')]],
+    links: () => [[link('AVA in Microsoft Teams', TEAMS, 'QRGSidebarLink')]],
   },
   page1: (w1) => [
     P('QRGTopLine', ['Quick Reference Guide · Q1001 · General']),
@@ -46,9 +44,8 @@ const spec = {
       'AVA passes specialist questions to its ', 'b:specialist agents', ' (FIN, MAP, TAM and WIA), and sends ', 'b:new issues', ' to the support route. It never invents steps or answers outside approved sources.']),
     heading('01', 'Open AVA'),
     stepTable(w1, [
-      { text: ['v:Click', ' ', install('QRGLink'), ' on the Training Hub, the first time only.'] },
       { text: ['v:Open', ' AVA in ', 'b:Microsoft 365 Copilot', ' or ', new ExternalHyperlink({ link: TEAMS, children: [new TextRun({ text: 'Microsoft Teams', style: 'QRGLink', bold: true })] }), '.'], extra: (w) => [
-        ...box(w, ['k:Note', '  The ', 'b:Microsoft Teams', ' link opens AVA’s page in Teams: ', 'v:click', ' ', 'b:Open', ' to start a chat with AVA.']),
+        ...box(w, ['k:Note', '  The ', 'b:Microsoft Teams', ' link installs AVA in Teams and opens its page: ', 'v:click', ' ', 'b:Open', ' to start a chat with AVA.']),
       ] },
     ]),
     heading('02', 'Ask your question'),
