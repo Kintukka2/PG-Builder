@@ -320,5 +320,17 @@
    "to": "902",
    "date": "2026-12-08"
   }
+ ],
+ "qrgs": [
+  {
+   "code": "Q1001",
+   "title": "Get D365 Help from AVA",
+   "file": "QRG - Get D365 Help from AVA.pdf",
+   "library": "D365 Quick Reference Guides",
+   "area": "General",
+   "bpo": "Ken Lee",
+   "published": "2026-12-17",
+   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Quick%20Reference%20Guides/QRG%20-%20Get%20D365%20Help%20from%20AVA.pdf"
+  }
  ]
 }

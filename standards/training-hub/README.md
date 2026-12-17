@@ -1,6 +1,6 @@
 # Training Hub links
 
-The published procedure guides on the Atlas Training Hub, with the link to each one. Every reference in a guide to another PG is a hyperlink to that PG's published file here (D-096). `tools/pg_links.py` reads [`training-hub-pgs.json`](training-hub-pgs.json) to check and add the links.
+The published procedure guides and quick reference guides on the Atlas Training Hub, with the link to each one. Every reference in a guide to another PG is a hyperlink to that PG's published file here (D-096). `tools/pg_links.py` reads [`training-hub-pgs.json`](training-hub-pgs.json) to check and add the links.
 
 | Field | Value |
 |---|---|
@@ -55,3 +55,11 @@ Renamed since the export: **101 Capital Development** is now **901 Capital Devel
 | 500 | Tax | Tax | Gareth Kirkby; Eric Yuen | [500-Tax PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/500-Tax%20PG.pdf) |
 | 901 | Capital Development | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [901-Capital Development PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/901-Capital%20Development%20PG.pdf) |
 | 902 | Asset Leasing | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [902-Asset Leasing PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/902-Asset%20Leasing%20PG.pdf) |
+
+## Quick reference guides
+
+Published QRGs, in the Training Hub library *D365 Quick Reference Guides*. They are kept apart from the PGs in [`training-hub-pgs.json`](training-hub-pgs.json) (under `qrgs`), so the PG link checks are unchanged. Link a QRG by its code and title (PG-Rules 3.5, 11.1).
+
+| Code | Published title | Business area | BPO | Published | Link |
+|---|---|---|---|---|---|
+| Q1001 | Get D365 Help from AVA | General | Ken Lee | 2026-12-17 | [QRG - Get D365 Help from AVA.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Quick%20Reference%20Guides/QRG%20-%20Get%20D365%20Help%20from%20AVA.pdf) |
