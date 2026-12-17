@@ -65,6 +65,8 @@ Quick reference guides (QRGs) get a Q-code (D-128, D-129, [PG-Rules 11.5](../rul
 | Q3602 | Amend the Currency on a PO (Procurement, 360–369 Purchase Orders) | 2026-12-14 | Assigned (2026-12-14) |
 | Q3603 | Close Out Remaining Value on an RLPO (Procurement, 360–369 Purchase Orders) | 2026-12-14 | Assigned (2026-12-14) |
 | Q3101 | Set PO-Exempt Vendors to Cost Invoice in the OCR Tool (P2P, 310–319 Vendor Invoices) | 2026-12-14 | Assigned (2026-12-14) |
+| Q5101 | Run the EU Sales List (Tax, 510–519 Indirect Tax) | 2026-12-17 | Assigned (2026-12-17) |
+| Q5102 | Run the VAT Return for a Settlement Period (Tax, 510–519 Indirect Tax) | 2026-12-17 | Assigned (2026-12-17) |
 
 ## Getting a code (D-112)
 
