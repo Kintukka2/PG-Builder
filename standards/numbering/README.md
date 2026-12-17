@@ -6,7 +6,7 @@ Guide codes and file names for every Procedure Guide (PG) follow these standards
 
 | File | Role |
 |---|---|
-| [`PG_Numbering_Master_Register.json`](PG_Numbering_Master_Register.json) | **The authority.** The single allocation register for all six standards: families, assigned codes, withdrawn codes, historical mappings, the common rules and the Other series. Version 2.5. |
+| [`PG_Numbering_Master_Register.json`](PG_Numbering_Master_Register.json) | **The authority.** The single allocation register for all six standards: families, assigned codes, withdrawn codes, historical mappings, the common rules and the Other series. Version 2.7. |
 | [`CLAUDE-O2C_PG_Numbering_Standard_v2.1.docx`](CLAUDE-O2C_PG_Numbering_Standard_v2.1.docx) | O2C (200-series), the readable view of the register. Version 2.1 records 221 as withdrawn. The `CLAUDE-` prefix comes off when it is published (D-056). |
 | [`P2P_PG_Numbering_Standard_v2.0.docx`](P2P_PG_Numbering_Standard_v2.0.docx) | P2P (300-series, shared) |
 | [`Procurement_PG_Numbering_Standard_v2.0.docx`](Procurement_PG_Numbering_Standard_v2.0.docx) | Procurement (300-series, shared) |
@@ -28,6 +28,7 @@ The PG Admin is Daniel Moreira. The Word standards are views of the register: wh
 | 2.4 | 2026-12-08 | **101 Capital Development and 102 Asset Leasing moved to 901 and 902** on the Training Hub ahead of archiving, and are recorded as historical mappings, so the General family 100-109 has no clash on the Hub (D-116). No Word standard changes. |
 | 2.5 | 2026-12-09 | **431 is renamed Prepaid Expense and Deferrals** (was *Prepaid Expense and Deferral Process*), at the PG Admin's decision (D-122). The R2R Word standard's 431 row changes to match. |
 | 2.6 | 2026-12-12 | **The QRG series** for quick reference guides: Q and four digits, the family's first two digits then a running number (D-128, D-129). The allocation list starts empty; the codes on the QRG mockups are examples. No Word standard changes. |
+| 2.7 | 2026-12-17 | **The General family 100–109 opens for QRG codes** (Q10NN), for quick reference guides for every D365 user; PG codes in the family stay planned (D-102, D-135). `tools/pg_number.py --qrg` allocates from a family marked `qrg_open`. No Word standard changes. |
 
 ## Other series: O-NNNN
 
@@ -67,6 +68,7 @@ Quick reference guides (QRGs) get a Q-code (D-128, D-129, [PG-Rules 11.5](../rul
 | Q3101 | Set PO-Exempt Vendors to Cost Invoice in the OCR Tool (P2P, 310–319 Vendor Invoices) | 2026-12-14 | Assigned (2026-12-14) |
 | Q5101 | Run the EU Sales List (Tax, 510–519 Indirect Tax) | 2026-12-17 | Assigned (2026-12-17) |
 | Q5102 | Run the VAT Return for a Settlement Period (Tax, 510–519 Indirect Tax) | 2026-12-17 | Assigned (2026-12-17) |
+| Q1001 | Get D365 Help from AVA (General, 100–109 High-level and general D365 guides) | 2026-12-17 | Assigned (2026-12-17) |
 
 ## Getting a code (D-112)
 

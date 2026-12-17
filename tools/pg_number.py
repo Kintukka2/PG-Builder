@@ -14,7 +14,8 @@ Claude picks the family (rule "Classify by process outcome"); this script picks 
 
 A code is never proposed when it is assigned or provisional in the register, withdrawn, on hold,
 a former code that has not been released, on the Training Hub, or used by a guide folder in streams/.
-Planned families (for example the 100 series, D-102) are listed but never allocated from.
+Planned families (for example the 100 series, D-102) are listed but never allocated from, except for QRG
+codes in a family marked qrg_open (100-109, D-135).
 A Q-code (PG-Rules 11.5, D-129) is Q, the family's first two digits and a running number from 01. It is never
 proposed when it is in the register's QRG list or used by a QRG folder (streams/<stream>/q<code>-...).
 The PG Admin confirms a Provisional code, which then becomes Assigned.
@@ -96,7 +97,8 @@ def next_other(reg):
 
 
 def next_qrg(reg, fam):
-    if fam.get('status', '').lower().startswith('planned') or 'unallocated' in fam['family'].lower():
+    planned = fam.get('status', '').lower().startswith('planned') and not fam.get('qrg_open')
+    if planned or 'unallocated' in fam['family'].lower():
         sys.exit('No QRG code is allocated from %s. Ask the PG Admin.' % label(fam))
     prefix = 'Q' + str(fam['start'])[:2]
     used = {a['code'].upper(): '%s in the register: %s' % (a.get('status', 'Assigned'), a['title'])

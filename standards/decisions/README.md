@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-132; D-057 never used. The next ID is **D-133**. |
+| IDs | D-001 to D-135; D-057 never used. The next ID is **D-136**. |
 | PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -159,6 +159,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-132 | 2026-12-14 | Headings keep the master template's spacing: an empty paragraph before each Heading 4 and Heading 5 that does not start a page or sit under the Off-system box; `tools/pg_check.py` checks it | Rule | The master template; Before a guide is sent | PG-Rules 2.2 and rule 10 (v1.14); a WARN at draft level, a FAIL at final | [Procurement](../../streams/procurement/Decisions.md#3-decisions-log) |
 | D-133 | 2026-12-14 | PO amendments (340 5.1–5.2) move to 360 Purchase Order Amendments and Maintenance in 340 v3.5, before the two drafts go to the SME and BPO together; 340 links to a 360 placeholder the PG Admin put on the Training Hub, whose link does not change at publication | Record | — | 340 round 1 down to 6 questions, 360 round 1 up to 7; 350 5.1–5.2 move at 350's next update | [Procurement](../../streams/procurement/Decisions.md#3-decisions-log) |
 | D-134 | 2026-12-17 | `/build-qrg` joins the guided commands: a QRG from an SOP or a signed-off PG to a checked v0.1 (code, ADO ticket `QRG Creation - <code> - <title>`, card, register, preview), one QRG or a batch, as the first twelve QRGs were built. `tools/pg_number.py --qrg` proposes and records Q-codes; `templates/QRG/build/add_comments.py` adds a QRG's review comments | Record | Guided commands | `.claude/skills/build-qrg/`; CLAUDE.md; `standards/ado/README.md`; `tools/pg_number.py`; no rule changes | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-135 | 2026-12-17 | The General family 100–109 opens for QRG codes (Q10NN): QRGs for every D365 user that fall in no core stream, starting with Q1001 *Get D365 Help from AVA*. PG codes in the family stay planned (D-102) | Record | Numbering | Register v2.7 (`qrg_open`); `tools/pg_number.py`; the PG Admin is the SME and approver for AVA content | [D365](../../streams/general/Decisions.md#2-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 
