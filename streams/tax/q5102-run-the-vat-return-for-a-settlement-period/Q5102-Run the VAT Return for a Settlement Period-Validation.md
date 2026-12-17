@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | QRG (editable source) | Not drafted yet: blocked (see Status). |
-| Ticket | To be created: *QRG Creation - Q5102 - Run the VAT Return for a Settlement Period* |
+| Ticket | [ADO 17933](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17933), *QRG Creation - Q5102 - Run the VAT Return for a Settlement Period* (linked 2026-12-17) |
 | Status | **Blocked** (17 December 2026), at the PG Admin's decision. The report is a pilot: the Tax team reports from Power BI, the sales side takes calculated VAT instead of the actual VAT from Ntrax, and some mappings and wording are not final. Drafting starts once the VAT logic and mapping fix is in (Q5102-01). |
 | People | PG owner Daniel Moreira; BPO and approver Gareth Kirkby and Eric Yuen (the Tax defaults); SME April Pei (presented the walkthrough); Ciara Brady (Tax SME) to clarify the Tax team's manual steps and review before sign-off |
 | Code | Q5102 (Assigned 2026-12-17, 510–519 Indirect Tax; D-129) |
@@ -53,4 +53,4 @@ None yet.
 
 | Version | Date | What changed |
 |---|---|---|
-| — | 2026-12-17 | Card created, blocked; sources stored. Not drafted. |
+| — | 2026-12-17 | Card created, blocked; sources stored; ADO 17933 linked. Not drafted. |
