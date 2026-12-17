@@ -5,7 +5,7 @@ Who is involved in each stream's procedure guides: the business process owners (
 | Field | Value |
 |---|---|
 | Authority | [`PG_Stakeholder_Register.json`](PG_Stakeholder_Register.json). This page is its readable view; they change together. |
-| Version | 0.4 (2026-12-10): Taran Crowley-Sweet is a Reviewer and SME in P2P and R2R. 0.3 (2026-12-08): PG owners added (D-114) |
+| Version | 0.5 (2026-12-17): April Pei is an SME in Tax as well as O2C. 0.4 (2026-12-10): Taran Crowley-Sweet is a Reviewer and SME in P2P and R2R. 0.3 (2026-12-08): PG owners added (D-114) |
 | PG Admin | Daniel Moreira, as for the [numbering register](../numbering/README.md) |
 | Source | Copilot directory lookups (job titles as listed in Teams) and its stakeholder table of 2 December 2026, reviewed and curated by the PG Admin |
 
@@ -101,6 +101,7 @@ The people who build guides: the assignee on a card and on its ADO ticket, and t
 | Ken Lee | Finance Transformation Leader | Reviewer |
 | Anna Shurapey | Tax Manager - Indirect Tax | SME |
 | Arash Najafi | Collections Manager | SME |
+| April Pei | ERP implementation finance leader | SME |
 | Ciara Brady | Tax Manager - Indirect Tax | SME |
 | Maria Pabalan | Senior Collections Specialist | SME |
 | Ryan Zhang | Tax Manager | SME |

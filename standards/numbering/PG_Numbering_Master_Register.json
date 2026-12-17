@@ -498,6 +498,13 @@
       "area": "Tax",
       "numbering_status": "Assigned",
       "note": "Existing umbrella guide; no content split implied by the family structure"
+    },
+    {
+      "code": "510",
+      "title": "EU Sales List",
+      "area": "Tax",
+      "numbering_status": "Assigned",
+      "note": "Proposed by tools/pg_number.py on 2026-12-17; confirmed by the PG Admin on 2026-12-17 (D-112)."
     }
   ],
   "allocation_holds": [],
