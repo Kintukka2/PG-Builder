@@ -2,11 +2,10 @@
 //
 //   node streams/general/q1001-get-d365-help-from-ava/build/build_q1001.js
 //   python3 templates/QRG/build/fix.py "streams/general/q1001-get-d365-help-from-ava/CLAUDE-Q1001-Get D365 Help from AVA QRG v0.1.docx"
-//   python3 templates/QRG/build/add_comments.py "streams/general/q1001-get-d365-help-from-ava/CLAUDE-Q1001-Get D365 Help from AVA QRG v0.1.docx" streams/general/q1001-get-d365-help-from-ava/build/comments_q1001.json
 //
 // The content comes from sources/QRC - Introduction to AVA Atlas Virtual Assistant.pdf (v2.0, 21 August 2026, written and
 // approved by the PG Admin, the SME and approver for AVA content, D-135). The chat example (fig1) is a placeholder until a
-// capture of AVA replaces it (PG Admin, item Q1001-02).
+// capture of AVA replaces it (PG Admin, item Q1001-02). The Teams link opens AVA in Teams (PG Admin, Q1001-01).
 const fs = require('fs');
 const path = require('path');
 const Q = require('../../../../templates/QRG/build/build.js');
@@ -15,6 +14,7 @@ const { P, box, descriptionBox, heading, fieldTable, stepTable, link, FORM, Para
 const DIR = path.join(__dirname, '..');
 const FILE = 'CLAUDE-Q1001-Get D365 Help from AVA QRG v0.1.docx';
 const AVA = 'https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/0.%20CLICK%20HERE%20to%20install%20AVA%20(Atlas%20Virtual%20Assistant).url';
+const TEAMS = 'https://teams.microsoft.com/l/app/10c91140-0196-466e-9b01-02f1e824d747?source=bot-header-share-entrypoint';
 const shot = (name) => fs.readFileSync(path.join(DIR, 'screenshots', name));
 
 function figure(name, w, h, alt) {
@@ -47,7 +47,9 @@ const spec = {
     heading('01', 'Open AVA'),
     stepTable(w1, [
       { text: ['v:Click', ' ', install('QRGLink'), ' on the Training Hub, the first time only.'] },
-      { text: ['v:Open', ' AVA in ', 'b:Microsoft 365 Copilot', ' or ', 'b:Microsoft Teams', '. ', 'a:[How to open AVA once installed: item Q1001-01]'] },
+      { text: ['v:Open', ' AVA in ', 'b:Microsoft 365 Copilot', ' or ', new ExternalHyperlink({ link: TEAMS, children: [new TextRun({ text: 'Microsoft Teams', style: 'QRGLink', bold: true })] }), '.'], extra: (w) => [
+        ...box(w, ['k:Note', '  The ', 'b:Microsoft Teams', ' link opens AVA’s page in Teams: ', 'v:click', ' ', 'b:Open', ' to start a chat with AVA.']),
+      ] },
     ]),
     heading('02', 'Ask your question'),
     stepTable(w1, [

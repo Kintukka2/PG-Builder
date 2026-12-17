@@ -9,7 +9,7 @@
 | People | PG owner, SME and approver Daniel Moreira (PG Admin; SME and approver for AVA content, D-135); BPO Ken Lee (the General stream default, D-106) |
 | Code | Q1001 (Assigned 2026-12-17 by the PG Admin, 100–109 High-level and general D365 guides, opened for QRGs by D-135; D-129) |
 | Template | QRG master template release 1.1, portrait. Two pages. |
-| Items | 1 open and blocking (Q1001-01), with its note to the author and review comment. 1 non-blocking (Q1001-02). |
+| Items | None blocking. 1 open, non-blocking (Q1001-02). Q1001-01 closed. No notes to the author or review comments. |
 | Last updated | 2026-12-17 |
 
 This file is the QRG's question log (PG-Rules 6.1). Item IDs are stable and never reused. Each open item that still needs an answer has one Word review comment at the place it matters most, starting with its ID (6.3).
@@ -23,6 +23,7 @@ This file is the QRG's question log (PG-Rules 6.1). Item IDs are stable and neve
 | [*QRC – Introduction to AVA (Atlas Virtual Assistant)*](sources/QRC%20-%20Introduction%20to%20AVA%20Atlas%20Virtual%20Assistant.pdf), v2.0, 21 August 2026, owner Atlas Program, written and approved by the PG Admin (11.6, D-135). Its source of truth is the AVA Detailed Design Document. | Where AVA is available (5.1); the suggested prompts and an example request (5.2); the single clarifying question (2, 4.1); what a documented answer contains (5.3); the routing table and what each agent does and does not do (3, 4, 6); the support destinations and when AVA redirects (7, 7.1, 7.2); the boundaries in Watch out (2.1, 10.1). |
 | [AVA chat example](sources/AVA%20chat%20example.png), supplied by the PG Admin with the QRC | Figure 1, as a placeholder (Q1001-02). |
 | Training Hub list ([`standards/training-hub/`](../../../standards/training-hub/README.md)) | The *Install AVA* link: *0. CLICK HERE to install AVA (Atlas Virtual Assistant)*. |
+| The PG Admin, 17 December 2026 (chat), with a screenshot of AVA's app page in Teams | Section 01 > step 2 stands as written; **Microsoft Teams** links to AVA's Teams app; the page opens with an **Open** button (Q1001-01). |
 
 ## 2. Drafting decisions
 
@@ -49,7 +50,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 
 | ID | Item to confirm | Location | Priority | Route | Status |
 |---|---|---|---|---|---|
-| Q1001-01 | How to open AVA once installed. The QRC says AVA is available through Microsoft 365 Copilot and Microsoft Teams, and the Training Hub has the installer, but neither gives the steps (where AVA appears in Teams or Copilot, and what it is called there). | Section 01 > step 2 (ACTION note and review comment) | B | PG owner (the AVA SME). | Open |
+| Q1001-01 | How to open AVA once installed. The QRC says AVA is available through Microsoft 365 Copilot and Microsoft Teams, and the Training Hub has the installer, but neither gives the steps. | Section 01 > step 2 | B | PG owner (the AVA SME). | Closed 2026-12-17: the PG Admin confirmed step 2 as written; **Microsoft Teams** links to AVA's Teams app, and a Note says to click **Open** on AVA's page, from the PG Admin's screenshot. |
 | Q1001-02 | Figure 1 is a placeholder: replace it with a capture of AVA in Teams or Copilot, cropped, with no person's name (3.7, 4.1). The placeholder cites the former code 303. | Section 02 > step 3 > figure 1 | N | PG owner, when a capture is available. | Open |
 
 ---
@@ -66,4 +67,4 @@ Release 1.x of the QRG template has no version history table, so versions are re
 
 | Version | Date | What changed |
 |---|---|---|
-| 0.1 | 2026-12-17 | First draft, from the QRC v2.0. Two pages. |
+| 0.1 | 2026-12-17 | First draft, from the QRC v2.0. Two pages. Before it went out: Q1001-01 closed, with the Teams link and the Open note in section 01 (the version keeps its number, 5.5). |

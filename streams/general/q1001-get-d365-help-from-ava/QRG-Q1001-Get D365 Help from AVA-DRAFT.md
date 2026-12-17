@@ -17,8 +17,10 @@ QUICK REFERENCE GUIDE · Q1001 · GENERAL
 
 ## 01 Open AVA
 
-1. *Click* Install AVA on the Training Hub, the first time only.
-2. *Open* AVA in **Microsoft 365 Copilot** or **Microsoft Teams**. ==[How to open AVA once installed: item Q1001-01]==
+1. *Click* [Install AVA](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/0.%20CLICK%20HERE%20to%20install%20AVA%20(Atlas%20Virtual%20Assistant).url) on the Training Hub, the first time only.
+2. *Open* AVA in **Microsoft 365 Copilot** or [**Microsoft Teams**](https://teams.microsoft.com/l/app/10c91140-0196-466e-9b01-02f1e824d747?source=bot-header-share-entrypoint).
+
+   > **NOTE** The **Microsoft Teams** link opens AVA's page in Teams: *click* **Open** to start a chat with AVA.
 
 ## 02 Ask your question
 
