@@ -7,7 +7,7 @@ A quick reference guide (QRG) is a short, scannable guide to one task: the steps
 | [`QRG_Word_Template-MASTER TEMPLATE.docx`](QRG_Word_Template-MASTER%20TEMPLATE.docx) | The portrait master. Current release: **1.1**. |
 | [`QRG_Word_Template-MASTER TEMPLATE (Landscape).docx`](QRG_Word_Template-MASTER%20TEMPLATE%20(Landscape).docx) | The landscape master, the same layout and styles on A4 landscape. Current release: **1.1**. |
 | [`Preview-TEMPLATE.md`](Preview-TEMPLATE.md) | The Markdown preview a new QRG starts with. |
-| [`build/`](build/) | The source both masters are built from: `build.js` and `fix.py`, with the white logo. Change the masters there, never by hand. `build.js` also exports `qrgDocument()` and the components, so a QRG can be built from the same parts (see Q3401's `build/`). |
+| [`build/`](build/) | The source both masters are built from: `build.js` and `fix.py`, with the white logo. Change the masters there, never by hand. `build.js` also exports `qrgDocument()` and the components, so a QRG can be built from the same parts (see Q3401's `build/`). `add_comments.py` adds a QRG's review comments, anchored round its ACTION notes, after `fix.py`. `/build-qrg` builds a QRG this way (D-134). |
 
 The design was settled on the [QRG mockups canvas](https://claude.ai/artifact/CndN7uuV6b5NjsDfBUgGu2): directions C (page 1) and C3 (later pages).
 

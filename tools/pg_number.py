@@ -8,10 +8,15 @@ Claude picks the family (rule "Classify by process outcome"); this script picks 
   python3 tools/pg_number.py --other                    next O-number (documents that are not guides)
   python3 tools/pg_number.py --family 220 --record "Title" --area O2C
                                                         also writes it to the register as Provisional
+  python3 tools/pg_number.py --qrg 340                  next free QRG code (Q-code) in the family holding 340
+  python3 tools/pg_number.py --qrg 340 --record "Title" --area Procurement --source "SOP name"
+                                                        also writes it to qrg_series.allocations as Provisional
 
 A code is never proposed when it is assigned or provisional in the register, withdrawn, on hold,
 a former code that has not been released, on the Training Hub, or used by a guide folder in streams/.
 Planned families (for example the 100 series, D-102) are listed but never allocated from.
+A Q-code (PG-Rules 11.5, D-129) is Q, the family's first two digits and a running number from 01. It is never
+proposed when it is in the register's QRG list or used by a QRG folder (streams/<stream>/q<code>-...).
 The PG Admin confirms a Provisional code, which then becomes Assigned.
 """
 import argparse, datetime, json, os, re, sys
@@ -90,11 +95,34 @@ def next_other(reg):
     return 'O-%04d' % ((max(taken) if taken else 0) + 1)
 
 
+def next_qrg(reg, fam):
+    if fam.get('status', '').lower().startswith('planned') or 'unallocated' in fam['family'].lower():
+        sys.exit('No QRG code is allocated from %s. Ask the PG Admin.' % label(fam))
+    prefix = 'Q' + str(fam['start'])[:2]
+    used = {a['code'].upper(): '%s in the register: %s' % (a.get('status', 'Assigned'), a['title'])
+            for a in reg.get('qrg_series', {}).get('allocations', [])}
+    if os.path.isdir(STREAMS):
+        for stream in os.listdir(STREAMS):
+            p = os.path.join(STREAMS, stream)
+            if os.path.isdir(p):
+                for d in os.listdir(p):
+                    m = re.match(r'(q\d{4})-', d, re.I)
+                    if m:
+                        used.setdefault(m.group(1).upper(), 'QRG folder streams/%s/%s' % (stream, d))
+    for n in range(1, 100):
+        code = '%s%02d' % (prefix, n)
+        if code not in used:
+            return code, {c: w for c, w in used.items() if c.startswith(prefix) and c < code}
+    sys.exit('%s has no free QRG number. Ask the PG Admin.' % label(fam))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--families', nargs='?', const='', metavar='STREAM')
     ap.add_argument('--family')
     ap.add_argument('--other', action='store_true')
+    ap.add_argument('--qrg', metavar='FAMILY', help='a QRG code (Q-code) in this family')
+    ap.add_argument('--source', help='the QRG source, for --qrg --record')
     ap.add_argument('--record', metavar='TITLE')
     ap.add_argument('--area', help='stream for --record, for example O2C')
     ap.add_argument('--json', action='store_true')
@@ -112,8 +140,32 @@ def main():
         code = next_other(reg)
         print(json.dumps({'code': code, 'series': 'Other'}) if a.json else 'Next O-number: %s' % code)
         return
+    if a.qrg:
+        fam = find_family(reg, a.qrg)
+        code, skipped = next_qrg(reg, fam)
+        famname = '%d-%d %s' % (fam['start'], fam['end'], fam['family'])
+        if a.json:
+            print(json.dumps({'code': code, 'family': famname, 'skipped': skipped}))
+        else:
+            print('Next free QRG code in %s: %s' % (label(fam), code))
+            for c, why in sorted(skipped.items()):
+                print('  %s skipped: %s' % (c, why))
+        if a.record:
+            if not a.area:
+                sys.exit('--record needs --area')
+            entry = {'code': code, 'title': a.record, 'family': famname, 'area': a.area}
+            if a.source:
+                entry['source'] = a.source
+            entry.update({'allocated': datetime.date.today().isoformat(), 'owner': reg.get('owner', ''),
+                          'status': 'Provisional', 'note': 'Proposed by Claude; the PG Admin confirms it (D-129).'})
+            reg.setdefault('qrg_series', {}).setdefault('allocations', []).append(entry)
+            with open(REG, 'w', encoding='utf-8', newline='\r\n') as f:  # the register uses CRLF
+                json.dump(reg, f, indent=2, ensure_ascii=False)
+                f.write('\n')
+            print('Recorded %s %s as Provisional in the register\'s QRG list. Add its row to the README table.' % (code, a.record))
+        return
     if not a.family:
-        ap.error('give --family, --other or --families')
+        ap.error('give --family, --other, --qrg or --families')
     fam = find_family(reg, a.family)
     code, used = next_code(reg, fam)
     skipped = {c: why for c, why in used.items() if c.isdigit() and fam['start'] <= int(c) < int(code)}
