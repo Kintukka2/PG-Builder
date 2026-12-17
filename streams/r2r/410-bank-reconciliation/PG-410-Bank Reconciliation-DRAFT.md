@@ -1,6 +1,6 @@
 # Bank Reconciliation Procedure Guide
 
-> **WORKING DRAFT v1.3. Not validated or approved.**
+> **v1.3: approved for publication by Ken Lee for the R2R BPOs (ADO 10383), on master template 2.4.**
 >
 > Markdown preview of the Word guide [`CLAUDE-410-Bank Reconciliation PG v1.3.docx`](CLAUDE-410-Bank%20Reconciliation%20PG%20v1.3.docx), generated from it. The Word file is the editable source (PG-Rules 2.2); this preview is updated after the Word file changes. Open items are in the [validation register](410-Bank%20Reconciliation-Validation.md).
 >
@@ -104,7 +104,7 @@ You need D365 access to the bank module and TAS where applicable, the required j
 
 ##### New bank account readiness
 
-System Administration manages bank account setup and the approved reconciliation configuration. Before the first reconciliation, confirm that the bank account exists in D365 and that its assigned method is available. Raise missing setup with the BAU Support team through the D365 issue form. Do not create an alternative reconciliation method or maintain e-banking details as part of this process.
+System Administration manages bank account setup and the approved reconciliation configuration. Before the first reconciliation, confirm that the bank account exists in D365 and that its assigned method is available. [Raise a D365 support ticket](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hTlJi7ThlUut5pisr9vbAW3nO37qt5xOuxzkvF2Oy7BUNzZWVEhZMzBDWjFPRlNQVEFGVVpSNjJRUiQlQCN0PWcu) with the BAU Support team for any missing setup. Do not create an alternative reconciliation method or maintain e-banking details as part of this process.
 
 **How to know which bank reconciliation method to use?**
 
@@ -118,7 +118,7 @@ Bank statement → D365 bank records → Bank Reconciler checks and matches → 
 
 Receipting and Accounts Payable postings → D365 bank transactions → the same reconciliation. The Bank Reconciler depends on both a complete statement and complete operational postings; one does not replace the other.
 
-TAS receives bank statements automatically each day. Configured rules compare imported items with open invoices, payments and ledger accounts and generate proposals where a rule applies. The Bank Reconciler reviews those proposals before posting. A missing or incomplete statement prevents a reliable reconciliation: raise it promptly with the BAU Support team through the D365 issue form and resolve the import issue before continuing.
+TAS receives bank statements automatically each day. Configured rules compare imported items with open invoices, payments and ledger accounts and generate proposals where a rule applies. The Bank Reconciler reviews those proposals before posting. A missing or incomplete statement prevents a reliable reconciliation: [Raise a D365 support ticket](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hTlJi7ThlUut5pisr9vbAW3nO37qt5xOuxzkvF2Oy7BUNzZWVEhZMzBDWjFPRlNQVEFGVVpSNjJRUiQlQCN0PWcu) with the BAU Support team promptly, and resolve the import issue before continuing.
 
 ##### Journal processing shared by all methods
 
@@ -154,11 +154,9 @@ Bank reconciliation is dependent on several upstream operational processes. The 
 
 **TAS** is **SK Soft**'s automation product integrated within D365 that handles bank reconciliation.
 
-**Bank statements are automatically loaded into D365 daily** through **BankFabric**, which securely imports statement files directly from the banks.  If any statements are missing, raise it with the BAU Support team through the D365 issue form as soon as the issue is identified.
+**Bank statements are automatically loaded into D365 daily** through **BankFabric**, which securely imports statement files directly from the banks.  If any statements are missing, report it as soon as the issue is identified: [Raise a D365 support ticket](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hTlJi7ThlUut5pisr9vbAW3nO37qt5xOuxzkvF2Oy7BUNzZWVEhZMzBDWjFPRlNQVEFGVVpSNjJRUiQlQCN0PWcu) with the BAU Support team.
 
-Once imported, **TAS applies a set of configured automation rules** to evaluate the transactions and compare statement items against open invoices, payments, and GL accounts. When matching criteria are met, TAS automatically generates settlement and journal entry proposals based on the defined rules.
-
-Bank reconciler then reviews these proposed matches and journals within D365 and will either proceed with posting of the proposed journal or manually post a corrected journal. Once posted, the settlements and journals post directly to the GL, completing the reconciliation.
+Once imported, **TAS applies a set of configured automation rules** to evaluate the transactions and compare statement items against open invoices, payments, and GL accounts. When matching criteria are met, TAS automatically generates settlement and journal entry proposals based on the defined rules.  Bank reconciler then reviews these proposed matches and journals within D365 and will either proceed with posting of the proposed journal or manually post a corrected journal. Once posted, the settlements and journals post directly to the GL, completing the reconciliation.
 
 TAS is the **primary method** for bank reconciliation, because,
 
@@ -166,17 +164,6 @@ TAS is the **primary method** for bank reconciliation, because,
 - All bank file transmission is secure, with data encrypted end-to-end via BankFabric
 - It's rule-based, meaning matches follow the defined criteria set
 - The method supports efficacy, with relevant automation rules being set, this reduces manual matching time and minimizing errors. TAS is integrated within so there's no need to switch between multiple systems
-
-Use the reconciliation method assigned to the bank account. Do not change the method without the required review and approval.
-
-##### Match indicators
-
-| Match indicator | System status | What this means |
-|---|---|---|
-| **Green** | Fully matched | The bank transaction has already been matched and posted. |
-| **Yellow** | Journal created, not posted | TAS has generated a journal from the bank transaction, but it has not been posted to the ledger yet. |
-| **Blue** | Proposed settlement, confirmation required | TAS has identified a possible settlement, for example a customer payment, that has not been confirmed or posted. |
-| **Red** | No match found | No proposed journal has been generated by TAS. Manual investigation is required. |
 
 ##### Responsibility
 
@@ -190,10 +177,19 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 
 | Step | Description |
 |---|---|
-| [1.1 Review the Bank Statement](#11-review-the-bank-statement) | Confirm the correct statement was imported, verify statement balances, and identify unmatched transactions requiring further action. |
-| [1.2 Review and Post Proposed Journals](#12-review-and-post-proposed-journals) | Review each proposed journal for correct accounts, dimensions, tax treatment, and amounts; correct or remove invalid lines before posting. |
-| [1.3 Match Posted Transactions](#13-match-posted-transactions) | Match statement items to posted manual journals, direct debits, vendor payments, and other operational transactions, resolving any differences. |
-| [1.4 Complete TAS Reconciliation](#14-complete-tas-reconciliation) | Confirm all statement items are matched and the unreconciled balance and unmatched count are zero, then reconcile the statement and complete the required reporting in [5. Run and Review Bank Reconciliation Reports](#5-run-and-review-bank-reconciliation-reports). |
+| [1.1 Review the Bank Statement](#11-review-the-bank-statement) | On the **Process bank statements** page, set the **Bank Statement filters** for the account and statement and click **Apply filter**, then check that the **Imported transactions** amount equals the **Unreconciled balance** and **Unmatched balance**. Review each imported transaction's **Amount**, **Note Description** and **Match indicator**.<br>**Output:** the statement's balances are checked, and the transactions that need journal review or matching are identified. |
+| [1.2 Review and Post Proposed Journals](#12-review-and-post-proposed-journals) | From **Imported transactions**, open the proposed journal through its **Journal batch number** link and click **Lines**. Check every voucher's accounts, financial dimensions, tax code, amount and description, correct or delete incorrect lines, then **Post** the verified journal.<br>**Output:** correct proposals are posted, and any remaining manual matching or rule maintenance is identified. |
+| [1.3 Match Posted Transactions](#13-match-posted-transactions) | On **Process bank statements**, select the imported transaction, open **Transaction reconciliation** and select the posted journals, direct debits or vendor payment batches that make up the bank amount, using the AR spreadsheet or the AP EFT+ audit report. When the **Difference** is **0.00**, click **Post**.<br>**Output:** posted transactions are matched to the bank statement, ready for final reconciliation. |
+| [1.4 Complete TAS Reconciliation](#14-complete-tas-reconciliation) | On **Process bank statements**, confirm that every statement item is matched, the **Unreconciled balance** is **0.00** and the **Unmatched count** is **0**, then click **Reconcile statement** and **OK**.<br>**Output:** the TAS statement is reconciled and locked; continue with the reports in [5. Run and Review Bank Reconciliation Reports](#5-run-and-review-bank-reconciliation-reports). |
+
+##### Match indicators
+
+| Match indicator | System status | What this means |
+|---|---|---|
+| **Green** | Fully matched | The bank transaction has already been matched and posted. |
+| **Yellow** | Journal created, not posted | TAS has generated a journal from the bank transaction, but it has not been posted to the ledger yet. |
+| **Blue** | Proposed settlement, confirmation required | TAS has identified a possible settlement, for example a customer payment, that has not been confirmed or posted. |
+| **Red** | No match found | No proposed journal has been generated by TAS. Manual investigation is required. |
 
 #### 1.1 Review the Bank Statement
 
@@ -208,7 +204,7 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 | 4. *Populate* the **Bank Statement filters**. | Apply the relevant filters to the **Bank Statement filters.**<br>*Field \| What to do*<br>**Reconciled**: Set to Unreconciled.<br>**Matched**: Set to Unmatched.<br>**Reconciliation view**: Set to All accounts.<br>**Confidence level**: Set to All.<br>**Company**: Choose the bank account’s company.<br>**Bank account**: Choose the account being reconciled.<br>**Bank statement**: Choose the required statement. This will refresh the page and display the unmatched transactions of the bank selected.<br>**eBankRec customer group id**: Leave blank. |
 | 5. *Click* **Apply filter**. | The system should automatically update the **Bank statement balance** below. However to ensure this step is done correctly, clicking Apply filter will force this update. |
 | 6. *Check* the **Bank statement balance** section is updated. | Once the above filters have been populated and Apply filter has been clicked, the Bank statement balance section will have the relevant reconciliation information. |
-| 7. *Confirm* that the **Imported transactions > Amount** equals the **Unreconciled / Unmatched balances**. | Review the **Imported transactions** to confirm that the **Amount** total equals the **Unreconciled balance** and **Unmatched balance**.<br>**Note:** If the balances do not agree, stop and raise it with the **BAU Support team** through the **D365 issue form**. |
+| 7. *Confirm* that the **Imported transactions > Amount** equals the **Unreconciled / Unmatched balances**. | Review the **Imported transactions** to confirm that the **Amount** total equals the **Unreconciled balance** and **Unmatched balance**.<br>**Note:** If the balances do not agree, stop: [Raise a D365 support ticket](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hTlJi7ThlUut5pisr9vbAW3nO37qt5xOuxzkvF2Oy7BUNzZWVEhZMzBDWjFPRlNQVEFGVVpSNjJRUiQlQCN0PWcu) with the **BAU Support team**. |
 | 8. *Select* an **Imported Transaction**. | Select a line in the Imported transactions grid to reconcile. |
 | 9. *Review* the **Amount**. | Check the bank transaction amount. |
 | 10. *Review* the **Note Description**. | Identify the transaction’s nature and operational owner. |
@@ -221,7 +217,7 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 
 | **Action** | **Description** |
 |---|---|
-| *PROCESS START* (light blue) | Pre-requisites:<br>• The statement has passed 1.1.<br>• A proposed journal exists for the selected imported transaction.<br>• The user has the required journal access.<br>Responsibility:<br>• Bank Reconciler. |
+| *PROCESS START* (light blue) | Pre-requisites:<br>• The statement has passed [1.1 Review the Bank Statement](#11-review-the-bank-statement)<br>• A proposed journal exists for the selected imported transaction.<br>Responsibility:<br>• Bank Reconciler. |
 | 1. *OPTIONAL: Add* the **Journal batch number** column. | Check whether **Imported transactions** shows the **Journal batch number** column:<br>**If…**: ***Then…***<br>**The column is not shown.**: *Click* the **Vertical Ellipsis**. *Click* **Insert column**. *Select* **Journal batch number**. *Click* **Update**.<br>**The column is shown.**: Continue to step 2. |
 | 2. *Click* the **Journal Batch Number link**. | Scroll right in **Imported transactions** to the **Journal batch number** column, then click the link to open the proposed journal for the selected transaction. If no journal proposal exists, continue with [1.2.1 When no proposed journal exists](#121-when-no-proposed-journal-exists). |
 | 3. *Click* **Lines**. | Click Lines to view the proposed journal and journal lines. |
@@ -245,9 +241,7 @@ Use the reconciliation method assigned to the bank account. Do not change the me
 | 21. *Confirm* the **Posting Result**. | The voucher is recorded and normally matches automatically. Use 1.3 for transactions still requiring matching. |
 | *STEP COMPLETE* (light blue) | Outcomes:<br>• Correct proposals are posted.<br>• Remaining manual matching or rule-maintenance needs are identified. |
 
-> **Note:** **Automation rule maintenance**
-
-> **Note:** A proposal needing correction can indicate that its TAS rule requires updating. No proposal can indicate that no rule exists for that transaction type. Refer the requirement to the D365 TAS responsible person. Complete the required manual posting using the shared journal guidance; do not wait for a rule change to create a duplicate proposal.
+> **Note:** **Automation rule maintenance:** A proposal needing correction can indicate that its TAS rule requires updating. No proposal can indicate that no rule exists for that transaction type. Refer the requirement to the D365 TAS responsible person. Complete the required manual posting using the shared journal guidance; do not wait for a rule change to create a duplicate proposal.
 
 #### 1.2.1 When no proposed journal exists
 
@@ -321,9 +315,9 @@ Prepare bank statements using the approved BAI2 Reconstructor, import and valida
 
 | Step | Description |
 |---|---|
-| [2.1 Prepare the BAI2 File](#21-prepare-the-bai2-file) | Download the bank statement data, map and validate it in the approved BAI2 Reconstructor, and generate the BAI2 file or ZIP for import. |
-| [2.2 Import and Confirm Bank Statements](#22-import-and-confirm-bank-statements) | Import the BAI2 file into D365, validate the statements in chronological order, resolve any errors, and confirm them for reconciliation. |
-| [2.3 Match and Complete the Monthly Worksheet](#23-match-and-complete-the-monthly-worksheet) | Create or reopen the monthly worksheet, match imported statement transactions to posted D365 transactions, resolve outstanding items, and mark the reconciliation as complete. |
+| [2.1 Prepare the BAI2 File](#21-prepare-the-bai2-file) | Outside D365, download the bank statements from the bank portal. In the **BAI2 Reconstructor** workbook, confirm the **Bank Accounts** details, populate the **Transaction Data Drop**, click **Run BaiGen** and check the output details; put more than one generated file into a ZIP file.<br>**Output:** a BAI2 file, or a ZIP file of them, ready to import in 2.2. |
+| [2.2 Import and Confirm Bank Statements](#22-import-and-confirm-bank-statements) | On the **Bank statements** page, click **Import statement**, set **Import statement for multiple bank accounts** to **Yes** and **Statement format** to **CSV-to-BAI**, and upload the file. Then **Validate** and **Confirm** the imported statements in chronological order.<br>**Output:** the statements are imported, validated and confirmed, ready for the monthly worksheet. |
+| [2.3 Match and Complete the Monthly Worksheet](#23-match-and-complete-the-monthly-worksheet) | On the **Bank reconciliation** page, create or open the month's reconciliation record (**Bank account**, **Cut-off date**) and open the **Worksheet**. **Match** each bank statement transaction with its posted bank transaction, arranging any missing journal first, then click **Mark as reconciled**.<br>**Output:** the month's Advanced reconciliation is marked as reconciled. |
 
 #### 2.1 Prepare the BAI2 File
 
@@ -366,7 +360,7 @@ Prepare bank statements using the approved BAI2 Reconstructor, import and valida
 | 13. *Confirm* the **Statement Status** is **Open**. | Imported statements appear on Bank statements pending review. |
 | 14. *Select* the **Statements** to validate. | Work in chronological order, including when selecting more than one statement. |
 | 15. *Click* **Validate**. | Run the statement checks. |
-| 16. *Confirm* **Statement passes validation**. | Resolve validation errors before continuing. Duplicate statements cannot pass validation; use 4.5 to remove an Open duplicate. Raise other errors with the BAU Support team through the D365 issue form. |
+| 16. *Confirm* **Statement passes validation**. | Resolve validation errors before continuing. Duplicate statements cannot pass validation; use 4.5 to remove an Open duplicate. For any other error: [Raise a D365 support ticket](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=hTlJi7ThlUut5pisr9vbAW3nO37qt5xOuxzkvF2Oy7BUNzZWVEhZMzBDWjFPRlNQVEFGVVpSNjJRUiQlQCN0PWcu) with the BAU Support team. |
 | 17. *Select* the validated **Statements**. | Select the statements ready to become reconciliation sources. |
 | 18. *Click* **Confirm**. | Confirm the selected statements. |
 | 19. *Confirm* **Status** is **Confirmed**. | The statements become the reconciliation source and are generally locked from editing. |
@@ -425,8 +419,8 @@ Obtain the bank transaction listing and closing balance, then create or reopen t
 
 | Step | Description |
 |---|---|
-| [3.1 Obtain the Bank Statement](#31-obtain-the-bank-statement) | Download the bank transaction listing in CSV or Excel format and obtain the closing balance as at the statement date for comparison with D365. |
-| [3.2 Clear Transactions and Reconcile the Account](#32-clear-transactions-and-reconcile-the-account) | Create or reopen the statement, enter the statement date and closing balance, clear matching D365 transactions, resolve outstanding items, and reconcile once the difference is zero. |
+| [3.1 Obtain the Bank Statement](#31-obtain-the-bank-statement) | Outside D365, download the bank transaction listing from the bank portal in CSV or Excel format, and obtain the bank's closing balance at the statement date.<br>**Output:** the transaction listing and closing balance, ready for 3.2. |
+| [3.2 Clear Transactions and Reconcile the Account](#32-clear-transactions-and-reconcile-the-account) | On the **Bank accounts** page, open the account's **Account reconciliation** and create the statement with its **Bank statement date**, **Bank statement** and **Ending balance**. In **Transactions**, **Mark selected as cleared** each D365 transaction on the bank listing, and when the **Unreconciled balance** is **0.00**, click **Reconcile account**.<br>**Output:** the Simple statements are reconciled through month-end. |
 
 #### 3.1 Obtain the Bank Statement
 
@@ -494,11 +488,11 @@ Remove incorrect TAS or Advanced matches, reverse completed reconciliations when
 
 | Step | Description |
 |---|---|
-| [4.1 Unmatch TAS Proposals and Receipts](#41-unmatch-tas-proposals-and-receipts) | Remove an incorrect match between a TAS statement transaction and a proposed-rule journal or customer receipt, then correct and rematch the transaction. |
-| [4.2 Remove Other TAS Matches](#42-remove-other-tas-matches) | Remove an incorrect TAS match involving a vendor payment, direct debit, or manual journal, then select the correct posted transaction. |
-| [4.3 Unmatch Advanced Transactions](#43-unmatch-advanced-transactions) | Remove an incorrect match from the Advanced reconciliation worksheet, correct the affected entries, and rematch them through the monthly worksheet. |
-| [4.4 Reverse a Reconciliation](#44-reverse-a-reconciliation) | Reopen a completed TAS or Advanced reconciliation when corrections are required, then correct, rematch, and complete the reconciliation again. |
-| [4.5 Delete an Open Duplicate Statement](#45-delete-an-open-duplicate-statement) | Delete an unconfirmed duplicate Advanced bank statement that remains in Open status and prevents statement validation. |
+| [4.1 Unmatch TAS Proposals and Receipts](#41-unmatch-tas-proposals-and-receipts) | On **Process bank statements**, set **Reconciled** and **Matched** to **All**, select the statement and the matched transaction, and open the **Click-n-match workbench**. Deselect the incorrect match and click **Yes** at the Unmatch prompt.<br>**Output:** the transaction is **Not matched**, ready to correct and rematch; the original journal is not reversed. |
+| [4.2 Remove Other TAS Matches](#42-remove-other-tas-matches) | On **Process bank statements**, set **Reconciled** and **Matched** to **All**, select the statement and the matched vendor payment, direct debit or manual journal, and click **Remove match**.<br>**Output:** the match is removed, ready for correction and rematching. |
+| [4.3 Unmatch Advanced Transactions](#43-unmatch-advanced-transactions) | On the **Bank reconciliation** page, open the record's **Worksheet**, select the incorrect match under **Matched transactions** and click **Unmatch**.<br>**Output:** the entries are unmatched, ready to correct and rematch in 2.3. |
+| [4.4 Reverse a Reconciliation](#44-reverse-a-reconciliation) | For TAS, select the statement on **Process bank statements** and click **Reverse reconciliation** (4.4.1). For the Advanced method, set **Show** to **Reconciled** on the **Bank reconciliation** page, select the record, click **Reverse reconciliation** and then **Yes** (4.4.2).<br>**Output:** the reconciliation is reopened for correction, then reconciled again. |
+| [4.5 Delete an Open Duplicate Statement](#45-delete-an-open-duplicate-statement) | On the **Bank statements** page, select the duplicate statement, check that its **Status** is **Open**, and click **Delete**.<br>**Output:** the Open duplicate is removed, and validation continues in chronological order. |
 
 > **Note:** **Posted TAS proposals**
 
@@ -638,11 +632,11 @@ Run bank reconciliation reports to support vendor-payment matching, weekly monit
 
 | Step | Description |
 |---|---|
-| [5.1 AP EFT+ Audit Report](#51-ap-eft-audit-report) | Use this report to identify the individual invoices included in a vendor-payment batch. It is particularly useful when matching multiple batches or investigating differences between invoice totals and bank payments. |
-| [5.2 Review Bank/GL Statement Reconciliation](#52-review-bankgl-statement-reconciliation) | Run this inquiry weekly to review bank reconciliation status across bank accounts and entities. It shows bank-account balances and unreconciled amounts, supporting follow-up before month-end closing. |
-| [5.3 Run the TAS Bank Account Reconciliation Summary](#53-run-the-tas-bank-account-reconciliation-summary) | Run this report as month-end evidence that the bank balance in the ledger reconciles with the bank-statement balance at the end of the period. |
-| [5.4 Run the Advanced Month-End Reconciliation Report](#54-run-the-advanced-month-end-reconciliation-report) | Run this report as month-end evidence that the bank-statement balance agrees with the ledger balance at the reporting cutoff. |
-| [5.5 Run the Simple Month-End Date Range Summary](#55-run-the-simple-month-end-date-range-summary) | Run this report for the completed month-end statement to support the balance-sheet reconciliation. |
+| [5.1 AP EFT+ Audit Report](#51-ap-eft-audit-report) | Open the **AP EFT+ audit report**, click **Filter** under **Records to include**, enter the **File number** and the bank **Account**, and click **OK**. Compare the invoice breakdown with the bank transaction, and investigate any difference.<br>**Output:** the invoices in each payment batch, and any differences, are identified for matching in 1.3. |
+| [5.2 Review Bank/GL Statement Reconciliation](#52-review-bankgl-statement-reconciliation) | Weekly, open **Bank/GL statement reconciliation**, set **View** to **All**, filter by **Company** or leave it blank, and click **Apply filter**. Check that each account's balances agree, that **Statement trans not matched** and **Bank transactions not cleared on statement date** are zero, and that **Difference** is zero.<br>**Output:** the reconciliation status is reviewed, and the items to follow up before month-end are identified. |
+| [5.3 Run the TAS Bank Account Reconciliation Summary](#53-run-the-tas-bank-account-reconciliation-summary) | At month-end, run the **Bank account reconciliation summary** for the **Bank account** and **End date**, with the three detail options set to **Yes**. Check the ending balance and that there is no unreconciled balance or variance, then save the report as a PDF in SharePoint and notify the Ledger Owner.<br>**Output:** the reviewed summary is saved as month-end support for the Ledger Owner. |
+| [5.4 Run the Advanced Month-End Reconciliation Report](#54-run-the-advanced-month-end-reconciliation-report) | On the **Bank reconciliation** page, select the completed record, click **Print reconciliation statement** and then **OK**. In the downloaded Excel report, check the cutoff date, that both unreconciled amounts are 0.00 and that the ending balances agree, then save it in SharePoint and notify the Ledger Owner.<br>**Output:** the reviewed report is saved as balance-sheet reconciliation support for the Ledger Owner. |
+| [5.5 Run the Simple Month-End Date Range Summary](#55-run-the-simple-month-end-date-range-summary) | On the **Bank accounts** page, open **Account reconciliation**, set the **View** to **Reconciled** and select the month-end statement, then **Print > Date Range Summary** for the month with every toggle set to **Yes**. Check that **Unreconciled transactions** is zero and the ending balance agrees with the bank statement, then save the PDF in SharePoint and notify the Ledger Owner.<br>**Output:** the reviewed report is saved as month-end support for the Ledger Owner. |
 
 #### 5.1 AP EFT+ Audit Report
 
