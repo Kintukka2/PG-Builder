@@ -1,7 +1,7 @@
 {
   "standard": "PG numbering master register",
-  "version": "2.6",
-  "date": "2026-12-12",
+  "version": "2.7",
+  "date": "2026-12-17",
   "owner": "Daniel Moreira",
   "status": "Current numbering baseline. Held in the PG-Builder repository as the single allocation authority (D-070).",
   "evidence": "Daniel confirms numbering changes completed. November 17 screenshot verifies 300, 310, 320, 340, 350 and 361; prior screenshots confirm 398, 399 and 500. Other assignments use the established registers and chat decisions. This is not an independent live-link or content-approval audit.",
@@ -12,7 +12,8 @@
       "end": 109,
       "family": "High-level and general D365 guides",
       "scope": "Guides for every D365 user, such as D365 F&O Getting Started and D365 Finance Basics (D-101, D-102).",
-      "status": "Planned (D-102): no code is allocated until the owner opens the family. The Training Hub no longer uses 100 to 102: 100 Fixed Assets was replaced by 460 and 461, and 101 and 102 moved to 901 and 902 on 8 December 2026 (D-116). Until the family opens the guides use TBC."
+      "qrg_open": true,
+      "status": "Planned (D-102) for PG codes: no PG code is allocated until the owner opens the family. Open for QRG codes (Q10NN) since 17 December 2026 (D-135). The Training Hub no longer uses 100 to 102: 100 Fixed Assets was replaced by 460 and 461, and 101 and 102 moved to 901 and 902 on 8 December 2026 (D-116). Until the family opens the guides use TBC."
     },
     {
       "series": "O2C",
@@ -841,6 +842,17 @@
         "owner": "Daniel Moreira",
         "status": "Assigned",
         "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-17 (D-129)."
+      },
+      {
+        "code": "Q1001",
+        "title": "Get D365 Help from AVA",
+        "family": "100-109 High-level and general D365 guides",
+        "area": "General",
+        "source": "QRC - Introduction to AVA (Atlas Virtual Assistant) v2.0, 21 August 2026; approved by Daniel Moreira (PG Admin, AVA SME and approver)",
+        "allocated": "2026-12-17",
+        "owner": "Daniel Moreira",
+        "status": "Assigned",
+        "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-17, with the 100-109 family opened for QRGs (D-129, D-135)."
       }
     ]
   },
@@ -879,6 +891,11 @@
       "version": "2.6",
       "date": "2026-12-12",
       "change": "The QRG series (Q and four digits) for quick reference guides, with an empty allocation list (D-128, D-129)."
+    },
+    {
+      "version": "2.7",
+      "date": "2026-12-17",
+      "change": "The General family 100-109 opens for QRG codes (Q10NN), for quick reference guides for every D365 user; PG codes in the family stay planned (D-102, D-135)."
     }
   ]
 }
