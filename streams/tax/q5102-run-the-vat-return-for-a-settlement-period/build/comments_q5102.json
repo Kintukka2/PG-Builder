@@ -1,0 +1,8 @@
+[
+ ["[Pilot report, not yet in use: item Q5102-01]",
+  "Q5102-01 — Blocker. The report is a pilot: the Tax team reports from Power BI; the sales side takes calculated VAT instead of the actual VAT from Ntrax, and some mappings and wording are wrong (Chris is investigating). Revisit the whole QRG once the fix is in and the Tax team will use the report; then remove this note and the Watch out."],
+ ["[Labels to confirm: Sales tax in UAT, GST in SIT: item Q5102-02]",
+  "Q5102-02 — Screen labels. The menu and the first dialog were seen only in UAT (Sales tax, VAT relief), where the run failed; the working run and the return only in SIT, which shows GST throughout (linked to the Australian language setting). Screen check end to end in one environment, with the Production language setting, then replace this note."],
+ ["[How, and whether it belongs here: item Q5102-03]",
+  "Q5102-03 — The Tax team's manual split of purchases into goods and services. The walkthrough says the mapping cannot tell goods from services, the Tax team splits purchases by hand when reporting to the tax authority, and lines 304 to 306 were highlighted. Ask Ciara Brady (Tax SME) whether the QRG should show how, and which lines; then replace this note."]
+]

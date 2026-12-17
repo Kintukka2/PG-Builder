@@ -15,7 +15,7 @@ This file records the stream's context and the decisions made while building its
 | Guide | Status | Register |
 |---|---|---|
 | 500 Tax | Published on the Training Hub (the umbrella Tax guide). Not stored here. | Not yet |
-| Q5102 Run the VAT Return for a Settlement Period (QRG) | Blocked (2026-12-17): the report is a pilot; drafting waits for the VAT logic and mapping fix. Sources stored. ADO 17933. | [Validation register](q5102-run-the-vat-return-for-a-settlement-period/Q5102-Run%20the%20VAT%20Return%20for%20a%20Settlement%20Period-Validation.md) |
+| Q5102 Run the VAT Return for a Settlement Period (QRG) | Blocked (2026-12-17): the report is a pilot. v0.1 drafted with what is known, at the PG owner's request; revisited once the VAT logic and mapping fix is in. ADO 17933. | [Validation register](q5102-run-the-vat-return-for-a-settlement-period/Q5102-Run%20the%20VAT%20Return%20for%20a%20Settlement%20Period-Validation.md) |
 | Q5101 Run the EU Sales List (QRG) | v0.1 working draft (2026-12-17), approved-source path (11.6). ADO 17871, for user story 15371, WAVE 2. | [Validation register](q5101-run-the-eu-sales-list/Q5101-Run%20the%20EU%20Sales%20List-Validation.md) |
 
 ## 2. Context
