@@ -5,5 +5,6 @@ One folder per guide (D-110). Status lives on the [PG Builder Board](https://cla
 | Guide | Folder |
 |---|---|
 | Q5101 Run the EU Sales List (QRG) | [`q5101-run-the-eu-sales-list/`](q5101-run-the-eu-sales-list/) |
+| Q5102 Run the VAT Return for a Settlement Period (QRG, blocked) | [`q5102-run-the-vat-return-for-a-settlement-period/`](q5102-run-the-vat-return-for-a-settlement-period/) |
 
 The umbrella guide **500 Tax** is published on the Training Hub; its Word file is not stored here yet.
