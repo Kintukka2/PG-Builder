@@ -4,6 +4,6 @@ One folder per guide (D-110). Status lives on the [PG Builder Board](https://cla
 
 | Guide | Folder |
 |---|---|
-| 510 EU Sales List | [`510-eu-sales-list/`](510-eu-sales-list/) |
+| Q5101 Run the EU Sales List (QRG) | [`q5101-run-the-eu-sales-list/`](q5101-run-the-eu-sales-list/) |
 
 The umbrella guide **500 Tax** is published on the Training Hub; its Word file is not stored here yet.
