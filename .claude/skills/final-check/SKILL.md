@@ -1,6 +1,6 @@
 ---
 name: final-check
-description: Check a PG Word guide against the PG Rules before it goes to an SME, a reviewer or sign-off. Use when someone asks whether a guide is ready, says "final check", or before a guide is sent. Runs at draft level automatically after /build-pg and /apply-answers; the PG owner runs it at final level before sign-off or publication.
+description: Check a PG Word guide against the PG Rules before it goes to an SME, a reviewer or sign-off. Use when someone asks whether a guide is ready, says "final check", or before a guide is sent. Runs at draft level automatically after /build-pg, /build-qrg and /apply-answers; the PG owner runs it at final level before sign-off or publication.
 ---
 
 # /final-check

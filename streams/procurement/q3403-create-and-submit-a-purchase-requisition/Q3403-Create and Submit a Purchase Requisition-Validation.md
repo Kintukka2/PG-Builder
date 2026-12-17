@@ -4,13 +4,13 @@
 |---|---|
 | QRG (editable source) | [`CLAUDE-Q3403-Create and Submit a Purchase Requisition QRG v0.1.docx`](CLAUDE-Q3403-Create%20and%20Submit%20a%20Purchase%20Requisition%20QRG%20v0.1.docx) |
 | Markdown preview | [`QRG-Q3403-Create and Submit a Purchase Requisition-DRAFT.md`](QRG-Q3403-Create%20and%20Submit%20a%20Purchase%20Requisition-DRAFT.md) |
-| Ticket | ADO ticket to be linked: the PG Admin waived 7.1 for this batch on 2026-12-14, so drafting started before the ticket (Q3403-04). |
+| Ticket | ADO [17921](https://dev.azure.com/wtg-finance/Atlas%20D365/_workitems/edit/17921) (QRG Creation - Q3403), linked 2026-12-16. Drafting started before the ticket at the PG Admin's decision (7.1). |
 | Status | **Working draft v0.1** (14 December 2026). Approved-source path (PG-Rules 11.6): no SME rounds; next is the PG owner's `/final-check`. |
 | People | PG owner Daniel Moreira; BPO Wayne Louys; approver Wayne Louys; SME Nicholas Barnes |
 | Code | Q3403 (Assigned 2026-12-14, 340–349 Purchase Requisitions; D-129) |
 | Template | QRG master template release 1.1, portrait |
-| Items | 5 open: 3 blocking publication, each with an ACTION note and a review comment (Q3403-01 to Q3403-03); 2 non-blocking (Q3403-04, Q3403-05). |
-| Last updated | 2026-12-14 |
+| Items | 4 open: 3 blocking publication, each with an ACTION note and a review comment (Q3403-01 to Q3403-03); 1 non-blocking (Q3403-05). Q3403-04 closed 2026-12-16. |
+| Last updated | 2026-12-16 |
 
 This file is the QRG's question log (PG-Rules 6.1). Item IDs are stable and never reused. Each open item that still needs an answer has one Word review comment at the place it matters most, starting with its ID (6.3); non-blocking items have none.
 
@@ -53,7 +53,7 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 | Q3403-01 | Link to the **D365 Procurement categories taxonomy** (SOP step 6). Its location is not known (3.5). 340's `sources/` holds a *D365 Procurement Categories.pdf*, but not a link the reader can use. | Section 02 > step 2 (NOTE) | B | PG owner: the link, or remove the reference | Open |
 | Q3403-02 | Link to the **D365 Cost Centers, Financial Approvers and approval hierarchy** (SOP step 9). Its location is not known (3.5). 340's `sources/` holds *D365 PO Financial Approval Thresholds_Approvers_Cost Centers.pdf*, but not a link the reader can use. | Section 02 > step 7 (NOTE) | B | PG owner: the link, or remove the reference | Open |
 | Q3403-03 | Link to **Q3401 Add a Document Reference to a Purchase Order** (SOP step 11, *Adding Additional Information to a Purchase Order SOP*). Q3401 is not on the Training Hub yet (3.5). | Section 02 > step 9 | B | PG owner, once Q3401 is published | Open |
-| Q3403-04 | The ADO ticket for this QRG. The PG Admin waived 7.1 for this batch on 2026-12-14. | Card | N | PG owner (7.1) | Open |
+| Q3403-04 | The ADO ticket for this QRG. The PG Admin waived 7.1 for this batch on 2026-12-14. | Card | N | PG owner (7.1) | Closed 2026-12-16: ADO 17921 linked. |
 | Q3403-05 | Requisition **Name** format. The SOP (step 3) uses the supplier and the document reference (*Dell Quote 3865628474*); 340 2.1 step 5 uses vendor name, purpose code and reference, asked in 340's round 1 (G340-02, Q02). The QRG follows the approved SOP. | Section 01 > step 4 | N | Check against the answer to G340-02; align the two if it changes | Open |
 
 ---

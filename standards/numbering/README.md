@@ -48,7 +48,7 @@ Quick reference guides (QRGs) get a Q-code (D-128, D-129, [PG-Rules 11.5](../rul
 
 - **Q** and four digits: the first two digits are the family of the QRG's main business outcome, the last two a running number within that family from 01. **Q3401** is the first QRG in 340–349 Purchase Requisitions; **Q2201** the first in 220–229 Customer Payments.
 - The code never encodes a related PG and never changes. A QRG links to related guides instead.
-- Claude proposes the next free number in the family and records it in the register's `qrg_series.allocations` as *Provisional*; the PG Admin confirms it. A Q-code is never reused.
+- Claude proposes the next free number in the family with `python3 tools/pg_number.py --qrg <family>`, and records it in the register's `qrg_series.allocations` as *Provisional* with `--record "<Title>" --area <stream> --source "<source>"`; the PG Admin confirms it. A Q-code is never reused.
 - Working files are named `CLAUDE-QFFNN-Title QRG vX.Y.docx`; the published file is `QFFNN-Title QRG.pdf`.
 
 | Q-code | QRG | Allocated | Status |
@@ -56,7 +56,7 @@ Quick reference guides (QRGs) get a Q-code (D-128, D-129, [PG-Rules 11.5](../rul
 | Q3401 | Add a Document Reference to a Purchase Order (Procurement, 340–349 Purchase Requisitions) | 2026-12-12 | Assigned (2026-12-14) |
 | Q2201 | Clear Open Payment Journals and Unallocated Payments Before Collection Letters (O2C, 220–229 Customer Payments) | 2026-12-14 | Assigned (2026-12-14) |
 | Q2202 | Improve Settlement Rules to Automate Receipts (O2C, 220–229 Customer Payments) | 2026-12-14 | Assigned (2026-12-14) |
-| Q3402 | Delegate Purchase Requisition Approvals Before Leave (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Provisional |
+| Q3402 | Delegate Purchase Requisition Approvals Before Leave (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Assigned (2026-12-16) |
 | Q3403 | Create and Submit a Purchase Requisition (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Assigned (2026-12-14) |
 | Q3404 | Reassign a PR Approval (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Assigned (2026-12-14) |
 | Q3405 | Recall a PR in Review for Another User (Procurement, 340–349 Purchase Requisitions) | 2026-12-14 | Assigned (2026-12-14) |
