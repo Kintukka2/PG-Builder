@@ -132,6 +132,7 @@ From Maria Pabalan's round 1 answers (ADO Task 16993, 19 November 2026; section 
 | G220-20 | PG owner: give the role titles of Maria Pabalan and Zi Chen, who also approve the DD-CPJL (D-099: guides name roles, not people). | 6 Process Direct Debit Customer Payments (Responsibility) | B | Owner | Closed 2026-11-23: Daniel Moreira gave the roles, Maria Pabalan is the Senior Collections Specialist and Zi Chen the Group Financial Controller. Topic 6 names all four approver roles; the placeholders and the review comment are removed. |
 | G220-21 | Confirm who writes off a bank fee or small residual. Maria Pabalan's round 2 answer to Q10 (ADO 16993, 24 November 2026) says the Collections Officer writes the bank fee off and submits it for approval. Her round 1 answer made the Receipting Officer the role for customer payments, and 3.6 (Responsibility and procedure) and the note in 230 topic 7 name the Receipting Officer. | 3.6 Responsibility; also 2.1.3 step 37, Troubleshooting and 230 topic 7 (`G230-17`) | B | SME | Closed 2026-12-14: accepted as written with the approval of v3.4 (ADO 16993); on the follow-up list for the next version (section *Publication readiness*). |
 | G220-22 | Confirm whether receipts posted with 2.4 (copy-paste) are then settled against the customers' invoices, for example with 2.3 Settle Open Customer Transactions, or stay on account. Maria Pabalan's steps (ADO 16993, 8 December 2026) end at Post; round 2 Q08 also asked how the journal is settled. | 2.4 step 20 and PROCESS COMPLETE | B | SME | Closed 2026-12-14: accepted as written with the approval of v3.4 (ADO 16993); on the follow-up list for the next version (section *Publication readiness*). |
+| G220-23 | The direct debit run (DD-CPJL journal, approval, Create and send direct debit) moves from topic 6 to 240 topic 2 (D-136). At the next version, replace topic 6's procedure with a link to 240 topic 2, keep its Description, Responsibility and Initiation, and update the Part 1 mentions. The 12 November training differs from topic 6 on the proposal filters, Multiple change, the checks, Workflow > Submit and the Effective date (240 source findings, section 2). | 6 Process Direct Debit Customer Payments | B | Dec | Open (next version) |
 
 ---
 
@@ -381,7 +382,7 @@ v3.4 was reviewed and approved in ADO 16993 on 14 December 2026 by Maria Pabalan
 - Topic 5 intercompany payment steps from the 6 November session (`G220-11`).
 - Write-off limits once CR 16959 is configured (`G221-15`).
 - The receipting spreadsheet link (`G220-19`); the Collections page note path (`G220-15`); partial settlement (`G221-10`); backdating (`CPJ-05`); Simulate posting results (`CPJ-14`); dimension exceptions (`CPJ-11`); deleting an unposted journal (`CPJ-20`).
-- Topic 6 direct debit steps 8 to 26 when 240 resumes.
+- Topic 6: the direct debit run moves to 240 (D-136, 17 December 2026). At the next version, topic 6 keeps its Description, Responsibility and Initiation and replaces its procedure with a link to 240 topic 2, *Run a Direct Debit*; the published 220 v1.0 stays live until then (rule 2.1).
 
 ---
 
@@ -422,3 +423,4 @@ v3.4 was reviewed and approved in ADO 16993 on 14 December 2026 by Maria Pabalan
 | 2026-12-14 | Publication readiness (PG Admin): open items closed as accepted with the approval, review comments removed, notes to the author resolved; final check passes. Follow-up list for the next version. |
 | 2026-12-14 | **v1.0** (PG Admin): approved v3.4 released as v1.0; file renamed `CLAUDE-…PG v1.0.docx` with every link updated; version history cleared to the single v1.0 row. pg_check at final level: 16 pass, 0 fail; Contents refreshed. |
 | 2026-12-14 | **Published** (PG Admin): v1.0 on the Training Hub as `220-…PG.pdf` replacing v2.1; Hub link on the board card, card moved to Published. |
+| 2026-12-17 | `G220-23` added (D-136): the direct debit run moves to 240 topic 2; topic 6 becomes a link at the next version. The published v1.0 is unchanged. |
