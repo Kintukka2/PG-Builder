@@ -28,13 +28,13 @@ const spec = {
   code: 'Q1001', version: 'V0.1', bandTitle: 'Get D365 Help from AVA',
   sidebar: {
     who: ['Every D365 user.'],
-    when: ['You need a procedure guide or its steps, Financial Dimensions, a procurement mapping, a D365 template, or the status of an existing ADO work item.'],
+    when: ['You need a procedure guide or its steps, Financial Dimensions, a procurement mapping, a D365 template, or the status of a ticket already logged.'],
     where: ['Microsoft 365 Copilot or Microsoft Teams.'],
     help: () => [
       new TextRun('A new issue, or an error AVA cannot solve? '),
       link('Raise a D365 support ticket', FORM, 'QRGSidebarLink'), new TextRun(' with the BAU Support team.'),
     ],
-    watch: ['AVA does not create or update ADO work items, and does not post, submit or approve anything in D365.'],
+    watch: ['AVA cannot log or change a ticket, and does not post, submit or approve anything in D365.'],
     links: () => [[link('AVA in Microsoft Teams', TEAMS, 'QRGSidebarLink')]],
   },
   page1: (w1) => [
@@ -50,7 +50,7 @@ const spec = {
     ]),
     heading('02', 'Ask your question'),
     stepTable(w1, [
-      { text: ['v:Type', ' your question, or ', 'v:select', ' a suggested prompt: ', 'b:What is AVA?', ', ', 'b:Get Started', ', ', 'b:Find a guide', ', ', 'b:Financial Dimensions', ', ', 'b:Mapping', ', ', 'b:Templates', ' or ', 'b:Work items', '.'], extra: (w) => [
+      { text: ['v:Type', ' your question, or ', 'v:select', ' one of the suggested prompts AVA shows.'], extra: (w) => [
         ...box(w, ['k:Example', '  Provide me with a link to where the Procedure Guides are located.']),
       ] },
       { text: ['v:Answer', ' AVA’s question if it asks one: it asks one question when your request is unclear or spans two areas.'] },
@@ -68,7 +68,7 @@ const spec = {
       ['Financial Dimensions or PR coding', ['b:FIN', ' takes you through the approved sequence: ', 'b:Buying Legal Entity', ', ', 'b:Business Unit', ', ', 'b:Cost Centre', ' and ', 'b:Cost Centre Code', ', then ', 'b:Activity', ' where required. Where a value cannot be safely identified, it sends you to Finance.']],
       ['Procurement category, main account, GL mapping or Item VAT Group', ['b:MAP', ' looks up the approved mapping and flags exclusions and caveats. Where judgement is needed, Finance, Procurement or Tax confirm it.']],
       ['An approved D365 template', ['b:TAM', ' finds the template in the Atlas Training Hub, gives you the link and flags restrictions such as DO NOT USE or deprecated.']],
-      ['An existing ADO work item', ['b:WIA', ' reads and summarizes its comments, status, attachments or next action. It cannot change it. Example: Summarize Atlas D365 work item 12345.']],
+      ['A ticket already logged', ['b:WIA', ' reads and summarizes its comments, status, attachments or next action. It cannot change it. Example: Summarize Atlas D365 work item 12345.']],
     ]),
     heading('04', 'When AVA hands you on'),
     P('QRGBody', ['AVA gives safe first-line help where it can, then points you to the right place.']),
@@ -79,7 +79,7 @@ const spec = {
       ['Outside D365 and Finance support', ['Ask your People Leader.']],
     ]),
     new Paragraph({ style: 'QRGSpacer', spacing: { before: 200 } }),
-    ...box(w2, ['k:Watch out', '  A new issue and an existing work item are separate: raise a D365 support ticket for a new issue, and ask AVA (WIA) about one already logged. AVA cannot log a ticket for you.']),
+    ...box(w2, ['k:Watch out', '  A new issue and a ticket already logged are separate: raise a D365 support ticket for a new issue, and ask AVA (WIA) about one already logged. AVA cannot log a ticket for you.']),
   ],
 };
 

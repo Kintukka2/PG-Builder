@@ -40,6 +40,8 @@ Editorial and drafting choices made while writing, so they are not asked (8.2).
 | 8 | The example request in 02 is the source's *Find a guide* example; WIA's example (*Summarize Atlas D365 work item 12345*) is the source's, in US spelling. | 1.1. |
 | 9 | Figure 1 is the PG Admin's chat example, used as a placeholder at their decision. It is a mock-up marked EXAMPLE, not a capture, and cites *PG 303 Procurement (Purchase Requisitions)*: 303 is a former code (requisitions are 340). | The PG Admin: "use the chat image for now as a placeholder and we will update it later" (Q1001-02). |
 | 10 | The Atlas D365 User Support Hub is named, not linked: no link for it is in the repository's sources. | 3.5 covers guides only; the Hub is a page the reader knows from every PG's Additional Resources. |
+| 11 | Section 02 > step 1 says *select one of the suggested prompts AVA shows*, without listing them: the QRC's prompts (*What is AVA?*, *Get Started* …) differ from those AVA shows in Teams (*Lets get started!* …). | The PG Admin, 17 December 2026. |
+| 12 | No *ADO* or *Azure DevOps*: an existing work item is *a ticket already logged*, and Watch out says AVA *cannot log or change a ticket*. WIA's example request keeps the source's words. | The PG Admin: most D365 users do not know what ADO is. |
 
 ---
 
@@ -66,4 +68,4 @@ Release 1.x of the QRG template has no version history table, so versions are re
 
 | Version | Date | What changed |
 |---|---|---|
-| 0.1 | 2026-12-17 | First draft, from the QRC v2.0. Two pages. Before it went out (the version keeps its number, 5.5): Q1001-01 closed, with the Teams link and the Open note in section 01; the Training Hub *Install AVA* step removed, as the Teams link installs AVA, and the sidebar link becomes *AVA in Microsoft Teams* (PG Admin). |
+| 0.1 | 2026-12-17 | First draft, from the QRC v2.0. Two pages. Before it went out (the version keeps its number, 5.5): Q1001-01 closed, with the Teams link and the Open note in section 01; the Training Hub *Install AVA* step removed, as the Teams link installs AVA, and the sidebar link becomes *AVA in Microsoft Teams*; the suggested prompts are not listed, and *ADO* is not named (drafting decisions 11 and 12) (PG Admin). |
