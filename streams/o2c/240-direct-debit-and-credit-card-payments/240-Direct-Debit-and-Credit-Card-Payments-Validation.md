@@ -5,11 +5,11 @@
 | Guide (editable source) | [`CLAUDE-240-Direct Debit and Credit Card Payments PG v0.1.docx`](CLAUDE-240-Direct%20Debit%20and%20Credit%20Card%20Payments%20PG%20v0.1.docx) |
 | Markdown preview | [`PG-240-Direct-Debit-and-Credit-Card-Payments-DRAFT.md`](PG-240-Direct-Debit-and-Credit-Card-Payments-DRAFT.md) |
 | ADO | Task 16894 PG Creation - 240-Direct Debit |
-| Status | v0.1 rebuilt on master template release 2.4 (17 December 2026, D-136): off hold, with the direct debit run moved in from 220 topic 6. Round 1 drafted, not sent. |
+| Status | v0.1 rebuilt on master template release 2.4 (17 December 2026, D-136): off hold, with the direct debit run moved in from 220 topic 6. Round 1 sent to Maria Pabalan on 18 December 2026 (ADO 16894); waiting for her answers. |
 | PG owner | Daniel Moreira |
 | BPO and approver | Christopher Clarke (BPO); Maria Pabalan approves as his nominee (stakeholder register, D-108) |
 | SME | Maria Pabalan |
-| Last updated | 2026-12-17 |
+| Last updated | 2026-12-18 |
 | Items | 21 guide-level items (`G240`): 13 open (10 blocking, 3 non-blocking), 8 closed |
 
 This file is the guide's question log (D-016). Each open item that needs an answer is a Word review comment by "Validation register" (VR), starting with its ID, and with its question number once asked.
@@ -86,9 +86,9 @@ The AI recaps are wrong in places (for example the 5 November recap makes the tr
 
 ---
 
-## 4. Round 1 (drafted 17 December 2026, not sent)
+## 4. Round 1 (sent 18 December 2026)
 
-To Maria Pabalan, through ADO 16894. It replaces the six questions drafted on 9 November, which the November training answered (Q01 to Q05 of that draft) or which are now Q09.
+Sent to Maria Pabalan by Daniel Moreira on 18 December 2026, as a comment on ADO 16894 with the review copy; the ticket is assigned to her. Question numbers are now fixed (rule 8.6). It replaces the six questions drafted on 9 November, which the November training answered (Q01 to Q05 of that draft) or which are now Q09.
 
 ```
 Q01 — Effective date (Topic 2 > 2.4)
@@ -157,3 +157,4 @@ Which D365 reports do you use in direct debit work, for Part 3?
 | 2026-11-23 | `G240-12` added: names to replace with roles at the next rebuild (D-099). |
 | 2026-12-08 | 7 December weekly sync recorded (D-113): no push for completion while testing continued. |
 | 2026-12-17 | Off hold (D-136): April Pei confirmed on ADO 16894 that direct debit has been live since the AU go-live. Sources added to `sources/`, 38 redacted screenshots to `screenshots/`. Guide rebuilt from them; the run moved in from 220 topic 6. `G240-02` to `-05`, `-08`, `-10` to `-12` closed; `G240-13` to `-21` added. Round 1 drafted (Q01 to Q10). `pg_check.py` draft: 16 pass. |
+| 2026-12-18 | Round 1 sent to Maria Pabalan on ADO 16894 with the review copy (PG owner); card in Waiting for SME feedback. |
