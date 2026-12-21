@@ -1,7 +1,7 @@
 {
   "standard": "PG numbering master register",
-  "version": "2.7",
-  "date": "2026-12-17",
+  "version": "2.8",
+  "date": "2026-12-21",
   "owner": "Daniel Moreira",
   "status": "Current numbering baseline. Held in the PG-Builder repository as the single allocation authority (D-070).",
   "evidence": "Daniel confirms numbering changes completed. November 17 screenshot verifies 300, 310, 320, 340, 350 and 361; prior screenshots confirm 398, 399 and 500. Other assignments use the established registers and chat decisions. This is not an independent live-link or content-approval audit.",
@@ -13,7 +13,7 @@
       "family": "High-level and general D365 guides",
       "scope": "Guides for every D365 user, such as D365 F&O Getting Started and D365 Finance Basics (D-101, D-102).",
       "qrg_open": true,
-      "status": "Planned (D-102) for PG codes: no PG code is allocated until the owner opens the family. Open for QRG codes (Q10NN) since 17 December 2026 (D-135). The Training Hub no longer uses 100 to 102: 100 Fixed Assets was replaced by 460 and 461, and 101 and 102 moved to 901 and 902 on 8 December 2026 (D-116). Until the family opens the guides use TBC."
+      "status": "Planned (D-102) for PG codes: no PG code is allocated until the owner opens the family. Open for QRG codes (Q10NN) since 17 December 2026 (D-135). The Training Hub no longer uses 100 to 102: 100 Fixed Assets was replaced by 460 and 461, and 101 and 102 moved to 901 and 902 on 8 December 2026 (D-116), then to 463 and 462 in R2R on 21 December 2026 (D-137). Until the family opens the guides use TBC."
     },
     {
       "series": "O2C",
@@ -202,7 +202,7 @@
       "start": 460,
       "end": 469,
       "family": "Asset Accounting",
-      "scope": "Tangible fixed assets, intangible fixed assets and asset leasing. 460 Tangible Fixed Assets; 461 Intangible Fixed Assets; 462 Asset Leasing. 463–469 remain available for future asset accounting guides."
+      "scope": "Tangible fixed assets, intangible fixed assets, asset leasing and capital development. 460 Tangible Fixed Assets; 461 Intangible Fixed Assets; 462 Asset Leasing; 463 Capital Development (D-137). 464–469 remain available for future asset accounting guides."
     },
     {
       "series": "R2R",
@@ -491,7 +491,14 @@
       "title": "Asset Leasing",
       "area": "R2R",
       "numbering_status": "Assigned",
-      "note": "Current numbering; publication status tracked separately"
+      "note": "Current numbering; the Training Hub file was renamed from 902 on 2026-12-21 (D-137)."
+    },
+    {
+      "code": "463",
+      "title": "Capital Development",
+      "area": "R2R",
+      "numbering_status": "Assigned",
+      "note": "Proposed by tools/pg_number.py on 2026-12-21 when Acquire to Retire merged into R2R; confirmed by the PG Admin on 2026-12-21, who renamed the Training Hub file from 901 (D-112, D-137)."
     },
     {
       "code": "500",
@@ -628,6 +635,16 @@
       "former_code": "T-0001",
       "successor_code": "O-0001",
       "former_title": "CW1 to D365 Migration (test series, renamed Other)"
+    },
+    {
+      "former_code": "901",
+      "successor_code": "463",
+      "former_title": "Capital Development (Training Hub holding code after 101; renamed 463 on 2026-12-21; D-137)"
+    },
+    {
+      "former_code": "902",
+      "successor_code": "462",
+      "former_title": "Asset Leasing (Training Hub holding code after 102; renamed 462 on 2026-12-21; D-137)"
     }
   ],
   "reuse_policy": "Controlled reuse after release checks; no permanent protected-code list. Use full title and version/date to interpret historical references to a reused code.",
@@ -896,6 +913,11 @@
       "version": "2.7",
       "date": "2026-12-17",
       "change": "The General family 100-109 opens for QRG codes (Q10NN), for quick reference guides for every D365 user; PG codes in the family stay planned (D-102, D-135)."
+    },
+    {
+      "version": "2.8",
+      "date": "2026-12-21",
+      "change": "Acquire to Retire merges into R2R. Asset Leasing takes its assigned code 462 and Capital Development is assigned 463 in 460-469 Asset Accounting, confirmed by the PG Admin, who renamed the Training Hub files 902 and 901 on 2026-12-21 (D-137)."
     }
   ]
 }

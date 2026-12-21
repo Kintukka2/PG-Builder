@@ -276,28 +276,28 @@
    "added": "2026-12-07: published link from Daniel Moreira (not in the 22 November export)"
   },
   {
+   "code": "462",
+   "title": "Asset Leasing",
+   "file": "462-Asset Leasing PG.pdf",
+   "area": "Record to Report (R2R)",
+   "bpo": "Sarah Ge; Joe Turner",
+   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/462-Asset%20Leasing%20PG.pdf"
+  },
+  {
+   "code": "463",
+   "title": "Capital Development",
+   "file": "463-Capital Development PG.pdf",
+   "area": "Record to Report (R2R)",
+   "bpo": "Sarah Ge; Joe Turner",
+   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/463-Capital%20Development%20PG.pdf"
+  },
+  {
    "code": "500",
    "title": "Tax",
    "file": "500-Tax PG.pdf",
    "area": "Tax",
    "bpo": "Gareth Kirkby; Eric Yuen",
    "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/500-Tax%20PG.pdf"
-  },
-  {
-   "code": "901",
-   "title": "Capital Development",
-   "file": "901-Capital Development PG.pdf",
-   "area": "Acquire to Retire (A2R)",
-   "bpo": "Sarah Ge; Joe Turner",
-   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/901-Capital%20Development%20PG.pdf"
-  },
-  {
-   "code": "902",
-   "title": "Asset Leasing",
-   "file": "902-Asset Leasing PG.pdf",
-   "area": "Acquire to Retire (A2R)",
-   "bpo": "Sarah Ge; Joe Turner",
-   "url": "https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/902-Asset%20Leasing%20PG.pdf"
   }
  ],
  "removed": [
@@ -319,6 +319,16 @@
    "from": "102",
    "to": "902",
    "date": "2026-12-08"
+  },
+  {
+   "from": "901",
+   "to": "463",
+   "date": "2026-12-21"
+  },
+  {
+   "from": "902",
+   "to": "462",
+   "date": "2026-12-21"
   }
  ],
  "qrgs": [

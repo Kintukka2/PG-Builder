@@ -4,7 +4,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-136; D-057 never used. The next ID is **D-137**. |
+| IDs | D-001 to D-137; D-057 never used. The next ID is **D-138**. |
 | PG Admin | Daniel Moreira |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
@@ -161,6 +161,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-134 | 2026-12-17 | `/build-qrg` joins the guided commands: a QRG from an SOP or a signed-off PG to a checked v0.1 (code, ADO ticket `QRG Creation - <code> - <title>`, card, register, preview), one QRG or a batch, as the first twelve QRGs were built. `tools/pg_number.py --qrg` proposes and records Q-codes; `templates/QRG/build/add_comments.py` adds a QRG's review comments | Record | Guided commands | `.claude/skills/build-qrg/`; CLAUDE.md; `standards/ado/README.md`; `tools/pg_number.py`; no rule changes | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-135 | 2026-12-17 | The General family 100–109 opens for QRG codes (Q10NN): QRGs for every D365 user that fall in no core stream, starting with Q1001 *Get D365 Help from AVA*. PG codes in the family stay planned (D-102) | Record | Numbering | Register v2.7 (`qrg_open`); `tools/pg_number.py`; the PG Admin is the SME and approver for AVA content | [D365](../../streams/general/Decisions.md#2-decisions-log) |
 | D-136 | 2026-12-17 | 240 comes off hold: direct debit has been live since the AU go-live (April Pei, ADO 16894, 14 December); the open ADO tickets were not closed. The direct debit run (DD-CPJL journal, approval, Create and send) moves from 220 topic 6 into 240, and 220 topic 6 links to it | Record | — | Lifts the hold of D-113; reverses the placement in D-091. 240 is rebuilt from the November training and the SKSoft configuration document; 220 changes at its next version | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
+| D-137 | 2026-12-21 | Acquire to Retire (A2R) merges into R2R: the Training Hub drops the A2R area, 100 Fixed Assets stays replaced by 460 and 461, Asset Leasing takes 462 and Capital Development 463 in 460–469 Asset Accounting, and the PG Admin renames the Hub files 902 and 901 | Record | Numbering | Register v2.8; R2R Word standard; Training Hub list; the Atlas Training Hub page; 461 v1.1 links to 463 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 
