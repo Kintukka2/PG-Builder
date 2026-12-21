@@ -17,6 +17,8 @@ Placeholder since the export: **360 Purchase Order Amendments and Maintenance**,
 
 Renamed since the export: **101 Capital Development** is now **901 Capital Development** and **102 Asset Leasing** is now **902 Asset Leasing**, moved by Daniel Moreira on 8 December 2026 ahead of archiving, so the General family 100-109 has no clash on the Hub (D-116). The links follow the new file names.
 
+Merged since the export: **Acquire to Retire (A2R)** is no longer a business area on the Training Hub. Its guides are in **Record to Report (R2R)**, as 460 and 461 already were: 901 Capital Development takes **463** (Provisional) and 902 Asset Leasing takes **462** when the PG Admin renames the files (D-137). Until then the links stay on 901 and 902.
+
 | Code | Published title | Business area | BPO | Link |
 |---|---|---|---|---|
 | 200 | Customer Onboarding and Maintenance | Order to Cash (O2C) | Christopher Clarke | [200-Customer Onboarding and Maintenance PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/200-Customer%20Onboarding%20and%20Maintenance%20PG.pdf) |
@@ -53,8 +55,8 @@ Renamed since the export: **101 Capital Development** is now **901 Capital Devel
 | 460 | Tangible Fixed Assets | Record to Report (R2R) | Sarah Ge; Joe Turner | [460-Tangible Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/460-Tangible%20Fixed%20Assets%20PG.pdf) |
 | 461 | Intangible Fixed Assets | Record to Report (R2R) | Sarah Ge; Joe Turner | [461-Intangible Fixed Assets PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/461-Intangible%20Fixed%20Assets%20PG.pdf) |
 | 500 | Tax | Tax | Gareth Kirkby; Eric Yuen | [500-Tax PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/500-Tax%20PG.pdf) |
-| 901 | Capital Development | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [901-Capital Development PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/901-Capital%20Development%20PG.pdf) |
-| 902 | Asset Leasing | Acquire to Retire (A2R) | Sarah Ge; Joe Turner | [902-Asset Leasing PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/902-Asset%20Leasing%20PG.pdf) |
+| 901 | Capital Development | Record to Report (R2R) | Sarah Ge; Joe Turner | [901-Capital Development PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/901-Capital%20Development%20PG.pdf) |
+| 902 | Asset Leasing | Record to Report (R2R) | Sarah Ge; Joe Turner | [902-Asset Leasing PG.pdf](https://wisetechglobal.sharepoint.com/sites/Atlas/Training/D365%20Procedure%20Guides/902-Asset%20Leasing%20PG.pdf) |
 
 ## Quick reference guides
 

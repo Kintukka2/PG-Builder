@@ -6,7 +6,7 @@ Guide codes and file names for every Procedure Guide (PG) follow these standards
 
 | File | Role |
 |---|---|
-| [`PG_Numbering_Master_Register.json`](PG_Numbering_Master_Register.json) | **The authority.** The single allocation register for all six standards: families, assigned codes, withdrawn codes, historical mappings, the common rules and the Other series. Version 2.7. |
+| [`PG_Numbering_Master_Register.json`](PG_Numbering_Master_Register.json) | **The authority.** The single allocation register for all six standards: families, assigned codes, withdrawn codes, historical mappings, the common rules and the Other series. Version 2.8. |
 | [`CLAUDE-O2C_PG_Numbering_Standard_v2.1.docx`](CLAUDE-O2C_PG_Numbering_Standard_v2.1.docx) | O2C (200-series), the readable view of the register. Version 2.1 records 221 as withdrawn. The `CLAUDE-` prefix comes off when it is published (D-056). |
 | [`P2P_PG_Numbering_Standard_v2.0.docx`](P2P_PG_Numbering_Standard_v2.0.docx) | P2P (300-series, shared) |
 | [`Procurement_PG_Numbering_Standard_v2.0.docx`](Procurement_PG_Numbering_Standard_v2.0.docx) | Procurement (300-series, shared) |
@@ -29,6 +29,7 @@ The PG Admin is Daniel Moreira. The Word standards are views of the register: wh
 | 2.5 | 2026-12-09 | **431 is renamed Prepaid Expense and Deferrals** (was *Prepaid Expense and Deferral Process*), at the PG Admin's decision (D-122). The R2R Word standard's 431 row changes to match. |
 | 2.6 | 2026-12-12 | **The QRG series** for quick reference guides: Q and four digits, the family's first two digits then a running number (D-128, D-129). The allocation list starts empty; the codes on the QRG mockups are examples. No Word standard changes. |
 | 2.7 | 2026-12-17 | **The General family 100–109 opens for QRG codes** (Q10NN), for quick reference guides for every D365 user; PG codes in the family stay planned (D-102, D-135). `tools/pg_number.py --qrg` allocates from a family marked `qrg_open`. No Word standard changes. |
+| 2.8 | 2026-12-21 | **Acquire to Retire merges into R2R.** Asset Leasing takes its assigned code **462** and Capital Development is proposed **463** (*Provisional*) in 460–469 Asset Accounting; the Training Hub files 902 and 901 take those codes when the PG Admin renames them (D-137). The R2R Word standard changes when 463 is confirmed. |
 
 ## Other series: O-NNNN
 
