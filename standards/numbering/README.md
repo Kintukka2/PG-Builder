@@ -29,7 +29,7 @@ The PG Admin is Daniel Moreira. The Word standards are views of the register: wh
 | 2.5 | 2026-12-09 | **431 is renamed Prepaid Expense and Deferrals** (was *Prepaid Expense and Deferral Process*), at the PG Admin's decision (D-122). The R2R Word standard's 431 row changes to match. |
 | 2.6 | 2026-12-12 | **The QRG series** for quick reference guides: Q and four digits, the family's first two digits then a running number (D-128, D-129). The allocation list starts empty; the codes on the QRG mockups are examples. No Word standard changes. |
 | 2.7 | 2026-12-17 | **The General family 100–109 opens for QRG codes** (Q10NN), for quick reference guides for every D365 user; PG codes in the family stay planned (D-102, D-135). `tools/pg_number.py --qrg` allocates from a family marked `qrg_open`. No Word standard changes. |
-| 2.8 | 2026-12-21 | **Acquire to Retire merges into R2R.** Asset Leasing takes its assigned code **462** and Capital Development is proposed **463** (*Provisional*) in 460–469 Asset Accounting; the Training Hub files 902 and 901 take those codes when the PG Admin renames them (D-137). The R2R Word standard changes when 463 is confirmed. |
+| 2.8 | 2026-12-21 | **Acquire to Retire merges into R2R.** Asset Leasing takes its assigned code **462** and Capital Development is assigned **463** in 460–469 Asset Accounting, confirmed by the PG Admin, who renamed the Training Hub files 902 and 901 on 21 December 2026 (D-137). The R2R Word standard gets the 463 row. |
 
 ## Other series: O-NNNN
 

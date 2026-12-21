@@ -13,7 +13,7 @@
       "family": "High-level and general D365 guides",
       "scope": "Guides for every D365 user, such as D365 F&O Getting Started and D365 Finance Basics (D-101, D-102).",
       "qrg_open": true,
-      "status": "Planned (D-102) for PG codes: no PG code is allocated until the owner opens the family. Open for QRG codes (Q10NN) since 17 December 2026 (D-135). The Training Hub no longer uses 100 to 102: 100 Fixed Assets was replaced by 460 and 461, and 101 and 102 moved to 901 and 902 on 8 December 2026 (D-116). Until the family opens the guides use TBC."
+      "status": "Planned (D-102) for PG codes: no PG code is allocated until the owner opens the family. Open for QRG codes (Q10NN) since 17 December 2026 (D-135). The Training Hub no longer uses 100 to 102: 100 Fixed Assets was replaced by 460 and 461, and 101 and 102 moved to 901 and 902 on 8 December 2026 (D-116), then to 463 and 462 in R2R on 21 December 2026 (D-137). Until the family opens the guides use TBC."
     },
     {
       "series": "O2C",
@@ -202,7 +202,7 @@
       "start": 460,
       "end": 469,
       "family": "Asset Accounting",
-      "scope": "Tangible fixed assets, intangible fixed assets, asset leasing and capital development. 460 Tangible Fixed Assets; 461 Intangible Fixed Assets; 462 Asset Leasing; 463 Capital Development (Provisional, D-137). 464–469 remain available for future asset accounting guides."
+      "scope": "Tangible fixed assets, intangible fixed assets, asset leasing and capital development. 460 Tangible Fixed Assets; 461 Intangible Fixed Assets; 462 Asset Leasing; 463 Capital Development (D-137). 464–469 remain available for future asset accounting guides."
     },
     {
       "series": "R2R",
@@ -491,14 +491,14 @@
       "title": "Asset Leasing",
       "area": "R2R",
       "numbering_status": "Assigned",
-      "note": "Current numbering; on the Training Hub as 902 until the file is renamed (D-137)."
+      "note": "Current numbering; the Training Hub file was renamed from 902 on 2026-12-21 (D-137)."
     },
     {
       "code": "463",
       "title": "Capital Development",
       "area": "R2R",
-      "numbering_status": "Provisional",
-      "note": "Proposed by tools/pg_number.py on 2026-12-21 when Acquire to Retire merged into R2R; on the Training Hub as 901 until the file is renamed. The PG Admin confirms it (D-112, D-137)."
+      "numbering_status": "Assigned",
+      "note": "Proposed by tools/pg_number.py on 2026-12-21 when Acquire to Retire merged into R2R; confirmed by the PG Admin on 2026-12-21, who renamed the Training Hub file from 901 (D-112, D-137)."
     },
     {
       "code": "500",
@@ -639,12 +639,12 @@
     {
       "former_code": "901",
       "successor_code": "463",
-      "former_title": "Capital Development (Training Hub holding code after 101; takes 463 when the Hub file is renamed; D-137)"
+      "former_title": "Capital Development (Training Hub holding code after 101; renamed 463 on 2026-12-21; D-137)"
     },
     {
       "former_code": "902",
       "successor_code": "462",
-      "former_title": "Asset Leasing (Training Hub holding code after 102; takes 462 when the Hub file is renamed; D-137)"
+      "former_title": "Asset Leasing (Training Hub holding code after 102; renamed 462 on 2026-12-21; D-137)"
     }
   ],
   "reuse_policy": "Controlled reuse after release checks; no permanent protected-code list. Use full title and version/date to interpret historical references to a reused code.",
@@ -917,7 +917,7 @@
     {
       "version": "2.8",
       "date": "2026-12-21",
-      "change": "Acquire to Retire merges into R2R on the Training Hub. Asset Leasing takes its assigned code 462 and Capital Development is proposed 463 (Provisional) in 460-469 Asset Accounting; 901 and 902 map to them once the Hub files are renamed (D-137)."
+      "change": "Acquire to Retire merges into R2R. Asset Leasing takes its assigned code 462 and Capital Development is assigned 463 in 460-469 Asset Accounting, confirmed by the PG Admin, who renamed the Training Hub files 902 and 901 on 2026-12-21 (D-137)."
     }
   ]
 }
